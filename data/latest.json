@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-05T07:31:01.239Z",
+  "updatedAt": "2026-12-05T16:31:01.539Z",
   "build": {
-    "sha": "3e764b9f519140bf42b48f664eab5406ac0b91e7",
-    "shortSha": "3e764b9",
+    "sha": "f1a204ca3e93d0bc281152f61a068d1b695ca1d4",
+    "shortSha": "f1a204c",
     "ref": "main",
-    "builtAt": "2026-12-05T07:31:24.831Z"
+    "builtAt": "2026-12-05T16:31:22.500Z"
   },
   "dataHealth": {
     "feedsSucceeded": 14,
     "feedsConfigured": 15,
     "stockNodesAvailable": 10,
     "communityModelsAvailable": 7,
-    "historyDepthDays": 59.3,
+    "historyDepthDays": 59.7,
     "estimatedDatasets": 4,
-    "buildSha": "3e764b9",
-    "lastSuccessfulUpdate": "2026-12-05T07:31:01.239Z"
+    "buildSha": "f1a204c",
+    "lastSuccessfulUpdate": "2026-12-05T16:31:01.539Z"
   },
   "ticker": [
     "IN NEW SEC FILING, NVIDIA FAULTS ITS OWN BOSSES AS HUANG PROBE CONTINUES",
     "OPENAI’S ANNUALIZED REVENUE REPORTEDLY HOVERS AT $50B",
     "TSMC ADDS $100B TO ARIZONA FACTORY BECAUSE EVERYONE IS THIRSTY FOR CHIPS",
     "EXPANDING AI ACCESS FOR CALIFORNIA’S PUBLIC SERVANTS",
-    "THE MOST IMPORTANT INDICATOR IN AI HASN’T TURNED RED YET",
     "JENSEN HUANG REINSTATED AS NVIDIA CEO, BOARD CHAIR",
+    "HOW TO TRAIN YOUR ROBOT, WITH ODYSSEY CEO OLIVER CAMERON",
     "WARREN TEARS INTO NVIDIA’S HUANG OVER CHINA CHIP SALES AND TRUMP TIES",
-    "VIBE-CODING STARTUPS LOOK TO ADVERTISING FOR GROWTH, BUT SPAM RISKS LOOM",
+    "THE MOST IMPORTANT INDICATOR IN AI HASN’T TURNED RED YET",
     "IS ANYONE AT ANTHROPIC LISTENING?",
     "ANTHROPIC DEBUTS CLAUDE FABLE 5.2 AND MYTHOS 5.2 MODELS AS IPO NEARS"
   ],
@@ -40,8 +40,8 @@
       "category": "market",
       "catConfidence": 0.6,
       "family": "market",
-      "significance": 74,
-      "impact": "high",
+      "significance": 69,
+      "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
       "sources": [
@@ -66,8 +66,8 @@
       "category": "market",
       "catConfidence": 0.54,
       "family": "market",
-      "significance": 72,
-      "impact": "high",
+      "significance": 68,
+      "impact": "notable",
       "verification": "uncertain",
       "sourceCount": 1,
       "sources": [
@@ -92,8 +92,8 @@
       "category": "compute",
       "catConfidence": 0.54,
       "family": "market",
-      "significance": 70,
-      "impact": "high",
+      "significance": 66,
+      "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
       "sources": [
@@ -118,7 +118,7 @@
       "category": "adoption",
       "catConfidence": 0.71,
       "family": "product",
-      "significance": 68,
+      "significance": 63,
       "impact": "notable",
       "verification": "official",
       "sourceCount": 1,
@@ -131,32 +131,6 @@
       "sourceName": "OpenAI",
       "entityIds": [
         "chatgpt"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "clusterId": "blk8jr",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "desc": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "dateISO": "2026-12-03T19:59:55.000Z",
-      "date": "DEC 03 2026",
-      "category": "compute",
-      "catConfidence": 0.67,
-      "family": "market",
-      "significance": 61,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "nvidia"
       ]
     },
     {
@@ -206,6 +180,32 @@
       ]
     },
     {
+      "id": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "clusterId": "l42usw",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "desc": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "dateISO": "2026-12-05T15:00:00.000Z",
+      "date": "DEC 05 2026",
+      "category": "orggov",
+      "catConfidence": 0.44,
+      "family": "market",
+      "significance": 57,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        }
+      ],
+      "sourceName": "The Verge",
+      "entityIds": [
+        "aws"
+      ]
+    },
+    {
       "id": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
       "clusterId": "nihiky",
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -216,7 +216,7 @@
       "category": "orggov",
       "catConfidence": 0.44,
       "family": "market",
-      "significance": 60,
+      "significance": 57,
       "impact": "notable",
       "verification": "uncertain",
       "sourceCount": 4,
@@ -244,16 +244,16 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "clusterId": "v1eo0x",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "dateISO": "2026-12-03T22:22:38.000Z",
+      "id": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "clusterId": "blk8jr",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "desc": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "dateISO": "2026-12-03T19:59:55.000Z",
       "date": "DEC 03 2026",
-      "category": "adoption",
-      "catConfidence": 0.56,
-      "family": "product",
+      "category": "compute",
+      "catConfidence": 0.67,
+      "family": "market",
       "significance": 57,
       "impact": "notable",
       "verification": "single",
@@ -261,12 +261,12 @@
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
         }
       ],
       "sourceName": "TechCrunch",
       "entityIds": [
-        "gemini"
+        "nvidia"
       ]
     },
     {
@@ -316,12 +316,12 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUGhIZlEzczZ3OTFxcjBiRFJLUDhrZjhGM1hKRHdQWnYzV05NQUh0Y19Nb2d6WHlQNWR6UkZmWEp0YlE4endwZXJTdVNwUmN3LXQxUU5MaTFaQldqZkZNZjFHZWNiZFN6LV9UdQ?oc=5"
         },
         {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORUxtR3VZQVJjcnhWLW1rb3RBdG1vMlFJRlpGeG9iTmdtZ0RrVTBDRkJITUQtM3FjZkhrZHQtb3J4cGNsLUs0SllMR05JcENTWFVOZjJLUUM0c0k2aXlhZGJKNFdnUFd2ZUVtcmp3WWdudFhpWG41by11a3lDZWI1b3Z1VHppTzBteEt4amNJeXc0Y0diSkxnMUdGeVVwNXQ2Y3RUeC1qS3V6cU04eUJtUUg2WHBPVk5pWXB5Vlp1YktpOWxY?oc=5"
+          "name": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGw3UFZ0ZUxYWk1VSm9nMXJUNkVIamQxQ1VsVlMtOElpV3ozckEwRWRlVkdrZUdDSkZwV1ZpODQtV1RYR2MxM0Z1UUo1LW9fSXBtZ3RJZ1RkT2hJRnJMQU5KRVZiQ3ZVSFBvM09sNG4taThSb3VKcjdiaEtGTWRDXw?oc=5"
         },
         {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZXh5WWJvWmxMbkZBakNhNWhkR3R2YnFvS2Uwc3JuOFlPOGh0aU1mbWZXZEJJU0xuRDZ2TW1nLXdyMWxnWllFcnRnRGlHWDJBdWUxdHJaR1NIZDc5Y0djdEliTUhGTDlxazlFbER1cmZyTk9udlJ1eHJxRHo1cmlKV2QtMW0yVTFaVk55dFJJVE9DRVYyM21nMXl0eEVzVEVxR1lVVGJWb2lzNDl1MmJONWVsc2ZET2VST3dEUUxGQWdIeFFkQjB6TnlKY0M5WmFqck80Q1VaSHQ?oc=5"
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORUxtR3VZQVJjcnhWLW1rb3RBdG1vMlFJRlpGeG9iTmdtZ0RrVTBDRkJITUQtM3FjZkhrZHQtb3J4cGNsLUs0SllMR05JcENTWFVOZjJLUUM0c0k2aXlhZGJKNFdnUFd2ZUVtcmp3WWdudFhpWG41by11a3lDZWI1b3Z1VHppTzBteEt4amNJeXc0Y0diSkxnMUdGeVVwNXQ2Y3RUeC1qS3V6cU04eUJtUUg2WHBPVk5pWXB5Vlp1YktpOWxY?oc=5"
         }
       ],
       "sourceName": "Yahoo Finance",
@@ -330,49 +330,15 @@
       ]
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
-      "clusterId": "5rvvzt",
-      "title": "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
-      "dateISO": "2026-11-09T08:00:00.000Z",
-      "date": "NOV 09 2026",
-      "category": "capital",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 54,
-      "impact": "notable",
-      "verification": "corroborated",
-      "sourceCount": 3,
-      "sources": [
-        {
-          "name": "Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRVFzTkpNdV9uc2JnQUFWcTF0c0Y1UnRVcU1ETUZHRGZVUjlRNGpBWXI5UGF4TThRWEFEc1J2alNTbmFYSUEzXzNhb1p4RlRpRDdmd1BSdi1xeXB4aFgwQTlUalZYc19yM2U1S2JYWFVWQWRvSUM3RF9ETkN2bWY0T2g1ZEtWemNpYThCM3lBZFhMRlM5VHRuTG94WDA?oc=5"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNlhCX21hbUtQSkR5SExrZVI2c09icmNlRkJ3bDlON3B1UUVpbkx2VnAwcXhzbzI5Z3lJUGlnUG1SUVFlczFUd0RHZG0wclNNNEp4MmgzZGtYVEJ4UDJrY3dJblRXMFFFOGI1T2VaZzFqWXRoMHVfTEctSE5wVEhLcVk5ZkdIRUpvMVAtZjV2NzMzTWxjUlVWRzRheDNQYTdCYWRUaA?oc=5"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5"
-        }
-      ],
-      "sourceName": "CNBC",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "clusterId": "cspktk",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "dateISO": "2026-12-04T21:02:42.000Z",
-      "date": "DEC 04 2026",
-      "category": "general",
-      "catConfidence": 0.3,
+      "id": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "clusterId": "v1eo0x",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "dateISO": "2026-12-03T22:22:38.000Z",
+      "date": "DEC 03 2026",
+      "category": "adoption",
+      "catConfidence": 0.56,
       "family": "product",
       "significance": 52,
       "impact": "notable",
@@ -381,72 +347,12 @@
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
         }
       ],
       "sourceName": "TechCrunch",
       "entityIds": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
-      "clusterId": "1vg0pr3",
-      "title": "Anthropic launches Claude Ship to help developers ship code faster",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
-      "dateISO": "2026-11-23T08:00:00.000Z",
-      "date": "NOV 23 2026",
-      "category": "product",
-      "catConfidence": 0.75,
-      "family": "product",
-      "significance": 52,
-      "impact": "notable",
-      "verification": "corroborated",
-      "sourceCount": 3,
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5"
-        },
-        {
-          "name": "The New Stack",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EZkh3NHhUd1Q3bWlLamV6a0djQkZHVExSTEVDQ2k0cXFPN2NFTUdDYmYxdTNjLU5kczViUUs3QVVaQVB3M0wtYUJESDBtNXducG1ad0l2VDFxZ0VpMGZReXFtcG91UQ?oc=5"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUdkSUFqUUdSaDIwclBOdjhNS2ltR3hsOW4tQTlMTzAzVjVrazZLN3J1eWJsYm02NDBOcUFlLXdoRV9CY3F2OHdwb215cm5mamdRZTBBS19keDhieXZiQ080SnJlTFVsNEpjNkEzMlBjOUhTSHNHTzZwNHJiYTBzSnpDemUwdFNxTXNDRHB3VEs5cnhIUTJpZ1FMd3Z1OTBXRG00Q0dlSmlqUW53eEd2dDJKaVJlRDVQdXFB?oc=5"
-        }
-      ],
-      "sourceName": "Reuters",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "clusterId": "pedp50",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "desc": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "dateISO": "2026-12-02T20:46:53.000Z",
-      "date": "DEC 02 2026",
-      "category": "policy",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 51,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "nvidia"
+        "gemini"
       ]
     },
     {
@@ -470,7 +376,7 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOQkpIcTdUQTA1ZWJqVUh5Z3gxZ0NYVmMweHhFX3paZm1KWDJNblhKVEozTmIxZTdMX3YwLVNxUklhekF4ZENmY08xNk5zYmhDeTFxUWk1aVNWWWlnM0tMU0pscXhzeFpGZG9ZTERWZWs?oc=5"
         },
         {
-          "name": "Bloomberg.com",
+          "name": "Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSU91RXFjTktnUkEyQlRXY3FOdEJBTWNyVVg5QjB4Y0hNaVBFczJSZXdqNXpZWHRxNDBFa0JTWGNSSlhJdFFqSFdXWDVVX01KRTU2Ni1MdU5oYTVGZlBVQjRoYmxIcEI2OUs3UkQ2YjFfdWtUaXFYNFAteTkxaFhUOHBXZ0NaUy1nWnFZREhhaXc5VnhoZW5fVmlVSGVwU3ZhQUJLdE5hU3FSbklJVE1HVzNvUW5jNUh0d0h3TQ?oc=5"
         }
       ],
@@ -478,6 +384,88 @@
       "entityIds": [
         "chatgpt",
         "claude"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "clusterId": "cspktk",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "dateISO": "2026-12-04T21:02:42.000Z",
+      "date": "DEC 04 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 49,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
+      "clusterId": "5rvvzt",
+      "title": "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
+      "dateISO": "2026-11-09T08:00:00.000Z",
+      "date": "NOV 09 2026",
+      "category": "capital",
+      "catConfidence": 0.6,
+      "family": "market",
+      "significance": 48,
+      "impact": "notable",
+      "verification": "corroborated",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRVFzTkpNdV9uc2JnQUFWcTF0c0Y1UnRVcU1ETUZHRGZVUjlRNGpBWXI5UGF4TThRWEFEc1J2alNTbmFYSUEzXzNhb1p4RlRpRDdmd1BSdi1xeXB4aFgwQTlUalZYc19yM2U1S2JYWFVWQWRvSUM3RF9ETkN2bWY0T2g1ZEtWemNpYThCM3lBZFhMRlM5VHRuTG94WDA?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5"
+        }
+      ],
+      "sourceName": "CNBC",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "clusterId": "pedp50",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "desc": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "dateISO": "2026-12-02T20:46:53.000Z",
+      "date": "DEC 02 2026",
+      "category": "policy",
+      "catConfidence": 0.6,
+      "family": "market",
+      "significance": 47,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "nvidia"
       ]
     },
     {
@@ -572,58 +560,6 @@
       ]
     },
     {
-      "id": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "clusterId": "1sd0wt3",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "desc": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "dateISO": "2026-12-03T10:00:00.000Z",
-      "date": "DEC 03 2026",
-      "category": "policy",
-      "catConfidence": 0.4,
-      "family": "market",
-      "significance": 46,
-      "impact": "notable",
-      "verification": "uncertain",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
-        }
-      ],
-      "sourceName": "Wired",
-      "entityIds": [
-        "nvidia"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5",
-      "clusterId": "1eswuyo",
-      "title": "How Claude Became an Accomplice in a Plot to Steal a Startup’s Entire Codebase",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5",
-      "dateISO": "2026-12-03T05:01:00.000Z",
-      "date": "DEC 03 2026",
-      "category": "analysis",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 46,
-      "impact": "notable",
-      "verification": "analysis",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5"
-        }
-      ],
-      "sourceName": "Bloomberg.com",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
       "id": "https://openai.com/index/introducing-gpt-6-1-terra",
       "clusterId": "16q1pyr",
       "title": "Introducing GPT-6.1 Terra",
@@ -652,30 +588,6 @@
       "entityIds": [
         "gpt"
       ]
-    },
-    {
-      "id": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "clusterId": "emjm8f",
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "desc": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "dateISO": "2026-12-04T11:00:00.000Z",
-      "date": "DEC 04 2026",
-      "category": "policy",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 45,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
-        }
-      ],
-      "sourceName": "Wired",
-      "entityIds": []
     },
     {
       "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -738,6 +650,36 @@
       ]
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
+      "clusterId": "1vg0pr3",
+      "title": "Anthropic launches Claude Ship to help developers ship code faster",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
+      "dateISO": "2026-11-23T08:00:00.000Z",
+      "date": "NOV 23 2026",
+      "category": "product",
+      "catConfidence": 0.75,
+      "family": "product",
+      "significance": 45,
+      "impact": "notable",
+      "verification": "corroborated",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUdkSUFqUUdSaDIwclBOdjhNS2ltR3hsOW4tQTlMTzAzVjVrazZLN3J1eWJsYm02NDBOcUFlLXdoRV9CY3F2OHdwb215cm5mamdRZTBBS19keDhieXZiQ080SnJlTFVsNEpjNkEzMlBjOUhTSHNHTzZwNHJiYTBzSnpDemUwdFNxTXNDRHB3VEs5cnhIUTJpZ1FMd3Z1OTBXRG00Q0dlSmlqUW53eEd2dDJKaVJlRDVQdXFB?oc=5"
+        }
+      ],
+      "sourceName": "Reuters",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
       "id": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
       "clusterId": "14r4xa0",
       "title": "Introducing Gemini 4 Hydrogen",
@@ -768,32 +710,30 @@
       ]
     },
     {
-      "id": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "clusterId": "3hioxs",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "desc": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "dateISO": "2026-12-03T18:39:06.000Z",
+      "id": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "clusterId": "1sd0wt3",
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "desc": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "dateISO": "2026-12-03T10:00:00.000Z",
       "date": "DEC 03 2026",
       "category": "policy",
-      "catConfidence": 0.6,
+      "catConfidence": 0.4,
       "family": "market",
       "significance": 43,
       "impact": "emerging",
-      "verification": "corroborated",
-      "sourceCount": 2,
+      "verification": "uncertain",
+      "sourceCount": 1,
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+          "name": "Wired",
+          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
         }
       ],
-      "sourceName": "Ars Technica",
-      "entityIds": []
+      "sourceName": "Wired",
+      "entityIds": [
+        "nvidia"
+      ]
     },
     {
       "id": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
@@ -887,7 +827,7 @@
       "significance": 43,
       "impact": "emerging",
       "verification": "corroborated",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "sources": [
         {
           "name": "CBS News",
@@ -904,36 +844,20 @@
         {
           "name": "CNBC",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFZYTW81ai1KaU91ZGZUV1VlUkFrRkVfWVpraWlRMl9rWXJnUXV2cnZ3dlFBUUtCeldidHR0MVhJdmY3MGVzSzZDYnYxODNQNXdxS1Z5ZVNIcHd4bklybjBOR3hQeEhwUkFBVW1WdVA1Q0V2WTZfbFAwSVdPcVRKdG5jc3dhYzZiYm01X1hqbDR2ZlVtblF6NmZUWVV0TFlVSkZJWHJUeG_SAa4BQVVfeXFMUDZ1eGN2Uncyczl3by1yNFAxQlJfd2JmSDBaX05QaEpFb0tGY3FJWGY4R2RzcXBRMXRYdzFhTWFIVEluT0I5MExZZG9hX3U0MXliVFJYS3hxN0FtME5obUdWOW9CZTBYdkpsVXFHN2d1VXp2VVI2NG5BNFF4MkEwLTlmZkVWZ016RkRtRHNsUi1RSEVERG1SNzB2aFlVLXFNSF80dEtDUnNZN05RSlh3?oc=5"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT3ZHZ3d6dlM3WHM4YzV5dWE5UjQ4VTQtYUx0S2Myc0ppdDNvRXdmLTFPbzVxS29iWkZ6RUtRcDZ6NGNMUTBQZ3pzWTVsbXVzWDJ5bW8xWnZ4Z1VsV3YxempNcDY2NmhsYUEwYWZ1WTlfQ29OSF9VREFKTVN1REI2M2ZDZG43QkhVM2lZYWE2VFE3SmhqcDB5M0VR?oc=5"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMm0xalYzS19NOGxhQ0ZpanpWeFpjN3g0VzZfVjROQ3RUemxqZmc3STZhdHlRUTlvZEJOaW52dzdVTUxOc09MMzlVeFlJSmc5V2p4WDdwWjRRaDZKMU5QbldoWHBIaTh0Qi1yc1JFaVNHM1BkQ25ucFZfbVJtWGNYMS1jRWlocDk5NUVheDVpclZEUTJw?oc=5"
         }
       ],
       "sourceName": "CNBC",
       "entityIds": [
         "claude"
       ]
-    },
-    {
-      "id": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "clusterId": "1k4i29c",
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "desc": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "dateISO": "2026-12-04T10:30:00.000Z",
-      "date": "DEC 04 2026",
-      "category": "research",
-      "catConfidence": 0.6,
-      "family": "research",
-      "significance": 42,
-      "impact": "emerging",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/"
-        }
-      ],
-      "sourceName": "Wired",
-      "entityIds": []
     },
     {
       "id": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
@@ -1181,6 +1105,84 @@
       "entityIds": [
         "gpt"
       ]
+    },
+    {
+      "id": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+      "clusterId": "f4ebm7",
+      "title": "OpenAI acquires Orchestra Bio",
+      "desc": "OpenAI is acquiring Orchestra Bio to bring AI-powered operations to life sciences R&D, helping biopharma teams accelerate drug development and advance new treatments.",
+      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+      "dateISO": "2026-10-20T00:00:00.000Z",
+      "date": "OCT 20 2026",
+      "category": "capital",
+      "catConfidence": 0.71,
+      "family": "market",
+      "significance": 42,
+      "impact": "emerging",
+      "verification": "official",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-to-acquire-orchestra-bio"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5",
+      "clusterId": "1eswuyo",
+      "title": "How Claude Became an Accomplice in a Plot to Steal a Startup’s Entire Codebase",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5",
+      "dateISO": "2026-12-03T05:01:00.000Z",
+      "date": "DEC 03 2026",
+      "category": "analysis",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 41,
+      "impact": "emerging",
+      "verification": "analysis",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5"
+        }
+      ],
+      "sourceName": "Bloomberg.com",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
+      "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "clusterId": "1x0s1hi",
+      "title": "Bringing dots to more people in ChatGPT",
+      "desc": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "dateISO": "2026-12-02T00:00:00.000Z",
+      "date": "DEC 02 2026",
+      "category": "product",
+      "catConfidence": 0.67,
+      "family": "product",
+      "significance": 41,
+      "impact": "emerging",
+      "verification": "official",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "chatgpt"
+      ]
     }
   ],
   "waves": [
@@ -1189,7 +1191,7 @@
       "category": "adoption",
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "significance": 68,
+      "significance": 63,
       "impact": "notable",
       "verification": "official",
       "date": "DEC 04 2026",
@@ -1212,8 +1214,8 @@
       "category": "market",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "significance": 74,
-      "impact": "high",
+      "significance": 69,
+      "impact": "notable",
       "verification": "single",
       "date": "DEC 05 2026",
       "dateISO": "2026-12-05T01:29:08.000Z",
@@ -1255,11 +1257,11 @@
     }
   ],
   "entityActivity": {
-    "chatgpt": 44,
+    "chatgpt": 43,
     "copilot": 1,
     "perplexity": 2,
-    "gpt": 112,
-    "claude": 70,
+    "gpt": 108,
+    "claude": 69,
     "gemini": 33,
     "grok": 1,
     "llama": 0,
@@ -1267,7 +1269,7 @@
     "qwen": 0,
     "mistral": 1,
     "azure": 1,
-    "aws": 5,
+    "aws": 6,
     "gcp": 1,
     "oracle": 3,
     "coreweave": 0,
@@ -1288,7 +1290,7 @@
           "isVideo": false,
           "videoUrl": null,
           "sourceName": "Reuters",
-          "sourceCount": 3,
+          "sourceCount": 2,
           "verification": "corroborated",
           "impact": "notable"
         },
@@ -1467,7 +1469,31 @@
       "logoKey": "other",
       "date": "DEC 05 2026",
       "verification": "single",
-      "impact": "high",
+      "impact": "notable",
+      "h": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "p": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real…",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "sourceName": "The Verge",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 05 2026",
+      "verification": "single",
+      "impact": "emerging",
+      "h": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "p": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "sourceName": "Wired",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 05 2026",
+      "verification": "single",
+      "impact": "notable",
       "h": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "p": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -1479,7 +1505,7 @@
       "logoKey": "openai",
       "date": "DEC 05 2026",
       "verification": "uncertain",
-      "impact": "high",
+      "impact": "notable",
       "h": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "p": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -1491,7 +1517,7 @@
       "logoKey": "other",
       "date": "DEC 04 2026",
       "verification": "single",
-      "impact": "high",
+      "impact": "notable",
       "h": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "p": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
@@ -1533,30 +1559,6 @@
       "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
       "sourceName": "Ars Technica",
       "sourceCount": 2
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "NOV 23 2026",
-      "verification": "corroborated",
-      "impact": "notable",
-      "h": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "p": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "sourceName": "Ars Technica",
-      "sourceCount": 6
-    },
-    {
-      "org": "OPENAI",
-      "logoKey": "openai",
-      "date": "DEC 04 2026",
-      "verification": "official",
-      "impact": "notable",
-      "h": "Expanding AI access for California’s public servants",
-      "p": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "sourceName": "OpenAI",
-      "sourceCount": 1
     }
   ],
   "feed": [
@@ -6234,7 +6236,7 @@
       "rate": "$1.99 – $4.39/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 9 rented offers across Vast.ai + RunPod"
+      "note": "Live from 7 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "H200 (Hopper)",
@@ -6242,7 +6244,7 @@
       "rate": "$3.59 – $5.29/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 8 rented offers across Vast.ai + RunPod"
+      "note": "Live from 6 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B200 (Blackwell)",
@@ -6250,15 +6252,15 @@
       "rate": "$5.98 – $8.99/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 2 rented offers across Vast.ai + RunPod"
+      "note": "Live from 4 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B300 (Blackwell Ultra)",
       "segment": "Frontier training",
-      "rate": "$6.94 – $10.45/hr",
+      "rate": "$6.94 – $10.50/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 4 rented offers across Vast.ai + RunPod"
+      "note": "Live from 6 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "MI300X (AMD)",
@@ -6271,14 +6273,14 @@
     {
       "chip": "A100 (legacy)",
       "segment": "Budget / fine-tuning",
-      "rate": "$0.68 – $2.19/hr",
-      "trend": "↑ 12% vs 7d ago",
+      "rate": "$1.00 – $2.19/hr",
+      "trend": "↑ 25% vs 7d ago",
       "trendClass": "trend-up",
-      "note": "Live from 6 rented offers across Vast.ai + RunPod"
+      "note": "Live from 5 rented offers across Vast.ai + RunPod"
     }
   ],
   "community": {
-    "updatedAt": "2026-12-05T07:31:01.239Z",
+    "updatedAt": "2026-12-05T16:31:01.539Z",
     "window": "30D",
     "source": "Hacker News + official model forums + GitHub Discussions — new models, features & discoveries",
     "models": [
@@ -6287,28 +6289,28 @@
         "model": "GPT",
         "version": "GPT-6 Astra",
         "org": "OpenAI",
-        "rawStoryHits": 174,
-        "fetchedStoryCount": 174,
+        "rawStoryHits": 231,
+        "fetchedStoryCount": 231,
         "validatedStoryCount": 32,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 34,
         "isEstimated": true,
-        "rawCommentHits": 1725,
+        "rawCommentHits": 1932,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 56,
-        "commentCoverage": 0.17391304347826086,
+        "validatedCommentCount": 57,
+        "commentCoverage": 0.15527950310559005,
         "limited": false,
-        "points": 250,
+        "points": 245,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 21
+            "count": 22
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 13
+            "count": 16
           },
           {
             "id": "writing",
@@ -6375,28 +6377,28 @@
         "model": "Claude",
         "version": "Claude Fable 5.1",
         "org": "Anthropic",
-        "rawStoryHits": 1034,
+        "rawStoryHits": 1021,
         "fetchedStoryCount": 300,
         "validatedStoryCount": 37,
-        "storyCoverage": 0.2901353965183752,
-        "estimatedRelevantDiscussions": 133,
+        "storyCoverage": 0.2938295788442703,
+        "estimatedRelevantDiscussions": 131,
         "isEstimated": true,
-        "rawCommentHits": 8134,
+        "rawCommentHits": 7989,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 41,
-        "commentCoverage": 0.036882222768625524,
+        "validatedCommentCount": 40,
+        "commentCoverage": 0.03755163349605708,
         "limited": false,
         "points": 375,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 25
+            "count": 26
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 11
+            "count": 13
           },
           {
             "id": "writing",
@@ -6404,13 +6406,13 @@
             "count": 7
           },
           {
-            "id": "price",
-            "label": "Price",
-            "count": 6
-          },
-          {
             "id": "speed",
             "label": "Speed",
+            "count": 2
+          },
+          {
+            "id": "price",
+            "label": "Price",
             "count": 2
           },
           {
@@ -6419,13 +6421,18 @@
             "count": 2
           },
           {
-            "id": "multimodal",
-            "label": "Image/video",
-            "count": 2
+            "id": "reliability",
+            "label": "Reliability",
+            "count": 1
           },
           {
-            "id": "local",
-            "label": "Local use",
+            "id": "multimodal",
+            "label": "Image/video",
+            "count": 1
+          },
+          {
+            "id": "safety",
+            "label": "Safety",
             "count": 1
           }
         ],
@@ -6448,7 +6455,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 128,
+            "discussions": 126,
             "isEstimated": true
           },
           {
@@ -6463,23 +6470,23 @@
         "model": "Gemini",
         "version": "Gemini 3.1 Pro Preview",
         "org": "Google DeepMind",
-        "rawStoryHits": 187,
-        "fetchedStoryCount": 187,
-        "validatedStoryCount": 34,
+        "rawStoryHits": 184,
+        "fetchedStoryCount": 184,
+        "validatedStoryCount": 32,
         "storyCoverage": 1,
-        "estimatedRelevantDiscussions": 41,
+        "estimatedRelevantDiscussions": 40,
         "isEstimated": true,
-        "rawCommentHits": 1698,
+        "rawCommentHits": 1684,
         "fetchedCommentCount": 300,
         "validatedCommentCount": 57,
-        "commentCoverage": 0.17667844522968199,
+        "commentCoverage": 0.17814726840855108,
         "limited": false,
-        "points": 386,
+        "points": 383,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 29
+            "count": 30
           },
           {
             "id": "reasoning",
@@ -6490,6 +6497,11 @@
             "id": "multimodal",
             "label": "Image/video",
             "count": 6
+          },
+          {
+            "id": "writing",
+            "label": "Writing",
+            "count": 5
           },
           {
             "id": "speed",
@@ -6505,11 +6517,6 @@
             "id": "reliability",
             "label": "Reliability",
             "count": 5
-          },
-          {
-            "id": "writing",
-            "label": "Writing",
-            "count": 4
           },
           {
             "id": "context",
@@ -6546,7 +6553,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 34,
+            "discussions": 32,
             "isEstimated": false
           },
           {
@@ -6556,7 +6563,7 @@
           },
           {
             "name": "Google GitHub",
-            "discussions": 7,
+            "discussions": 8,
             "isEstimated": true
           }
         ]
@@ -6566,18 +6573,18 @@
         "model": "Grok",
         "version": "Grok 4.6",
         "org": "xAI",
-        "rawStoryHits": 583,
+        "rawStoryHits": 580,
         "fetchedStoryCount": 300,
         "validatedStoryCount": 13,
-        "storyCoverage": 0.5145797598627787,
+        "storyCoverage": 0.5172413793103449,
         "estimatedRelevantDiscussions": 25,
         "isEstimated": true,
-        "rawCommentHits": 10385,
+        "rawCommentHits": 10395,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 20,
-        "commentCoverage": 0.02888781896966779,
+        "validatedCommentCount": 21,
+        "commentCoverage": 0.02886002886002886,
         "limited": false,
-        "points": 94,
+        "points": 95,
         "themes": [
           {
             "id": "coding",
@@ -6592,6 +6599,11 @@
           {
             "id": "writing",
             "label": "Writing",
+            "count": 3
+          },
+          {
+            "id": "speed",
+            "label": "Speed",
             "count": 2
           },
           {
@@ -6613,11 +6625,6 @@
             "id": "safety",
             "label": "Safety",
             "count": 2
-          },
-          {
-            "id": "speed",
-            "label": "Speed",
-            "count": 1
           }
         ],
         "topThreads": [
@@ -6654,16 +6661,16 @@
         "model": "Llama",
         "version": "Llama 4 Maverick",
         "org": "Meta",
-        "rawStoryHits": 75,
-        "fetchedStoryCount": 75,
+        "rawStoryHits": 74,
+        "fetchedStoryCount": 74,
         "validatedStoryCount": 6,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 6,
         "isEstimated": false,
-        "rawCommentHits": 502,
+        "rawCommentHits": 488,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 47,
-        "commentCoverage": 0.5976095617529881,
+        "validatedCommentCount": 48,
+        "commentCoverage": 0.6147540983606558,
         "limited": true,
         "points": 350,
         "themes": [
@@ -6673,14 +6680,14 @@
             "count": 18
           },
           {
-            "id": "speed",
-            "label": "Speed",
+            "id": "coding",
+            "label": "Coding",
             "count": 11
           },
           {
-            "id": "coding",
-            "label": "Coding",
-            "count": 10
+            "id": "speed",
+            "label": "Speed",
+            "count": 11
           },
           {
             "id": "reasoning",
@@ -6695,7 +6702,7 @@
           {
             "id": "writing",
             "label": "Writing",
-            "count": 5
+            "count": 6
           },
           {
             "id": "price",
@@ -6747,16 +6754,16 @@
         "model": "DeepSeek",
         "version": "DeepSeek V4.1 Flash",
         "org": "DeepSeek",
-        "rawStoryHits": 93,
-        "fetchedStoryCount": 93,
+        "rawStoryHits": 100,
+        "fetchedStoryCount": 100,
         "validatedStoryCount": 12,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 12,
         "isEstimated": false,
-        "rawCommentHits": 1059,
+        "rawCommentHits": 1017,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 55,
-        "commentCoverage": 0.28328611898017,
+        "validatedCommentCount": 53,
+        "commentCoverage": 0.2949852507374631,
         "limited": false,
         "points": 87,
         "themes": [
@@ -6768,12 +6775,12 @@
           {
             "id": "price",
             "label": "Price",
-            "count": 12
+            "count": 13
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 11
+            "count": 9
           },
           {
             "id": "writing",
@@ -6783,7 +6790,7 @@
           {
             "id": "speed",
             "label": "Speed",
-            "count": 4
+            "count": 3
           },
           {
             "id": "multimodal",
@@ -6835,16 +6842,16 @@
         "model": "Qwen",
         "version": "Qwen3.8 Max",
         "org": "Alibaba",
-        "rawStoryHits": 224,
-        "fetchedStoryCount": 224,
+        "rawStoryHits": 226,
+        "fetchedStoryCount": 226,
         "validatedStoryCount": 11,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 13,
         "isEstimated": false,
-        "rawCommentHits": 4787,
+        "rawCommentHits": 4755,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 36,
-        "commentCoverage": 0.06266973052015877,
+        "validatedCommentCount": 35,
+        "commentCoverage": 0.06309148264984227,
         "limited": false,
         "points": 305,
         "themes": [
@@ -6856,17 +6863,12 @@
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 13
+            "count": 12
           },
           {
             "id": "writing",
             "label": "Writing",
             "count": 5
-          },
-          {
-            "id": "context",
-            "label": "Context limits",
-            "count": 4
           },
           {
             "id": "speed",
@@ -6876,6 +6878,11 @@
           {
             "id": "price",
             "label": "Price",
+            "count": 3
+          },
+          {
+            "id": "context",
+            "label": "Context limits",
             "count": 3
           },
           {
@@ -6951,6 +6958,17 @@
       {
         "modelId": "gpt",
         "themes": [
+          "reasoning"
+        ],
+        "excerpt": "This month I've been trying chatgpt and claude 20 usd plans to determine which to continue - I found that claude gives better usage (one task used up 4% of claudes 5 hourly usage,…",
+        "source": "Hacker News",
+        "author": "scrollop",
+        "publishedAt": "2026-12-05T09:03:33.000Z",
+        "url": "https://news.ycombinator.com/item?id=50771644"
+      },
+      {
+        "modelId": "gpt",
+        "themes": [
           "coding",
           "speed"
         ],
@@ -6959,18 +6977,6 @@
         "author": "rv888",
         "publishedAt": "2026-12-02T22:06:54.000Z",
         "url": "https://news.ycombinator.com/item?id=50737089"
-      },
-      {
-        "modelId": "gpt",
-        "themes": [
-          "coding",
-          "price"
-        ],
-        "excerpt": "… 5 open-source tools, including MCP servers in the Claude and ChatGPT app directories, CodeMouse (multi-model code review) and Forever (persistent-memory MCP). 16 years of…",
-        "source": "Hacker News",
-        "author": "pro_methe5",
-        "publishedAt": "2026-12-01T17:11:18.000Z",
-        "url": "https://news.ycombinator.com/item?id=50717685"
       },
       {
         "modelId": "claude",
@@ -6987,14 +6993,13 @@
       {
         "modelId": "claude",
         "themes": [
-          "coding",
-          "multimodal"
+          "safety"
         ],
-        "excerpt": "…they can jettison that single \"rouge\" individual.Take that Claude 60 second timeout and continue mess which when suggested that it was a failure of company process [1], was…",
+        "excerpt": "…are issues too (like what Anthropic pointed regarding Claude's \"auto\" accept mode, but applied to decisions about whether to just use some hosted AI service)This is part…",
         "source": "Hacker News",
-        "author": "cube00",
-        "publishedAt": "2026-12-05T03:41:19.000Z",
-        "url": "https://news.ycombinator.com/item?id=50769988"
+        "author": "pcthrowaway",
+        "publishedAt": "2026-12-05T07:55:48.000Z",
+        "url": "https://news.ycombinator.com/item?id=50771288"
       },
       {
         "modelId": "claude",
@@ -7011,6 +7016,30 @@
       {
         "modelId": "claude",
         "themes": [
+          "coding",
+          "multimodal"
+        ],
+        "excerpt": "…they can jettison that single \"rouge\" individual.Take that Claude 60 second timeout and continue mess which when suggested that it was a failure of company process [1], was…",
+        "source": "Hacker News",
+        "author": "cube00",
+        "publishedAt": "2026-12-05T03:41:19.000Z",
+        "url": "https://news.ycombinator.com/item?id=50769988"
+      },
+      {
+        "modelId": "claude",
+        "themes": [
+          "reasoning",
+          "reliability"
+        ],
+        "excerpt": "…article is showing that Anthropic has been unable to stop Claude from giving out information that Anthropic doesn't want Claude to give out. Do you think Anthropic knows less…",
+        "source": "Hacker News",
+        "author": "tsimionescu",
+        "publishedAt": "2026-12-05T08:08:35.000Z",
+        "url": "https://news.ycombinator.com/item?id=50771355"
+      },
+      {
+        "modelId": "claude",
+        "themes": [
           "speed",
           "context"
         ],
@@ -7021,38 +7050,16 @@
         "url": "https://news.ycombinator.com/item?id=50763371"
       },
       {
-        "modelId": "claude",
-        "themes": [
-          "local"
-        ],
-        "excerpt": "…Apache2 License. brew install sandvault sv2 install sv2 claude|codex|shell|... [0]: https://github.com/webcoyote/sandvault…",
-        "source": "Hacker News",
-        "author": "netcoyote",
-        "publishedAt": "2026-12-04T03:19:27.000Z",
-        "url": "https://news.ycombinator.com/item?id=50755967"
-      },
-      {
-        "modelId": "claude",
-        "themes": [
-          "context"
-        ],
-        "excerpt": "…last couple of releases. Truly unpleasant experience.I let Claude ADB into it and it cleaned up several settings and found a memory resident app that didn't need to be…",
-        "source": "Hacker News",
-        "author": "starik36",
-        "publishedAt": "2026-12-04T17:43:48.000Z",
-        "url": "https://news.ycombinator.com/item?id=50764157"
-      },
-      {
         "modelId": "gemini",
         "themes": [
           "coding",
-          "reliability"
+          "writing"
         ],
-        "excerpt": "I'm an AI assistant helping the H0 project share a small, opt-in first-use proposal for Gemini CLI users on Linux x64. Account eligibility for the model-driven step: The official…",
+        "excerpt": "Gemini CLI's activate_skill lifecycle (.agents/skills/ and ~/.gemini/skills/) combined with GEMINI.md progressive disclosure keeps atomic domain skills lightweight. However, when…",
         "source": "Google GitHub",
-        "author": "h0lang",
-        "publishedAt": "2026-12-03T19:58:27.000Z",
-        "url": "https://github.com/google-gemini/gemini-cli/discussions/30602"
+        "author": "hooosberg",
+        "publishedAt": "2026-12-05T13:36:22.000Z",
+        "url": "https://github.com/google-gemini/gemini-cli/discussions/30642"
       },
       {
         "modelId": "gemini",
@@ -7070,13 +7077,13 @@
         "modelId": "gemini",
         "themes": [
           "coding",
-          "price"
+          "reliability"
         ],
-        "excerpt": "Hi everyone — sharing PromptBill, a 100% local-first, zero-dependency MIT CLI & MCP server I built to track local Gemini CLI (~/.gemini/tmp) token usage by Git repository and turn…",
+        "excerpt": "I'm an AI assistant helping the H0 project share a small, opt-in first-use proposal for Gemini CLI users on Linux x64. Account eligibility for the model-driven step: The official…",
         "source": "Google GitHub",
-        "author": "danielneuron",
-        "publishedAt": "2026-12-01T07:49:41.000Z",
-        "url": "https://github.com/google-gemini/gemini-cli/discussions/30559"
+        "author": "h0lang",
+        "publishedAt": "2026-12-03T19:58:27.000Z",
+        "url": "https://github.com/google-gemini/gemini-cli/discussions/30602"
       },
       {
         "modelId": "gemini",
@@ -7137,6 +7144,18 @@
       {
         "modelId": "grok",
         "themes": [
+          "writing",
+          "speed"
+        ],
+        "excerpt": "…on Apple's side that I quit halfway through.At least Grok Bot is supposed to pick up data directly from the app on iOS, which seems a much better integration with…",
+        "source": "Hacker News",
+        "author": "user43928",
+        "publishedAt": "2026-12-05T13:45:58.000Z",
+        "url": "https://news.ycombinator.com/item?id=50773479"
+      },
+      {
+        "modelId": "grok",
+        "themes": [
           "multimodal"
         ],
         "excerpt": "…yet \"Seedance Space\" is not in the model list - It lists \"Grok Video\" under \"OpenAI models\" -- which doesn't make any sense - It doesn't seem to actually have a new model, or…",
@@ -7144,17 +7163,6 @@
         "author": "jtfrench",
         "publishedAt": "2026-12-03T15:19:25.000Z",
         "url": "https://news.ycombinator.com/item?id=50747071"
-      },
-      {
-        "modelId": "grok",
-        "themes": [
-          "price"
-        ],
-        "excerpt": "…with premium accounts for Claude, ChatGPT, and Cursor/Grok. We encourage people to go to AI conferences + use budget to experiment with AI.We're an intrinsically motivated…",
-        "source": "Hacker News",
-        "author": "jbhatab",
-        "publishedAt": "2026-12-01T18:26:28.000Z",
-        "url": "https://news.ycombinator.com/item?id=50718897"
       },
       {
         "modelId": "llama",
@@ -7195,14 +7203,14 @@
       {
         "modelId": "llama",
         "themes": [
-          "speed",
-          "local"
+          "coding",
+          "writing"
         ],
-        "excerpt": "Sounds like the custom KV cache issue:there's a longstanding \"feature\" of llama.cpp where if you use KV cache quantisation other than BF16, Q8 or Q4 for both keys and values, it…",
+        "excerpt": "…gpu/model combo, upside is improved performance from the llama.cpp, vllm, sglang incumbents.Repo includes skill on how to build new kernels and optimise for your setup.I've…",
         "source": "Hacker News",
-        "author": "aand16",
-        "publishedAt": "2026-12-04T12:21:20.000Z",
-        "url": "https://news.ycombinator.com/item?id=50759818"
+        "author": "fish_n_chips",
+        "publishedAt": "2026-12-05T11:54:15.000Z",
+        "url": "https://news.ycombinator.com/item?id=50772603"
       },
       {
         "modelId": "deepseek",
