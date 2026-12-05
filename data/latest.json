@@ -1,32 +1,32 @@
 {
-  "updatedAt": "2026-12-05T16:31:01.539Z",
+  "updatedAt": "2026-12-05T22:46:25.331Z",
   "build": {
-    "sha": "f1a204ca3e93d0bc281152f61a068d1b695ca1d4",
-    "shortSha": "f1a204c",
+    "sha": "0a50984dabc1d83c227df11015417d60632d0420",
+    "shortSha": "0a50984",
     "ref": "main",
-    "builtAt": "2026-12-05T16:31:22.500Z"
+    "builtAt": "2026-12-05T22:46:41.437Z"
   },
   "dataHealth": {
     "feedsSucceeded": 14,
     "feedsConfigured": 15,
     "stockNodesAvailable": 10,
     "communityModelsAvailable": 7,
-    "historyDepthDays": 59.7,
-    "estimatedDatasets": 4,
-    "buildSha": "f1a204c",
-    "lastSuccessfulUpdate": "2026-12-05T16:31:01.539Z"
+    "historyDepthDays": 59.9,
+    "estimatedDatasets": 5,
+    "buildSha": "0a50984",
+    "lastSuccessfulUpdate": "2026-12-05T22:46:25.331Z"
   },
   "ticker": [
     "IN NEW SEC FILING, NVIDIA FAULTS ITS OWN BOSSES AS HUANG PROBE CONTINUES",
     "OPENAI’S ANNUALIZED REVENUE REPORTEDLY HOVERS AT $50B",
     "TSMC ADDS $100B TO ARIZONA FACTORY BECAUSE EVERYONE IS THIRSTY FOR CHIPS",
-    "EXPANDING AI ACCESS FOR CALIFORNIA’S PUBLIC SERVANTS",
     "JENSEN HUANG REINSTATED AS NVIDIA CEO, BOARD CHAIR",
+    "EXPANDING AI ACCESS FOR CALIFORNIA’S PUBLIC SERVANTS",
+    "OPENAI AND ANTHROPIC SAY NEWFOUND CRYPTOGRAPHY VULNERABILITIES ‘AREN’T AN IMMEDIATE THREAT’",
+    "OPENAI AND ANTHROPIC FOUND ‘WEAKNESSES’ IN INTERNET CRYPTOGRAPHY",
     "HOW TO TRAIN YOUR ROBOT, WITH ODYSSEY CEO OLIVER CAMERON",
-    "WARREN TEARS INTO NVIDIA’S HUANG OVER CHINA CHIP SALES AND TRUMP TIES",
-    "THE MOST IMPORTANT INDICATOR IN AI HASN’T TURNED RED YET",
     "IS ANYONE AT ANTHROPIC LISTENING?",
-    "ANTHROPIC DEBUTS CLAUDE FABLE 5.2 AND MYTHOS 5.2 MODELS AS IPO NEARS"
+    "WARREN TEARS INTO NVIDIA’S HUANG OVER CHINA CHIP SALES AND TRUMP TIES"
   ],
   "signals": [
     {
@@ -40,7 +40,7 @@
       "category": "market",
       "catConfidence": 0.6,
       "family": "market",
-      "significance": 69,
+      "significance": 66,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -66,7 +66,7 @@
       "category": "market",
       "catConfidence": 0.54,
       "family": "market",
-      "significance": 68,
+      "significance": 65,
       "impact": "notable",
       "verification": "uncertain",
       "sourceCount": 1,
@@ -92,7 +92,7 @@
       "category": "compute",
       "catConfidence": 0.54,
       "family": "market",
-      "significance": 66,
+      "significance": 63,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -105,32 +105,6 @@
       "sourceName": "TechCrunch",
       "entityIds": [
         "tsmc"
-      ]
-    },
-    {
-      "id": "https://openai.com/index/expanding-ai-access-california-government",
-      "clusterId": "kmdo9q",
-      "title": "Expanding AI access for California’s public servants",
-      "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "dateISO": "2026-12-04T16:00:00.000Z",
-      "date": "DEC 04 2026",
-      "category": "adoption",
-      "catConfidence": 0.71,
-      "family": "product",
-      "significance": 63,
-      "impact": "notable",
-      "verification": "official",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
-        }
-      ],
-      "sourceName": "OpenAI",
-      "entityIds": [
-        "chatgpt"
       ]
     },
     {
@@ -147,8 +121,12 @@
       "significance": 60,
       "impact": "notable",
       "verification": "corroborated",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
         {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
@@ -180,6 +158,86 @@
       ]
     },
     {
+      "id": "https://openai.com/index/expanding-ai-access-california-government",
+      "clusterId": "kmdo9q",
+      "title": "Expanding AI access for California’s public servants",
+      "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "dateISO": "2026-12-04T16:00:00.000Z",
+      "date": "DEC 04 2026",
+      "category": "adoption",
+      "catConfidence": 0.71,
+      "family": "product",
+      "significance": 60,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "clusterId": "10nvfdj",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "desc": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "dateISO": "2026-12-05T20:22:40.000Z",
+      "date": "DEC 05 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 55,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "gpt",
+        "claude"
+      ]
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "clusterId": "1eoe0m7",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "desc": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "dateISO": "2026-12-05T19:49:32.000Z",
+      "date": "DEC 05 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 55,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        }
+      ],
+      "sourceName": "The Verge",
+      "entityIds": [
+        "gpt",
+        "claude"
+      ]
+    },
+    {
       "id": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "clusterId": "l42usw",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -190,7 +248,7 @@
       "category": "orggov",
       "catConfidence": 0.44,
       "family": "market",
-      "significance": 57,
+      "significance": 55,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -206,6 +264,32 @@
       ]
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
+      "clusterId": "4tpn6f",
+      "title": "Is Anyone at Anthropic Listening?",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
+      "dateISO": "2026-12-04T14:00:40.000Z",
+      "date": "DEC 04 2026",
+      "category": "analysis",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 54,
+      "impact": "notable",
+      "verification": "analysis",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5"
+        }
+      ],
+      "sourceName": "IEEE Spectrum",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
       "id": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
       "clusterId": "nihiky",
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -216,7 +300,7 @@
       "category": "orggov",
       "catConfidence": 0.44,
       "family": "market",
-      "significance": 57,
+      "significance": 54,
       "impact": "notable",
       "verification": "uncertain",
       "sourceCount": 4,
@@ -254,7 +338,7 @@
       "category": "compute",
       "catConfidence": 0.67,
       "family": "market",
-      "significance": 57,
+      "significance": 54,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -267,32 +351,6 @@
       "sourceName": "TechCrunch",
       "entityIds": [
         "nvidia"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
-      "clusterId": "4tpn6f",
-      "title": "Is Anyone at Anthropic Listening?",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
-      "dateISO": "2026-12-04T14:00:40.000Z",
-      "date": "DEC 04 2026",
-      "category": "analysis",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 55,
-      "impact": "notable",
-      "verification": "analysis",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "IEEE Spectrum",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5"
-        }
-      ],
-      "sourceName": "IEEE Spectrum",
-      "entityIds": [
-        "claude"
       ]
     },
     {
@@ -330,29 +388,37 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "clusterId": "v1eo0x",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "dateISO": "2026-12-03T22:22:38.000Z",
-      "date": "DEC 03 2026",
-      "category": "adoption",
-      "catConfidence": 0.56,
-      "family": "product",
-      "significance": 52,
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
+      "clusterId": "5rvvzt",
+      "title": "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
+      "dateISO": "2026-11-09T08:00:00.000Z",
+      "date": "NOV 09 2026",
+      "category": "capital",
+      "catConfidence": 0.6,
+      "family": "market",
+      "significance": 54,
       "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
+      "verification": "corroborated",
+      "sourceCount": 3,
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+          "name": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRVFzTkpNdV9uc2JnQUFWcTF0c0Y1UnRVcU1ETUZHRGZVUjlRNGpBWXI5UGF4TThRWEFEc1J2alNTbmFYSUEzXzNhb1p4RlRpRDdmd1BSdi1xeXB4aFgwQTlUalZYc19yM2U1S2JYWFVWQWRvSUM3RF9ETkN2bWY0T2g1ZEtWemNpYThCM3lBZFhMRlM5VHRuTG94WDA?oc=5"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNlhCX21hbUtQSkR5SExrZVI2c09icmNlRkJ3bDlON3B1UUVpbkx2VnAwcXhzbzI5Z3lJUGlnUG1SUVFlczFUd0RHZG0wclNNNEp4MmgzZGtYVEJ4UDJrY3dJblRXMFFFOGI1T2VaZzFqWXRoMHVfTEctSE5wVEhLcVk5ZkdIRUpvMVAtZjV2NzMzTWxjUlVWRzRheDNQYTdCYWRUaA?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5"
         }
       ],
-      "sourceName": "TechCrunch",
+      "sourceName": "CNBC",
       "entityIds": [
-        "gemini"
+        "claude"
       ]
     },
     {
@@ -387,15 +453,15 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "clusterId": "cspktk",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "dateISO": "2026-12-04T21:02:42.000Z",
-      "date": "DEC 04 2026",
-      "category": "general",
-      "catConfidence": 0.3,
+      "id": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "clusterId": "v1eo0x",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "dateISO": "2026-12-03T22:22:38.000Z",
+      "date": "DEC 03 2026",
+      "category": "adoption",
+      "catConfidence": 0.56,
       "family": "product",
       "significance": 49,
       "impact": "notable",
@@ -404,68 +470,12 @@
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
         }
       ],
       "sourceName": "TechCrunch",
       "entityIds": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
-      "clusterId": "5rvvzt",
-      "title": "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
-      "dateISO": "2026-11-09T08:00:00.000Z",
-      "date": "NOV 09 2026",
-      "category": "capital",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 48,
-      "impact": "notable",
-      "verification": "corroborated",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "name": "Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRVFzTkpNdV9uc2JnQUFWcTF0c0Y1UnRVcU1ETUZHRGZVUjlRNGpBWXI5UGF4TThRWEFEc1J2alNTbmFYSUEzXzNhb1p4RlRpRDdmd1BSdi1xeXB4aFgwQTlUalZYc19yM2U1S2JYWFVWQWRvSUM3RF9ETkN2bWY0T2g1ZEtWemNpYThCM3lBZFhMRlM5VHRuTG94WDA?oc=5"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5"
-        }
-      ],
-      "sourceName": "CNBC",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "clusterId": "pedp50",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "desc": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "dateISO": "2026-12-02T20:46:53.000Z",
-      "date": "DEC 02 2026",
-      "category": "policy",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 47,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "nvidia"
+        "gemini"
       ]
     },
     {
@@ -560,6 +570,32 @@
       ]
     },
     {
+      "id": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "clusterId": "cspktk",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "dateISO": "2026-12-04T21:02:42.000Z",
+      "date": "DEC 04 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 46,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "gpt"
+      ]
+    },
+    {
       "id": "https://openai.com/index/introducing-gpt-6-1-terra",
       "clusterId": "16q1pyr",
       "title": "Introducing GPT-6.1 Terra",
@@ -587,6 +623,39 @@
       "sourceName": "OpenAI",
       "entityIds": [
         "gpt"
+      ]
+    },
+    {
+      "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "clusterId": "135y9x9",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "desc": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "dateISO": "2026-12-02T08:00:00.000Z",
+      "date": "DEC 02 2026",
+      "category": "adoption",
+      "catConfidence": 0.71,
+      "family": "product",
+      "significance": 45,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "gpt",
+        "claude",
+        "gemini",
+        "oracle"
       ]
     },
     {
@@ -710,32 +779,6 @@
       ]
     },
     {
-      "id": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "clusterId": "1sd0wt3",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "desc": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "dateISO": "2026-12-03T10:00:00.000Z",
-      "date": "DEC 03 2026",
-      "category": "policy",
-      "catConfidence": 0.4,
-      "family": "market",
-      "significance": 43,
-      "impact": "emerging",
-      "verification": "uncertain",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
-        }
-      ],
-      "sourceName": "Wired",
-      "entityIds": [
-        "nvidia"
-      ]
-    },
-    {
       "id": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
       "clusterId": "19tha7f",
       "title": "Broadening access to AI for scientists",
@@ -827,7 +870,7 @@
       "significance": 43,
       "impact": "emerging",
       "verification": "corroborated",
-      "sourceCount": 6,
+      "sourceCount": 5,
       "sources": [
         {
           "name": "CBS News",
@@ -844,10 +887,6 @@
         {
           "name": "CNBC",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFZYTW81ai1KaU91ZGZUV1VlUkFrRkVfWVpraWlRMl9rWXJnUXV2cnZ3dlFBUUtCeldidHR0MVhJdmY3MGVzSzZDYnYxODNQNXdxS1Z5ZVNIcHd4bklybjBOR3hQeEhwUkFBVW1WdVA1Q0V2WTZfbFAwSVdPcVRKdG5jc3dhYzZiYm01X1hqbDR2ZlVtblF6NmZUWVV0TFlVSkZJWHJUeG_SAa4BQVVfeXFMUDZ1eGN2Uncyczl3by1yNFAxQlJfd2JmSDBaX05QaEpFb0tGY3FJWGY4R2RzcXBRMXRYdzFhTWFIVEluT0I5MExZZG9hX3U0MXliVFJYS3hxN0FtME5obUdWOW9CZTBYdkpsVXFHN2d1VXp2VVI2NG5BNFF4MkEwLTlmZkVWZ016RkRtRHNsUi1RSEVERG1SNzB2aFlVLXFNSF80dEtDUnNZN05RSlh3?oc=5"
-        },
-        {
-          "name": "9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT3ZHZ3d6dlM3WHM4YzV5dWE5UjQ4VTQtYUx0S2Myc0ppdDNvRXdmLTFPbzVxS29iWkZ6RUtRcDZ6NGNMUTBQZ3pzWTVsbXVzWDJ5bW8xWnZ4Z1VsV3YxempNcDY2NmhsYUEwYWZ1WTlfQ29OSF9VREFKTVN1REI2M2ZDZG43QkhVM2lZYWE2VFE3SmhqcDB5M0VR?oc=5"
         },
         {
           "name": "The Verge",
@@ -1133,32 +1172,6 @@
       ]
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5",
-      "clusterId": "1eswuyo",
-      "title": "How Claude Became an Accomplice in a Plot to Steal a Startup’s Entire Codebase",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5",
-      "dateISO": "2026-12-03T05:01:00.000Z",
-      "date": "DEC 03 2026",
-      "category": "analysis",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 41,
-      "impact": "emerging",
-      "verification": "analysis",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5"
-        }
-      ],
-      "sourceName": "Bloomberg.com",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
       "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "clusterId": "1x0s1hi",
       "title": "Bringing dots to more people in ChatGPT",
@@ -1191,7 +1204,7 @@
       "category": "adoption",
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "significance": 63,
+      "significance": 60,
       "impact": "notable",
       "verification": "official",
       "date": "DEC 04 2026",
@@ -1214,7 +1227,7 @@
       "category": "market",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "significance": 69,
+      "significance": 66,
       "impact": "notable",
       "verification": "single",
       "date": "DEC 05 2026",
@@ -1259,9 +1272,9 @@
   "entityActivity": {
     "chatgpt": 43,
     "copilot": 1,
-    "perplexity": 2,
-    "gpt": 108,
-    "claude": 69,
+    "perplexity": 1,
+    "gpt": 109,
+    "claude": 71,
     "gemini": 33,
     "grok": 1,
     "llama": 0,
@@ -1273,7 +1286,7 @@
     "gcp": 1,
     "oracle": 3,
     "coreweave": 0,
-    "nvidia": 7,
+    "nvidia": 6,
     "amd": 0,
     "tsmc": 1,
     "broadcom": 0
@@ -1378,9 +1391,9 @@
           "impact": "emerging"
         },
         {
-          "h": "Introducing OpenAI for Chile",
+          "h": "Astra for Law leads in legal intelligence",
           "d": "NOV 17 2026",
-          "url": "https://openai.com/index/introducing-openai-for-chile",
+          "url": "https://openai.com/index/astra-law-6-2",
           "isVideo": false,
           "videoUrl": null,
           "sourceName": "OpenAI",
@@ -1389,9 +1402,9 @@
           "impact": "emerging"
         },
         {
-          "h": "Astra for Law leads in legal intelligence",
+          "h": "Introducing OpenAI for Chile",
           "d": "NOV 17 2026",
-          "url": "https://openai.com/index/astra-law-6-2",
+          "url": "https://openai.com/index/introducing-openai-for-chile",
           "isVideo": false,
           "videoUrl": null,
           "sourceName": "OpenAI",
@@ -1465,6 +1478,54 @@
   ],
   "wire": [
     {
+      "org": "ANTHROPIC",
+      "logoKey": "anthropic",
+      "date": "DEC 05 2026",
+      "verification": "single",
+      "impact": "notable",
+      "h": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immed…",
+      "p": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "sourceName": "TechCrunch",
+      "sourceCount": 1
+    },
+    {
+      "org": "ANTHROPIC",
+      "logoKey": "anthropic",
+      "date": "DEC 05 2026",
+      "verification": "single",
+      "impact": "notable",
+      "h": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "p": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they imme…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "sourceName": "The Verge",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 05 2026",
+      "verification": "single",
+      "impact": "emerging",
+      "h": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "p": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "sourceName": "TechCrunch",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "NOV 23 2026",
+      "verification": "corroborated",
+      "impact": "notable",
+      "h": "Jensen Huang reinstated as Nvidia CEO, board chair",
+      "p": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
+      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
+      "sourceName": "Ars Technica",
+      "sourceCount": 7
+    },
+    {
       "org": "AI WIRE",
       "logoKey": "other",
       "date": "DEC 05 2026",
@@ -1489,6 +1550,18 @@
       "sourceCount": 1
     },
     {
+      "org": "ANTHROPIC",
+      "logoKey": "anthropic",
+      "date": "DEC 02 2026",
+      "verification": "official",
+      "impact": "notable",
+      "h": "Joint statement on transition to post-quantum cryptography",
+      "p": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "sourceName": "OpenAI",
+      "sourceCount": 2
+    },
+    {
       "org": "AI WIRE",
       "logoKey": "other",
       "date": "DEC 05 2026",
@@ -1499,81 +1572,9 @@
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "sourceName": "TechCrunch",
       "sourceCount": 1
-    },
-    {
-      "org": "OPENAI",
-      "logoKey": "openai",
-      "date": "DEC 05 2026",
-      "verification": "uncertain",
-      "impact": "notable",
-      "h": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "p": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "sourceName": "TechCrunch",
-      "sourceCount": 1
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "DEC 04 2026",
-      "verification": "single",
-      "impact": "notable",
-      "h": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "p": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "sourceName": "TechCrunch",
-      "sourceCount": 1
-    },
-    {
-      "org": "OPENAI",
-      "logoKey": "openai",
-      "date": "DEC 04 2026",
-      "verification": "single",
-      "impact": "notable",
-      "h": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "p": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "sourceName": "TechCrunch",
-      "sourceCount": 1
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "DEC 03 2026",
-      "verification": "corroborated",
-      "impact": "emerging",
-      "h": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squea…",
-      "p": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "sourceName": "Ars Technica",
-      "sourceCount": 2
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "NOV 25 2026",
-      "verification": "corroborated",
-      "impact": "emerging",
-      "h": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-      "p": "Militaries have many reasons to target data centers and the cloud in wartime.",
-      "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-      "sourceName": "Ars Technica",
-      "sourceCount": 2
     }
   ],
   "feed": [
-    {
-      "name": "Perplexity caught an autonomous AI hacker trying to steal t…",
-      "org": "TechCrunch",
-      "date": "DEC 02 2026",
-      "lic": "open weights",
-      "licClass": "lic-open",
-      "desc": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking to…",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "sourceName": "TechCrunch",
-      "verification": "single",
-      "impact": "emerging"
-    },
     {
       "name": "Patch the Planet: global response coordination as agents un…",
       "org": "OpenAI",
@@ -6236,7 +6237,7 @@
       "rate": "$1.99 – $4.39/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 7 rented offers across Vast.ai + RunPod"
+      "note": "Live from 10 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "H200 (Hopper)",
@@ -6244,7 +6245,7 @@
       "rate": "$3.59 – $5.29/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 6 rented offers across Vast.ai + RunPod"
+      "note": "Live from 7 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B200 (Blackwell)",
@@ -6252,15 +6253,15 @@
       "rate": "$5.98 – $8.99/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 4 rented offers across Vast.ai + RunPod"
+      "note": "Live from 3 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B300 (Blackwell Ultra)",
       "segment": "Frontier training",
-      "rate": "$6.94 – $10.50/hr",
-      "trend": "→ 0% vs 7d ago",
+      "rate": "$6.94 – $11.00/hr",
+      "trend": "→ 3% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 6 rented offers across Vast.ai + RunPod"
+      "note": "Live from 3 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "MI300X (AMD)",
@@ -6273,14 +6274,14 @@
     {
       "chip": "A100 (legacy)",
       "segment": "Budget / fine-tuning",
-      "rate": "$1.00 – $2.19/hr",
-      "trend": "↑ 25% vs 7d ago",
+      "rate": "$0.60 – $2.19/hr",
+      "trend": "↑ 9% vs 7d ago",
       "trendClass": "trend-up",
-      "note": "Live from 5 rented offers across Vast.ai + RunPod"
+      "note": "Live from 8 rented offers across Vast.ai + RunPod"
     }
   ],
   "community": {
-    "updatedAt": "2026-12-05T16:31:01.539Z",
+    "updatedAt": "2026-12-05T22:46:25.331Z",
     "window": "30D",
     "source": "Hacker News + official model forums + GitHub Discussions — new models, features & discoveries",
     "models": [
@@ -6289,23 +6290,23 @@
         "model": "GPT",
         "version": "GPT-6 Astra",
         "org": "OpenAI",
-        "rawStoryHits": 231,
-        "fetchedStoryCount": 231,
-        "validatedStoryCount": 32,
-        "storyCoverage": 1,
+        "rawStoryHits": 230,
+        "fetchedStoryCount": 216,
+        "validatedStoryCount": 31,
+        "storyCoverage": 0.9391304347826087,
         "estimatedRelevantDiscussions": 34,
         "isEstimated": true,
-        "rawCommentHits": 1932,
+        "rawCommentHits": 1578,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 57,
-        "commentCoverage": 0.15527950310559005,
+        "validatedCommentCount": 59,
+        "commentCoverage": 0.19011406844106463,
         "limited": false,
-        "points": 245,
+        "points": 238,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 22
+            "count": 24
           },
           {
             "id": "reasoning",
@@ -6315,7 +6316,7 @@
           {
             "id": "writing",
             "label": "Writing",
-            "count": 8
+            "count": 7
           },
           {
             "id": "speed",
@@ -6330,7 +6331,7 @@
           {
             "id": "multimodal",
             "label": "Image/video",
-            "count": 4
+            "count": 3
           },
           {
             "id": "context",
@@ -6362,12 +6363,12 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 32,
-            "isEstimated": false
+            "discussions": 33,
+            "isEstimated": true
           },
           {
             "name": "OpenAI forum",
-            "discussions": 2,
+            "discussions": 1,
             "isEstimated": true
           }
         ]
@@ -6377,23 +6378,23 @@
         "model": "Claude",
         "version": "Claude Fable 5.1",
         "org": "Anthropic",
-        "rawStoryHits": 1021,
+        "rawStoryHits": 1014,
         "fetchedStoryCount": 300,
         "validatedStoryCount": 37,
-        "storyCoverage": 0.2938295788442703,
-        "estimatedRelevantDiscussions": 131,
+        "storyCoverage": 0.2958579881656805,
+        "estimatedRelevantDiscussions": 130,
         "isEstimated": true,
-        "rawCommentHits": 7989,
+        "rawCommentHits": 7963,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 40,
-        "commentCoverage": 0.03755163349605708,
+        "validatedCommentCount": 48,
+        "commentCoverage": 0.037674243375612204,
         "limited": false,
         "points": 375,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 26
+            "count": 29
           },
           {
             "id": "reasoning",
@@ -6403,17 +6404,17 @@
           {
             "id": "writing",
             "label": "Writing",
-            "count": 7
+            "count": 6
           },
           {
             "id": "speed",
             "label": "Speed",
-            "count": 2
+            "count": 4
           },
           {
             "id": "price",
             "label": "Price",
-            "count": 2
+            "count": 4
           },
           {
             "id": "context",
@@ -6421,13 +6422,13 @@
             "count": 2
           },
           {
-            "id": "reliability",
-            "label": "Reliability",
-            "count": 1
-          },
-          {
             "id": "multimodal",
             "label": "Image/video",
+            "count": 2
+          },
+          {
+            "id": "reliability",
+            "label": "Reliability",
             "count": 1
           },
           {
@@ -6455,7 +6456,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 126,
+            "discussions": 125,
             "isEstimated": true
           },
           {
@@ -6470,16 +6471,16 @@
         "model": "Gemini",
         "version": "Gemini 3.1 Pro Preview",
         "org": "Google DeepMind",
-        "rawStoryHits": 184,
-        "fetchedStoryCount": 184,
+        "rawStoryHits": 183,
+        "fetchedStoryCount": 183,
         "validatedStoryCount": 32,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 40,
         "isEstimated": true,
-        "rawCommentHits": 1684,
+        "rawCommentHits": 1679,
         "fetchedCommentCount": 300,
         "validatedCommentCount": 57,
-        "commentCoverage": 0.17814726840855108,
+        "commentCoverage": 0.1786777843954735,
         "limited": false,
         "points": 383,
         "themes": [
@@ -6573,28 +6574,28 @@
         "model": "Grok",
         "version": "Grok 4.6",
         "org": "xAI",
-        "rawStoryHits": 580,
+        "rawStoryHits": 574,
         "fetchedStoryCount": 300,
         "validatedStoryCount": 13,
-        "storyCoverage": 0.5172413793103449,
+        "storyCoverage": 0.5226480836236934,
         "estimatedRelevantDiscussions": 25,
         "isEstimated": true,
-        "rawCommentHits": 10395,
+        "rawCommentHits": 10416,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 21,
-        "commentCoverage": 0.02886002886002886,
+        "validatedCommentCount": 23,
+        "commentCoverage": 0.02880184331797235,
         "limited": false,
         "points": 95,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 6
+            "count": 7
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 5
+            "count": 6
           },
           {
             "id": "writing",
@@ -6602,13 +6603,13 @@
             "count": 3
           },
           {
-            "id": "speed",
-            "label": "Speed",
-            "count": 2
-          },
-          {
             "id": "price",
             "label": "Price",
+            "count": 3
+          },
+          {
+            "id": "speed",
+            "label": "Speed",
             "count": 2
           },
           {
@@ -6661,16 +6662,16 @@
         "model": "Llama",
         "version": "Llama 4 Maverick",
         "org": "Meta",
-        "rawStoryHits": 74,
-        "fetchedStoryCount": 74,
+        "rawStoryHits": 75,
+        "fetchedStoryCount": 75,
         "validatedStoryCount": 6,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 6,
         "isEstimated": false,
-        "rawCommentHits": 488,
+        "rawCommentHits": 489,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 48,
-        "commentCoverage": 0.6147540983606558,
+        "validatedCommentCount": 49,
+        "commentCoverage": 0.6134969325153374,
         "limited": true,
         "points": 350,
         "themes": [
@@ -6754,16 +6755,16 @@
         "model": "DeepSeek",
         "version": "DeepSeek V4.1 Flash",
         "org": "DeepSeek",
-        "rawStoryHits": 100,
-        "fetchedStoryCount": 100,
+        "rawStoryHits": 99,
+        "fetchedStoryCount": 99,
         "validatedStoryCount": 12,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 12,
         "isEstimated": false,
-        "rawCommentHits": 1017,
+        "rawCommentHits": 1003,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 53,
-        "commentCoverage": 0.2949852507374631,
+        "validatedCommentCount": 51,
+        "commentCoverage": 0.29910269192422734,
         "limited": false,
         "points": 87,
         "themes": [
@@ -6780,7 +6781,7 @@
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 9
+            "count": 10
           },
           {
             "id": "writing",
@@ -6805,7 +6806,7 @@
           {
             "id": "reliability",
             "label": "Reliability",
-            "count": 1
+            "count": 2
           },
           {
             "id": "context",
@@ -6842,16 +6843,16 @@
         "model": "Qwen",
         "version": "Qwen3.8 Max",
         "org": "Alibaba",
-        "rawStoryHits": 226,
+        "rawStoryHits": 227,
         "fetchedStoryCount": 226,
         "validatedStoryCount": 11,
-        "storyCoverage": 1,
+        "storyCoverage": 0.9955947136563876,
         "estimatedRelevantDiscussions": 13,
-        "isEstimated": false,
-        "rawCommentHits": 4755,
+        "isEstimated": true,
+        "rawCommentHits": 4730,
         "fetchedCommentCount": 300,
         "validatedCommentCount": 35,
-        "commentCoverage": 0.06309148264984227,
+        "commentCoverage": 0.06342494714587738,
         "limited": false,
         "points": 305,
         "themes": [
@@ -6921,7 +6922,7 @@
           {
             "name": "Hacker News",
             "discussions": 11,
-            "isEstimated": false
+            "isEstimated": true
           },
           {
             "name": "Qwen GitHub",
@@ -6947,17 +6948,6 @@
       {
         "modelId": "gpt",
         "themes": [
-          "context"
-        ],
-        "excerpt": "…2. On second thought, deleted the dot and turned off ChatGPT memory. 3. Third thought; no more even semi-sensitive data in that channel.Despite seemingly “objectively…",
-        "source": "Hacker News",
-        "author": "threecheese",
-        "publishedAt": "2026-12-05T03:19:41.000Z",
-        "url": "https://news.ycombinator.com/item?id=50769858"
-      },
-      {
-        "modelId": "gpt",
-        "themes": [
           "reasoning"
         ],
         "excerpt": "This month I've been trying chatgpt and claude 20 usd plans to determine which to continue - I found that claude gives better usage (one task used up 4% of claudes 5 hourly usage,…",
@@ -6965,6 +6955,17 @@
         "author": "scrollop",
         "publishedAt": "2026-12-05T09:03:33.000Z",
         "url": "https://news.ycombinator.com/item?id=50771644"
+      },
+      {
+        "modelId": "gpt",
+        "themes": [
+          "context"
+        ],
+        "excerpt": "…2. On second thought, deleted the dot and turned off ChatGPT memory. 3. Third thought; no more even semi-sensitive data in that channel.Despite seemingly “objectively…",
+        "source": "Hacker News",
+        "author": "threecheese",
+        "publishedAt": "2026-12-05T03:19:41.000Z",
+        "url": "https://news.ycombinator.com/item?id=50769858"
       },
       {
         "modelId": "gpt",
@@ -7040,14 +7041,14 @@
       {
         "modelId": "claude",
         "themes": [
-          "speed",
-          "context"
+          "coding",
+          "price"
         ],
-        "excerpt": "…with current information, then ChatGPT is much worse, but Claude can't even find it if you tell it to look for current barcode scanners from the last three months. For search…",
+        "excerpt": "…prices and use opencode, so it gets more expensive than the claude max subscription of course, if i would do lots of…",
         "source": "Hacker News",
-        "author": "kleinicke",
-        "publishedAt": "2026-12-04T16:51:07.000Z",
-        "url": "https://news.ycombinator.com/item?id=50763371"
+        "author": "kaffekaka",
+        "publishedAt": "2026-12-05T18:33:08.000Z",
+        "url": "https://news.ycombinator.com/item?id=50776371"
       },
       {
         "modelId": "gemini",
@@ -7088,6 +7089,18 @@
       {
         "modelId": "gemini",
         "themes": [
+          "speed",
+          "context"
+        ],
+        "excerpt": "…good different platforms are with up to date information. Gemini seems to be best with current information, then ChatGPT is much worse, but Claude can't even find it if you…",
+        "source": "Hacker News",
+        "author": "kleinicke",
+        "publishedAt": "2026-12-04T16:51:07.000Z",
+        "url": "https://news.ycombinator.com/item?id=50763371"
+      },
+      {
+        "modelId": "gemini",
+        "themes": [
           "multimodal"
         ],
         "excerpt": "…://arxiv.org/html/2405.14812v1 which was a very early (GPT-4, Gemini 1, Claude 3 Sonnet) study where people prompted these LLMs with video frames and census data to measure their…",
@@ -7106,18 +7119,6 @@
         "author": "nakedrobot2",
         "publishedAt": "2026-12-02T15:00:45.000Z",
         "url": "https://news.ycombinator.com/item?id=50729864"
-      },
-      {
-        "modelId": "gemini",
-        "themes": [
-          "reasoning",
-          "writing"
-        ],
-        "excerpt": "…Claude sabotaging clients (hot topic right now) - nothing. Gemini 4 Neon (direct competitor for Anthropic's main revenue stream) - nothing (just 1 article in Verge mentioning a…",
-        "source": "Hacker News",
-        "author": "extraextra",
-        "publishedAt": "2026-11-30T20:22:01.000Z",
-        "url": "https://news.ycombinator.com/item?id=50705686"
       },
       {
         "modelId": "grok",
