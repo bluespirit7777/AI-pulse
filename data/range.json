@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T02:48:54.885Z",
-  "historyDepthDays": 59.1,
+  "generatedAt": "2026-12-07T13:03:03.698Z",
+  "historyDepthDays": 59.5,
   "ranges": {
     "24H": {
       "entityActivity": {
         "chatgpt": 0,
         "copilot": 0,
         "perplexity": 0,
-        "gpt": 0,
+        "gpt": 1,
         "claude": 0,
         "gemini": 0,
         "grok": 0,
@@ -29,7 +29,7 @@
         "chatgpt": 0,
         "copilot": 0,
         "perplexity": 0,
-        "gpt": -6,
+        "gpt": -5,
         "claude": -6,
         "gemini": 0,
         "grok": 0,
@@ -48,8 +48,7 @@
         "broadcom": 0
       },
       "categoryCounts": {
-        "policy": 2,
-        "general": 4,
+        "general": 6,
         "orggov": 2,
         "product": 2,
         "capital": 1
@@ -59,6 +58,11 @@
           "id": "nvidia",
           "count": 2,
           "delta": 2
+        },
+        {
+          "id": "gpt",
+          "count": 1,
+          "delta": -5
         }
       ],
       "eventCount": 11,
@@ -66,19 +70,19 @@
     },
     "7D": {
       "entityActivity": {
-        "chatgpt": 19,
+        "chatgpt": 16,
         "copilot": 0,
         "perplexity": 3,
-        "gpt": 80,
-        "claude": 163,
+        "gpt": 73,
+        "claude": 151,
         "gemini": 57,
         "grok": 0,
         "llama": 0,
         "deepseek": 0,
         "qwen": 0,
-        "mistral": 8,
+        "mistral": 0,
         "azure": 0,
-        "aws": 25,
+        "aws": 20,
         "gcp": 0,
         "oracle": 8,
         "coreweave": 0,
@@ -88,19 +92,19 @@
         "broadcom": 0
       },
       "entityDelta": {
-        "chatgpt": -1,
+        "chatgpt": -7,
         "copilot": 0,
         "perplexity": 3,
-        "gpt": -11,
-        "claude": -68,
+        "gpt": 4,
+        "claude": -82,
         "gemini": 29,
-        "grok": -18,
+        "grok": -15,
         "llama": 0,
         "deepseek": 0,
         "qwen": 0,
-        "mistral": 8,
+        "mistral": -8,
         "azure": 0,
-        "aws": 21,
+        "aws": 11,
         "gcp": 0,
         "oracle": 8,
         "coreweave": 0,
@@ -110,14 +114,14 @@
         "broadcom": 0
       },
       "categoryCounts": {
-        "research": 42,
-        "general": 302,
         "policy": 38,
+        "research": 40,
         "product": 29,
-        "adoption": 48,
-        "capital": 27,
+        "adoption": 40,
         "market": 28,
         "orggov": 26,
+        "general": 283,
+        "capital": 19,
         "analysis": 21,
         "opensource": 8,
         "compute": 9
@@ -125,13 +129,13 @@
       "topEntities": [
         {
           "id": "claude",
-          "count": 163,
-          "delta": -68
+          "count": 151,
+          "delta": -82
         },
         {
           "id": "gpt",
-          "count": 80,
-          "delta": -11
+          "count": 73,
+          "delta": 4
         },
         {
           "id": "gemini",
@@ -145,26 +149,26 @@
         },
         {
           "id": "aws",
-          "count": 25,
-          "delta": 21
+          "count": 20,
+          "delta": 11
         },
         {
           "id": "chatgpt",
-          "count": 19,
-          "delta": -1
-        },
-        {
-          "id": "mistral",
-          "count": 8,
-          "delta": 8
+          "count": 16,
+          "delta": -7
         },
         {
           "id": "oracle",
           "count": 8,
           "delta": 8
+        },
+        {
+          "id": "perplexity",
+          "count": 3,
+          "delta": 3
         }
       ],
-      "eventCount": 578,
+      "eventCount": 541,
       "previousWindowComplete": true
     },
     "30D": {
@@ -172,8 +176,8 @@
         "chatgpt": 388,
         "copilot": 20,
         "perplexity": 22,
-        "gpt": 905,
-        "claude": 1372,
+        "gpt": 906,
+        "claude": 1359,
         "gemini": 606,
         "grok": 37,
         "llama": 0,
@@ -192,27 +196,27 @@
       },
       "entityDelta": {},
       "categoryCounts": {
-        "analysis": 280,
-        "general": 2525,
         "compute": 120,
-        "capital": 323,
-        "research": 273,
+        "general": 2520,
         "orggov": 182,
-        "product": 553,
+        "product": 554,
         "policy": 167,
         "adoption": 279,
+        "analysis": 276,
+        "research": 270,
         "market": 239,
+        "capital": 319,
         "opensource": 42
       },
       "topEntities": [
         {
           "id": "claude",
-          "count": 1372,
+          "count": 1359,
           "delta": null
         },
         {
           "id": "gpt",
-          "count": 905,
+          "count": 906,
           "delta": null
         },
         {
@@ -246,7 +250,7 @@
           "delta": null
         }
       ],
-      "eventCount": 4983,
+      "eventCount": 4968,
       "previousWindowComplete": false
     }
   },
@@ -1200,12 +1204,12 @@
       "counts": {
         "orggov": 8,
         "compute": 4,
-        "general": 180,
+        "general": 186,
         "capital": 12,
         "market": 14,
         "policy": 10,
         "adoption": 23,
-        "product": 32,
+        "product": 33,
         "research": 17,
         "analysis": 28,
         "opensource": 3
