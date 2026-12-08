@@ -1,49 +1,102 @@
 {
-  "updatedAt": "2026-12-07T13:03:03.698Z",
+  "updatedAt": "2026-12-08T02:53:56.678Z",
   "build": {
-    "sha": "5a58c94ad642e785dd96fde763039477707c1721",
-    "shortSha": "5a58c94",
+    "sha": "2b6296f05cf0209d5bdfadb09042c6bac76e764e",
+    "shortSha": "2b6296f",
     "ref": "main",
-    "builtAt": "2026-12-07T13:03:27.465Z"
+    "builtAt": "2026-12-08T02:54:17.402Z"
   },
   "dataHealth": {
     "feedsSucceeded": 14,
     "feedsConfigured": 15,
     "stockNodesAvailable": 10,
     "communityModelsAvailable": 7,
-    "historyDepthDays": 59.5,
+    "historyDepthDays": 59.1,
     "estimatedDatasets": 4,
-    "buildSha": "5a58c94",
-    "lastSuccessfulUpdate": "2026-12-07T13:03:03.698Z"
+    "buildSha": "2b6296f",
+    "lastSuccessfulUpdate": "2026-12-08T02:53:56.678Z"
   },
   "ticker": [
-    "JENSEN HUANG REINSTATED AS NVIDIA CEO, BOARD CHAIR",
+    "NVIDIA’S SECRET DEAL WITH BEIJING REGULATORS HELPED CHINESE AI LABS CATCH UP",
+    "JOIN GOOGLE AND KAGGLE’S NEW AI EVALUATION INTENSIVE",
+    "JENSEN HUANG’S STORY KEEPS CHANGING",
     "ANTHROPIC RELEASES FIRST FRONTIER MODELS SINCE AMODEI'S CALL FOR SLOWDOWN AS IPO BUZZ BUILDS",
-    "HUANG EXPLAINS WHY NVIDIA BANNED MEGASPEED IN JUNE 2025",
-    "OPENAI’S CHIEF SCIENTIST: “WE MUST ESTABLISH A STOPPING POINT”",
+    "NVIDIA, MICROSOFT, AND OPENAI TEAM UP TO CONNECT AI AGENTS",
+    "OPENAI SEEKS TO DISMISS SCHOOL SHOOTING LAWSUITS AS JUDGE REJECTS BID TO SEAL CHATGPT CONVERSATIONS",
     "ANTHROPIC LAUNCHES NEW CLAUDE FABLE AND MYTHOS 5.2 MODELS",
-    "ATTORNEY GENERAL TODD BLANCHE DOESN’T THINK NVIDIA COMMITTED ANY CRIMES",
-    "CLAUDE SAYS ANTHROPIC'S IPO IS A BUY. CHATGPT DISAGREES",
-    "IN NEW SEC FILING, NVIDIA FAULTS ITS OWN BOSSES AS HUANG PROBE CONTINUES",
-    "OPENAI AND SERVICENOW EXPAND PARTNERSHIP ACROSS ENTERPRISE WORKFLOWS",
-    "CREDIT SAISON ACHIEVES 954% ROI IN A CHATGPT ENTERPRISE PILOT"
+    "OPENAI’S CHIEF SCIENTIST: “WE MUST ESTABLISH A STOPPING POINT”",
+    "INSTINCT AND DOORDASH TEAM UP FOR AGENT-LED DELIVERIES",
+    "TESLA, SPACEX CALL OFF MERGER OVER DISAGREEMENTS ON VALUATION"
   ],
   "signals": [
     {
-      "id": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "clusterId": "3i9xgk",
-      "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "desc": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "dateISO": "2026-11-23T15:46:18.000Z",
-      "date": "NOV 23 2026",
+      "id": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "clusterId": "1mzgzgh",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "desc": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "dateISO": "2026-12-07T21:23:35.000Z",
+      "date": "DEC 07 2026",
+      "category": "policy",
+      "catConfidence": 0.67,
+      "family": "market",
+      "significance": 77,
+      "impact": "high",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "deepseek",
+        "nvidia"
+      ]
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "clusterId": "8h7j93",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "desc": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "dateISO": "2026-12-07T18:00:00.000Z",
+      "date": "DEC 07 2026",
+      "category": "product",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 69,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        }
+      ],
+      "sourceName": "Google",
+      "entityIds": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "clusterId": "1rgkouy",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "dateISO": "2026-12-03T22:13:08.000Z",
+      "date": "DEC 03 2026",
       "category": "orggov",
-      "catConfidence": 0.75,
+      "catConfidence": 0.67,
       "family": "market",
       "significance": 60,
       "impact": "notable",
       "verification": "corroborated",
-      "sourceCount": 8,
+      "sourceCount": 5,
       "sources": [
         {
           "name": "TechCrunch",
@@ -62,23 +115,11 @@
           "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
         },
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-        },
-        {
           "name": "Wired",
           "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/"
         }
       ],
-      "sourceName": "Ars Technica",
+      "sourceName": "Wired",
       "entityIds": [
         "nvidia"
       ]
@@ -122,62 +163,56 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "clusterId": "1ogk0r8",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "desc": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "dateISO": "2026-12-03T16:40:08.000Z",
-      "date": "DEC 03 2026",
-      "category": "compute",
-      "catConfidence": 0.54,
-      "family": "market",
-      "significance": 56,
-      "impact": "notable",
-      "verification": "corroborated",
-      "sourceCount": 3,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "nvidia"
-      ]
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "clusterId": "1fh1ndt",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "desc": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "dateISO": "2026-12-07T11:21:08.000Z",
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "clusterId": "ej43om",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "desc": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "dateISO": "2026-12-07T18:26:12.000Z",
       "date": "DEC 07 2026",
       "category": "general",
       "catConfidence": 0.3,
       "family": "product",
-      "significance": 55,
+      "significance": 54,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
       "sources": [
         {
-          "name": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
         }
       ],
-      "sourceName": "MIT Technology Review",
+      "sourceName": "The Verge",
       "entityIds": [
+        "gpt",
+        "nvidia"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "clusterId": "1rt325w",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "desc": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "dateISO": "2026-12-07T15:47:33.000Z",
+      "date": "DEC 07 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 53,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "chatgpt",
         "gpt"
       ]
     },
@@ -216,87 +251,80 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "clusterId": "8txa3o",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "desc": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "dateISO": "2026-12-06T20:29:22.000Z",
-      "date": "DEC 06 2026",
+      "id": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "clusterId": "1fh1ndt",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "desc": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "dateISO": "2026-12-07T11:21:08.000Z",
+      "date": "DEC 07 2026",
       "category": "general",
       "catConfidence": 0.3,
       "family": "product",
-      "significance": 51,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "nvidia"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOQkpIcTdUQTA1ZWJqVUh5Z3gxZ0NYVmMweHhFX3paZm1KWDJNblhKVEozTmIxZTdMX3YwLVNxUklhekF4ZENmY08xNk5zYmhDeTFxUWk1aVNWWWlnM0tMU0pscXhzeFpGZG9ZTERWZWs?oc=5",
-      "clusterId": "odwitk",
-      "title": "Claude says Anthropic's IPO is a buy. ChatGPT disagrees",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOQkpIcTdUQTA1ZWJqVUh5Z3gxZ0NYVmMweHhFX3paZm1KWDJNblhKVEozTmIxZTdMX3YwLVNxUklhekF4ZENmY08xNk5zYmhDeTFxUWk1aVNWWWlnM0tMU0pscXhzeFpGZG9ZTERWZWs?oc=5",
-      "dateISO": "2026-10-26T07:00:00.000Z",
-      "date": "OCT 26 2026",
-      "category": "capital",
-      "catConfidence": 0.75,
-      "family": "market",
       "significance": 50,
       "impact": "notable",
-      "verification": "corroborated",
-      "sourceCount": 2,
+      "verification": "single",
+      "sourceCount": 1,
       "sources": [
         {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOQkpIcTdUQTA1ZWJqVUh5Z3gxZ0NYVmMweHhFX3paZm1KWDJNblhKVEozTmIxZTdMX3YwLVNxUklhekF4ZENmY08xNk5zYmhDeTFxUWk1aVNWWWlnM0tMU0pscXhzeFpGZG9ZTERWZWs?oc=5"
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSU91RXFjTktnUkEyQlRXY3FOdEJBTWNyVVg5QjB4Y0hNaVBFczJSZXdqNXpZWHRxNDBFa0JTWGNSSlhJdFFqSFdXWDVVX01KRTU2Ni1MdU5oYTVGZlBVQjRoYmxIcEI2OUs3UkQ2YjFfdWtUaXFYNFAteTkxaFhUOHBXZ0NaUy1nWnFZREhhaXc5VnhoZW5fVmlVSGVwU3ZhQUJLdE5hU3FSbklJVE1HVzNvUW5jNUh0d0h3TQ?oc=5"
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
         }
       ],
-      "sourceName": "Axios",
+      "sourceName": "MIT Technology Review",
       "entityIds": [
-        "chatgpt",
-        "claude"
+        "gpt"
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "clusterId": "12h6rmx",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "dateISO": "2026-12-05T01:29:08.000Z",
-      "date": "DEC 05 2026",
-      "category": "market",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 48,
+      "id": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "clusterId": "11es64n",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "desc": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "dateISO": "2026-12-07T23:21:34.000Z",
+      "date": "DEC 07 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 49,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
         }
       ],
       "sourceName": "TechCrunch",
       "entityIds": [
-        "nvidia"
+        "amd"
       ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "clusterId": "ddw1du",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "desc": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "dateISO": "2026-12-07T14:09:15.000Z",
+      "date": "DEC 07 2026",
+      "category": "capital",
+      "catConfidence": 0.71,
+      "family": "market",
+      "significance": 47,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": []
     },
     {
       "id": "https://openai.com/index/openai-servicenow-partnership-expansion",
@@ -390,15 +418,15 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "clusterId": "sb8fz1",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "desc": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "dateISO": "2026-12-06T21:42:49.000Z",
-      "date": "DEC 06 2026",
+      "id": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "clusterId": "12rwlkt",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "desc": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "dateISO": "2026-12-07T13:00:00.000Z",
+      "date": "DEC 07 2026",
       "category": "capital",
-      "catConfidence": 0.6,
+      "catConfidence": 0.87,
       "family": "market",
       "significance": 46,
       "impact": "notable",
@@ -407,37 +435,11 @@
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
         }
       ],
       "sourceName": "TechCrunch",
       "entityIds": []
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "clusterId": "1xnuyfh",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "desc": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "dateISO": "2026-12-05T00:14:47.000Z",
-      "date": "DEC 05 2026",
-      "category": "market",
-      "catConfidence": 0.54,
-      "family": "market",
-      "significance": 46,
-      "impact": "notable",
-      "verification": "uncertain",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "gpt"
-      ]
     },
     {
       "id": "https://openai.com/index/introducing-gpt-6-1-terra",
@@ -467,6 +469,56 @@
       "sourceName": "OpenAI",
       "entityIds": [
         "gpt"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "clusterId": "1md9spf",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "desc": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "dateISO": "2026-12-07T14:00:00.000Z",
+      "date": "DEC 07 2026",
+      "category": "opensource",
+      "catConfidence": 0.5,
+      "family": "product",
+      "significance": 45,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": []
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "clusterId": "8txa3o",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "desc": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "dateISO": "2026-12-06T20:29:22.000Z",
+      "date": "DEC 06 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 45,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "nvidia"
       ]
     },
     {
@@ -623,82 +675,6 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "clusterId": "1jjniaq",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "desc": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "dateISO": "2026-12-04T22:07:35.000Z",
-      "date": "DEC 04 2026",
-      "category": "compute",
-      "catConfidence": 0.54,
-      "family": "market",
-      "significance": 44,
-      "impact": "emerging",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "tsmc"
-      ]
-    },
-    {
-      "id": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "clusterId": "3upp47",
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "desc": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "dateISO": "2026-12-06T12:00:00.000Z",
-      "date": "DEC 06 2026",
-      "category": "policy",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 43,
-      "impact": "emerging",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
-        }
-      ],
-      "sourceName": "Wired",
-      "entityIds": []
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "clusterId": "blk8jr",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "desc": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "dateISO": "2026-12-03T19:59:55.000Z",
-      "date": "DEC 03 2026",
-      "category": "compute",
-      "catConfidence": 0.67,
-      "family": "market",
-      "significance": 43,
-      "impact": "emerging",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "nvidia"
-      ]
-    },
-    {
       "id": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
       "clusterId": "19tha7f",
       "title": "Broadening access to AI for scientists",
@@ -777,6 +753,33 @@
       ]
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOQkpIcTdUQTA1ZWJqVUh5Z3gxZ0NYVmMweHhFX3paZm1KWDJNblhKVEozTmIxZTdMX3YwLVNxUklhekF4ZENmY08xNk5zYmhDeTFxUWk1aVNWWWlnM0tMU0pscXhzeFpGZG9ZTERWZWs?oc=5",
+      "clusterId": "odwitk",
+      "title": "Claude says Anthropic's IPO is a buy. ChatGPT disagrees",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOQkpIcTdUQTA1ZWJqVUh5Z3gxZ0NYVmMweHhFX3paZm1KWDJNblhKVEozTmIxZTdMX3YwLVNxUklhekF4ZENmY08xNk5zYmhDeTFxUWk1aVNWWWlnM0tMU0pscXhzeFpGZG9ZTERWZWs?oc=5",
+      "dateISO": "2026-10-26T07:00:00.000Z",
+      "date": "OCT 26 2026",
+      "category": "capital",
+      "catConfidence": 0.75,
+      "family": "market",
+      "significance": 43,
+      "impact": "emerging",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOQkpIcTdUQTA1ZWJqVUh5Z3gxZ0NYVmMweHhFX3paZm1KWDJNblhKVEozTmIxZTdMX3YwLVNxUklhekF4ZENmY08xNk5zYmhDeTFxUWk1aVNWWWlnM0tMU0pscXhzeFpGZG9ZTERWZWs?oc=5"
+        }
+      ],
+      "sourceName": "Axios",
+      "entityIds": [
+        "chatgpt",
+        "claude"
+      ]
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFZYTW81ai1KaU91ZGZUV1VlUkFrRkVfWVpraWlRMl9rWXJnUXV2cnZ3dlFBUUtCeldidHR0MVhJdmY3MGVzSzZDYnYxODNQNXdxS1Z5ZVNIcHd4bklybjBOR3hQeEhwUkFBVW1WdVA1Q0V2WTZfbFAwSVdPcVRKdG5jc3dhYzZiYm01X1hqbDR2ZlVtblF6NmZUWVV0TFlVSkZJWHJUeG_SAa4BQVVfeXFMUDZ1eGN2Uncyczl3by1yNFAxQlJfd2JmSDBaX05QaEpFb0tGY3FJWGY4R2RzcXBRMXRYdzFhTWFIVEluT0I5MExZZG9hX3U0MXliVFJYS3hxN0FtME5obUdWOW9CZTBYdkpsVXFHN2d1VXp2VVI2NG5BNFF4MkEwLTlmZkVWZ016RkRtRHNsUi1RSEVERG1SNzB2aFlVLXFNSF80dEtDUnNZN05RSlh3?oc=5",
       "clusterId": "1fkr9y6",
       "title": "Anthropic announces preview of Claude Duet, a personal AI agent to take on Muse, Dots",
@@ -819,29 +822,29 @@
       ]
     },
     {
-      "id": "https://openai.com/index/expanding-ai-access-california-government",
-      "clusterId": "kmdo9q",
-      "title": "Expanding AI access for California’s public servants",
-      "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "dateISO": "2026-12-04T16:00:00.000Z",
-      "date": "DEC 04 2026",
-      "category": "adoption",
-      "catConfidence": 0.71,
-      "family": "product",
+      "id": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "clusterId": "12h6rmx",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "dateISO": "2026-12-05T01:29:08.000Z",
+      "date": "DEC 05 2026",
+      "category": "market",
+      "catConfidence": 0.6,
+      "family": "market",
       "significance": 42,
       "impact": "emerging",
-      "verification": "official",
+      "verification": "single",
       "sourceCount": 1,
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
         }
       ],
-      "sourceName": "OpenAI",
+      "sourceName": "TechCrunch",
       "entityIds": [
-        "chatgpt"
+        "nvidia"
       ]
     },
     {
@@ -1118,78 +1121,55 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "clusterId": "9l4eqi",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "desc": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "dateISO": "2026-12-06T16:32:36.000Z",
-      "date": "DEC 06 2026",
-      "category": "orggov",
-      "catConfidence": 0.67,
+      "id": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "clusterId": "1xnuyfh",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "desc": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "dateISO": "2026-12-05T00:14:47.000Z",
+      "date": "DEC 05 2026",
+      "category": "market",
+      "catConfidence": 0.54,
       "family": "market",
       "significance": 41,
       "impact": "emerging",
-      "verification": "single",
+      "verification": "uncertain",
       "sourceCount": 1,
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": []
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "clusterId": "e9qlp9",
-      "title": "YouTube is demonetizing AI music",
-      "desc": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "dateISO": "2026-12-06T16:21:15.000Z",
-      "date": "DEC 06 2026",
-      "category": "product",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 41,
-      "impact": "emerging",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-        }
-      ],
-      "sourceName": "The Verge",
-      "entityIds": []
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "clusterId": "10nvfdj",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "desc": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "dateISO": "2026-12-05T20:22:40.000Z",
-      "date": "DEC 05 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 41,
-      "impact": "emerging",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         }
       ],
       "sourceName": "TechCrunch",
       "entityIds": [
-        "gpt",
-        "claude"
+        "gpt"
+      ]
+    },
+    {
+      "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "clusterId": "1x0s1hi",
+      "title": "Bringing dots to more people in ChatGPT",
+      "desc": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "dateISO": "2026-12-02T00:00:00.000Z",
+      "date": "DEC 02 2026",
+      "category": "product",
+      "catConfidence": 0.67,
+      "family": "product",
+      "significance": 41,
+      "impact": "emerging",
+      "verification": "official",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "chatgpt"
       ]
     }
   ],
@@ -1197,84 +1177,49 @@
     {
       "family": "product",
       "category": "product",
-      "title": "Anthropic launches new Claude Fable and Mythos 5.2 models",
-      "summary": "Anthropic launches new Claude Fable and Mythos 5.2 models",
-      "significance": 52,
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "significance": 69,
       "impact": "notable",
       "verification": "official",
-      "date": "NOV 09 2026",
-      "dateISO": "2026-11-09T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWctMWdSek1tY1pVaWg4SXBfcHFRR0VYTHprRUI4OHFNZWs1VGp2YU5yUVJQdDNSVkVXS01uMmx0b0dOemlFZjFQNUVibmN3UkU2VkpvWDFkUG1qNnpobDZiVkF3VjlUOVBfdzNfVWJLcm52a2VIcjhJMDY0ZUg1dnJjR2dqZTdxQjh2N18wY3BhS2ctN0k3RA?oc=5",
-      "sourceCount": 3,
+      "date": "DEC 07 2026",
+      "dateISO": "2026-12-07T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "sourceCount": 1,
       "sources": [
         {
-          "name": "Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUGhIZlEzczZ3OTFxcjBiRFJLUDhrZjhGM1hKRHdQWnYzV05NQUh0Y19Nb2d6WHlQNWR6UkZmWEp0YlE4endwZXJTdVNwUmN3LXQxUU5MaTFaQldqZkZNZjFHZWNiZFN6LV9UdQ?oc=5"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWctMWdSek1tY1pVaWg4SXBfcHFRR0VYTHprRUI4OHFNZWs1VGp2YU5yUVJQdDNSVkVXS01uMmx0b0dOemlFZjFQNUVibmN3UkU2VkpvWDFkUG1qNnpobDZiVkF3VjlUOVBfdzNfVWJLcm52a2VIcjhJMDY0ZUg1dnJjR2dqZTdxQjh2N18wY3BhS2ctN0k3RA?oc=5"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZXh5WWJvWmxMbkZBakNhNWhkR3R2YnFvS2Uwc3JuOFlPOGh0aU1mbWZXZEJJU0xuRDZ2TW1nLXdyMWxnWllFcnRnRGlHWDJBdWUxdHJaR1NIZDc5Y0djdEliTUhGTDlxazlFbER1cmZyTk9udlJ1eHJxRHo1cmlKV2QtMW0yVTFaVk55dFJJVE9DRVYyM21nMXl0eEVzVEVxR1lVVGJWb2lzNDl1MmJONWVsc2ZET2VST3dEUUxGQWdIeFFkQjB6TnlKY0M5WmFqck80Q1VaSHQ?oc=5"
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
         }
       ],
       "entityIds": [
-        "claude"
+        "gemini"
       ],
       "whyItMatters": "A new release raises the bar rivals are measured against and gives developers something to build on now."
     },
     {
       "family": "market",
-      "category": "orggov",
-      "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "summary": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "significance": 60,
-      "impact": "notable",
-      "verification": "corroborated",
-      "date": "NOV 23 2026",
-      "dateISO": "2026-11-23T15:46:18.000Z",
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "sourceCount": 8,
+      "category": "policy",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "significance": 77,
+      "impact": "high",
+      "verification": "single",
+      "date": "DEC 07 2026",
+      "dateISO": "2026-12-07T21:23:35.000Z",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "sourceCount": 1,
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-        },
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/"
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
         }
       ],
       "entityIds": [
+        "deepseek",
         "nvidia"
       ],
-      "whyItMatters": "Governance changes shape how a lab makes its biggest calls."
+      "whyItMatters": "If it holds up, new rules here can change what products are allowed to ship, and in which markets."
     },
     {
       "family": "research",
@@ -1304,21 +1249,21 @@
     "chatgpt": 40,
     "copilot": 1,
     "perplexity": 1,
-    "gpt": 107,
-    "claude": 70,
+    "gpt": 109,
+    "claude": 69,
     "gemini": 32,
-    "grok": 1,
+    "grok": 0,
     "llama": 0,
-    "deepseek": 0,
+    "deepseek": 1,
     "qwen": 0,
-    "mistral": 1,
+    "mistral": 0,
     "azure": 1,
     "aws": 6,
     "gcp": 1,
-    "oracle": 3,
+    "oracle": 2,
     "coreweave": 0,
     "nvidia": 7,
-    "amd": 0,
+    "amd": 1,
     "tsmc": 1,
     "broadcom": 0
   },
@@ -1337,17 +1282,6 @@
           "sourceCount": 2,
           "verification": "corroborated",
           "impact": "notable"
-        },
-        {
-          "h": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes",
-          "d": "NOV 23 2026",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG1KWnZ3U0RzWUpsWUplSWlGLXBqaDNmOURyZjE0NW1qblJCa2cwSDh3cDNnY1hGZ3MxNGVreFVCWjlsTldla2NFdmhzczU0bzJHdndGUXVwV3VSTzNyVFVzbk9XQWljdzhWMkZZQmpTQzc1eFphb0xOcHpvQXZzbzFPWE9kQ1otOHfSAYoBQVVfeXFMTVRtSlp2d1NEc1lKbFlKZUlpRi1wamgzZjlEcmYxNDVtam5SQmtnMEg4d3AzZ2NYRmdzMTRla3hVQlo5bE5XZWtjRXZoc3M1NG8yR3Z3RlF1cFd1Uk8zclRVc25PV0FpY3c4VjJGWUJqU0M3NXhaYW9MTnB6b0F2c28xT1hPZENaLTh3?oc=5",
-          "isVideo": false,
-          "videoUrl": null,
-          "sourceName": "MarkTechPost",
-          "sourceCount": 1,
-          "verification": "single",
-          "impact": "emerging"
         },
         {
           "h": "Anthropic raises $81bn in record-breaking stock market debut",
@@ -1381,6 +1315,17 @@
           "sourceCount": 1,
           "verification": "single",
           "impact": "emerging"
+        },
+        {
+          "h": "Anthropic launches new Claude Fable and Mythos 5.2 models",
+          "d": "NOV 09 2026",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWctMWdSek1tY1pVaWg4SXBfcHFRR0VYTHprRUI4OHFNZWs1VGp2YU5yUVJQdDNSVkVXS01uMmx0b0dOemlFZjFQNUVibmN3UkU2VkpvWDFkUG1qNnpobDZiVkF3VjlUOVBfdzNfVWJLcm52a2VIcjhJMDY0ZUg1dnJjR2dqZTdxQjh2N18wY3BhS2ctN0k3RA?oc=5",
+          "isVideo": false,
+          "videoUrl": null,
+          "sourceName": "The Verge",
+          "sourceCount": 3,
+          "verification": "official",
+          "impact": "notable"
         }
       ]
     },
@@ -1422,9 +1367,9 @@
           "impact": "emerging"
         },
         {
-          "h": "Astra for Law leads in legal intelligence",
+          "h": "Introducing OpenAI for Chile",
           "d": "NOV 17 2026",
-          "url": "https://openai.com/index/astra-law-6-2",
+          "url": "https://openai.com/index/introducing-openai-for-chile",
           "isVideo": false,
           "videoUrl": null,
           "sourceName": "OpenAI",
@@ -1433,9 +1378,9 @@
           "impact": "emerging"
         },
         {
-          "h": "Introducing OpenAI for Chile",
+          "h": "Astra for Law leads in legal intelligence",
           "d": "NOV 17 2026",
-          "url": "https://openai.com/index/introducing-openai-for-chile",
+          "url": "https://openai.com/index/astra-law-6-2",
           "isVideo": false,
           "videoUrl": null,
           "sourceName": "OpenAI",
@@ -1513,11 +1458,59 @@
       "logoKey": "other",
       "date": "DEC 07 2026",
       "verification": "single",
+      "impact": "notable",
+      "h": "Instinct and DoorDash team up for agent-led deliveries",
+      "p": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "sourceName": "TechCrunch",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 07 2026",
+      "verification": "single",
+      "impact": "high",
+      "h": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "p": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "sourceName": "TechCrunch",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 07 2026",
+      "verification": "single",
       "impact": "emerging",
-      "h": "Welcome to the age of AI paranoia",
-      "p": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaquen…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "sourceName": "The Verge",
+      "h": "Suno wants to redefine what counts as AI-generated music with new label",
+      "p": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "sourceName": "TechCrunch",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 07 2026",
+      "verification": "single",
+      "impact": "emerging",
+      "h": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Ho…",
+      "p": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "sourceName": "Ars Technica",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 07 2026",
+      "verification": "single",
+      "impact": "emerging",
+      "h": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "p": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is some…",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "sourceName": "MIT Technology Review",
       "sourceCount": 1
     },
     {
@@ -1526,86 +1519,50 @@
       "date": "DEC 07 2026",
       "verification": "single",
       "impact": "notable",
-      "h": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "p": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that u…",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "sourceName": "MIT Technology Review",
-      "sourceCount": 1
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "DEC 06 2026",
-      "verification": "single",
-      "impact": "notable",
-      "h": "Vibe-coding startup Anything shuts down its AI app builder a year after reachin…",
-      "p": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "sourceName": "TechCrunch",
-      "sourceCount": 1
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "NOV 23 2026",
-      "verification": "corroborated",
-      "impact": "notable",
-      "h": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "p": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "sourceName": "Ars Technica",
-      "sourceCount": 8
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "DEC 06 2026",
-      "verification": "single",
-      "impact": "notable",
-      "h": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "p": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "sourceName": "TechCrunch",
-      "sourceCount": 1
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "DEC 06 2026",
-      "verification": "single",
-      "impact": "emerging",
-      "h": "Apple could build an App Store for AI agents",
-      "p": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloom…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "h": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "p": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" stand…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "sourceName": "The Verge",
       "sourceCount": 1
     },
     {
-      "org": "ANTHROPIC",
-      "logoKey": "anthropic",
-      "date": "NOV 30 2026",
-      "verification": "corroborated",
-      "impact": "emerging",
-      "h": "Anthropic delays AI model training to address safety, \"self improvement\" concer…",
-      "p": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "sourceName": "Ars Technica",
-      "sourceCount": 2
+      "org": "GOOGLE",
+      "logoKey": "google",
+      "date": "DEC 07 2026",
+      "verification": "official",
+      "impact": "notable",
+      "h": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "p": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "sourceName": "Google",
+      "sourceCount": 1
     },
     {
       "org": "AI WIRE",
       "logoKey": "other",
-      "date": "DEC 06 2026",
+      "date": "DEC 07 2026",
       "verification": "single",
       "impact": "emerging",
-      "h": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "p": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "sourceName": "TechCrunch",
+      "h": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "p": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "sourceName": "Ars Technica",
       "sourceCount": 1
     }
   ],
   "feed": [
+    {
+      "name": "Cohere updates its open source transcription model, launche…",
+      "org": "TechCrunch",
+      "date": "DEC 07 2026",
+      "lic": "open weights",
+      "licClass": "lic-open",
+      "desc": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "sourceName": "TechCrunch",
+      "verification": "single",
+      "impact": "notable"
+    },
     {
       "name": "Patch the Planet: global response coordination as agents un…",
       "org": "OpenAI",
@@ -1693,11 +1650,11 @@
       "n": "NVIDIA Corporation",
       "layer": "Chips",
       "signal": "Dominant AI GPU stack — data center is the majority of revenue",
-      "price": 138.81,
-      "changePct": -7.810326886882894,
+      "price": 130.87,
+      "changePct": -5.720050847241502,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "volume": 345830899,
+      "volume": 327375715,
       "ohlc": [
         {
           "d": "09-08",
@@ -2139,21 +2096,28 @@
           "h": 141.17999267578125,
           "l": 136.50999450683594,
           "c": 138.80999755859375
+        },
+        {
+          "d": "12-07",
+          "o": 129.67999267578125,
+          "h": 132.4600067138672,
+          "l": 126.54000091552734,
+          "c": 130.8699951171875
         }
       ],
-      "relVolume": 0.9012039831580305,
-      "marketCap": 3386964000000
+      "relVolume": 0.8625949594305673,
+      "marketCap": 3193228000000
     },
     {
       "t": "MSFT",
       "n": "Microsoft Corporation",
       "layer": "Cloud",
       "signal": "Azure AI + Copilot pushed across the whole product line",
-      "price": 450,
-      "changePct": -3.6629457489942023,
+      "price": 458.57,
+      "changePct": 1.9044460720486112,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "volume": 28213238,
+      "volume": 21706517,
       "ohlc": [
         {
           "d": "09-08",
@@ -2595,21 +2559,28 @@
           "h": 459.1600036621094,
           "l": 446.1300048828125,
           "c": 450
+        },
+        {
+          "d": "12-07",
+          "o": 457.29998779296875,
+          "h": 460.1700134277344,
+          "l": 450.5199890136719,
+          "c": 458.57000732421875
         }
       ],
-      "relVolume": 1.0002090139531463,
-      "marketCap": 3343500000000
+      "relVolume": 0.8023204456934954,
+      "marketCap": 3407175100000
     },
     {
       "t": "AVGO",
       "n": "Broadcom Inc.",
       "layer": "Chips",
       "signal": "Custom AI XPUs for hyperscalers plus AI networking silicon",
-      "price": 317.18,
-      "changePct": -7.817947845343422,
+      "price": 310.22,
+      "changePct": -2.194334956742549,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/AVGO",
-      "volume": 28288604,
+      "volume": 22377403,
       "ohlc": [
         {
           "d": "09-08",
@@ -3051,21 +3022,28 @@
           "h": 328.9200134277344,
           "l": 312.79998779296875,
           "c": 317.17999267578125
+        },
+        {
+          "d": "12-07",
+          "o": 306.6300048828125,
+          "h": 311.5,
+          "l": 300.75,
+          "c": 310.2200012207031
         }
       ],
-      "relVolume": 0.8729349131712852,
-      "marketCap": 1560525600000
+      "relVolume": 0.723921555988849,
+      "marketCap": 1526282400000.0002
     },
     {
       "t": "GOOGL",
       "n": "Alphabet Inc.",
       "layer": "Cloud",
       "signal": "Gemini and in-house TPUs across search, cloud and devices",
-      "price": 285.39,
-      "changePct": -2.1665273702542582,
+      "price": 287.75,
+      "changePct": 0.8269334000594547,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/GOOGL",
-      "volume": 28817062,
+      "volume": 24460166,
       "ohlc": [
         {
           "d": "09-08",
@@ -3507,21 +3485,28 @@
           "h": 294.4200134277344,
           "l": 283.3399963378906,
           "c": 285.3900146484375
+        },
+        {
+          "d": "12-07",
+          "o": 290.5199890136719,
+          "h": 291.760009765625,
+          "l": 286.739990234375,
+          "c": 287.75
         }
       ],
-      "relVolume": 0.7476471630466502,
-      "marketCap": 3481758000000
+      "relVolume": 0.6879569974385868,
+      "marketCap": 3510550000000
     },
     {
       "t": "AMZN",
       "n": "Amazon.com, Inc.",
       "layer": "Cloud",
       "signal": "Custom Trainium chips and AWS Bedrock model hosting",
-      "price": 254.52,
-      "changePct": -1.6461838345045812,
+      "price": 255.26,
+      "changePct": 0.2907395182906128,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "volume": 37754870,
+      "volume": 28862864,
       "ohlc": [
         {
           "d": "09-08",
@@ -3963,21 +3948,28 @@
           "h": 259.42999267578125,
           "l": 252.3300018310547,
           "c": 254.52000427246094
+        },
+        {
+          "d": "12-07",
+          "o": 255.8300018310547,
+          "h": 257.8500061035156,
+          "l": 254.14999389648438,
+          "c": 255.25999450683594
         }
       ],
-      "relVolume": 0.7930557493154248,
-      "marketCap": 2723364000000
+      "relVolume": 0.6682606490889095,
+      "marketCap": 2731282000000
     },
     {
       "t": "META",
       "n": "Meta Platforms, Inc.",
       "layer": "Software",
       "signal": "Ad-ranking AI and in-house frontier model efforts",
-      "price": 625.7,
-      "changePct": -0.2884412249088718,
+      "price": 650.6,
+      "changePct": 3.9795369814804102,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/META",
-      "volume": 13634138,
+      "volume": 15720058,
       "ohlc": [
         {
           "d": "09-08",
@@ -4419,21 +4411,28 @@
           "h": 651.2899780273438,
           "l": 622.4500122070312,
           "c": 625.7000122070312
+        },
+        {
+          "d": "12-07",
+          "o": 638.0599975585938,
+          "h": 659.1799926757812,
+          "l": 637.3200073242188,
+          "c": 650.5999755859375
         }
       ],
-      "relVolume": 0.872131374758408,
-      "marketCap": 1576764000000
+      "relVolume": 1.063341696998014,
+      "marketCap": 1639512000000
     },
     {
       "t": "TSM",
       "n": "Taiwan Semiconductor Manufacturing Company Limited",
       "layer": "Foundry",
       "signal": "Manufactures advanced-node chips for Nvidia, AMD and Apple",
-      "price": 358.41,
-      "changePct": -4.690861508702115,
+      "price": 340.8,
+      "changePct": -4.913371750009089,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/TSM",
-      "volume": 13765822,
+      "volume": 20327377,
       "ohlc": [
         {
           "d": "09-08",
@@ -4875,21 +4874,28 @@
           "h": 363.92999267578125,
           "l": 356.3399963378906,
           "c": 358.4100036621094
+        },
+        {
+          "d": "12-07",
+          "o": 342.9700012207031,
+          "h": 346.25,
+          "l": 337.6700134277344,
+          "c": 340.79998779296875
         }
       ],
-      "relVolume": 0.7379553840703643,
-      "marketCap": 1860147900000.0002
+      "relVolume": 1.1703017239396185,
+      "marketCap": 1768752000000
     },
     {
       "t": "AMD",
       "n": "Advanced Micro Devices, Inc.",
       "layer": "Chips",
       "signal": "Instinct GPU line chasing Nvidia’s ecosystem lead",
-      "price": 451.14,
-      "changePct": -8.011332629347976,
+      "price": 428.69,
+      "changePct": -4.976284851284141,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/AMD",
-      "volume": 34688852,
+      "volume": 21884812,
       "ohlc": [
         {
           "d": "09-08",
@@ -5331,21 +5337,28 @@
           "h": 466,
           "l": 441.3500061035156,
           "c": 451.1400146484375
+        },
+        {
+          "d": "12-07",
+          "o": 425.5199890136719,
+          "h": 431.9700012207031,
+          "l": 417.7200012207031,
+          "c": 428.69000244140625
         }
       ],
-      "relVolume": 0.7686595288412688,
-      "marketCap": 730846800000
+      "relVolume": 0.5096928834264122,
+      "marketCap": 694477800000
     },
     {
       "t": "PLTR",
       "n": "Palantir Technologies Inc.",
       "layer": "Software",
       "signal": "AIP platform adoption across government and enterprise",
-      "price": 177.92,
-      "changePct": -2.1180645942796628,
+      "price": 177.56,
+      "changePct": -0.20233847462707433,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/PLTR",
-      "volume": 14798275,
+      "volume": 14078131,
       "ohlc": [
         {
           "d": "09-08",
@@ -5787,21 +5800,28 @@
           "h": 184.39500427246094,
           "l": 176.82200622558594,
           "c": 177.9199981689453
+        },
+        {
+          "d": "12-07",
+          "o": 176.2100067138672,
+          "h": 181.08999633789062,
+          "l": 174.27999877929688,
+          "c": 177.55999755859375
         }
       ],
-      "relVolume": 0.6536999210265877,
-      "marketCap": 427008000000
+      "relVolume": 0.681701131862663,
+      "marketCap": 426144000000
     },
     {
       "t": "ORCL",
       "n": "Oracle Corporation",
       "layer": "Cloud",
       "signal": "Large-scale cloud compute deals with frontier AI labs",
-      "price": 97.52,
-      "changePct": -9.44377896534389,
+      "price": 94.8,
+      "changePct": -2.789164976352553,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/ORCL",
-      "volume": 56002153,
+      "volume": 37190494,
       "ohlc": [
         {
           "d": "09-08",
@@ -6243,10 +6263,17 @@
           "h": 102.5,
           "l": 96.66000366210938,
           "c": 97.5199966430664
+        },
+        {
+          "d": "12-07",
+          "o": 94.45999908447266,
+          "h": 95.08000183105469,
+          "l": 92.2699966430664,
+          "c": 94.80000305175781
         }
       ],
-      "relVolume": 1.8652399109817994,
-      "marketCap": 274031200000
+      "relVolume": 1.2834105444123804,
+      "marketCap": 266388000000
     }
   ],
   "compute": [
@@ -6256,15 +6283,15 @@
       "rate": "$1.99 – $4.39/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 7 rented offers across Vast.ai + RunPod"
+      "note": "Live from 9 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "H200 (Hopper)",
       "segment": "Inference / long context",
-      "rate": "$3.59 – $5.29/hr",
-      "trend": "→ 0% vs 7d ago",
+      "rate": "$3.59 – $5.53/hr",
+      "trend": "→ 1% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 10 rented offers across Vast.ai + RunPod"
+      "note": "Live from 8 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B200 (Blackwell)",
@@ -6272,14 +6299,14 @@
       "rate": "$5.98 – $8.99/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 2 rented offers across Vast.ai + RunPod"
+      "note": "Live from 3 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B300 (Blackwell Ultra)",
       "segment": "Frontier training",
-      "rate": "$6.94 – $10.15/hr",
-      "trend": "→ 2% vs 7d ago",
-      "trendClass": "trend-flat",
+      "rate": "$6.94 – $9.90/hr",
+      "trend": "↓ 3% vs 7d ago",
+      "trendClass": "trend-down",
       "note": "Live from 3 rented offers across Vast.ai + RunPod"
     },
     {
@@ -6294,13 +6321,13 @@
       "chip": "A100 (legacy)",
       "segment": "Budget / fine-tuning",
       "rate": "$0.36 – $2.19/hr",
-      "trend": "↓ 10% vs 7d ago",
+      "trend": "↓ 13% vs 7d ago",
       "trendClass": "trend-down",
-      "note": "Live from 7 rented offers across Vast.ai + RunPod"
+      "note": "Live from 8 rented offers across Vast.ai + RunPod"
     }
   ],
   "community": {
-    "updatedAt": "2026-12-07T13:03:03.698Z",
+    "updatedAt": "2026-12-08T02:53:56.678Z",
     "window": "30D",
     "source": "Hacker News + official model forums + GitHub Discussions — new models, features & discoveries",
     "models": [
@@ -6309,28 +6336,28 @@
         "model": "GPT",
         "version": "GPT-6 Astra",
         "org": "OpenAI",
-        "rawStoryHits": 221,
-        "fetchedStoryCount": 163,
+        "rawStoryHits": 226,
+        "fetchedStoryCount": 170,
         "validatedStoryCount": 31,
-        "storyCoverage": 0.7375565610859729,
-        "estimatedRelevantDiscussions": 43,
+        "storyCoverage": 0.7522123893805309,
+        "estimatedRelevantDiscussions": 42,
         "isEstimated": true,
-        "rawCommentHits": 1927,
+        "rawCommentHits": 1361,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 56,
-        "commentCoverage": 0.15568240788790866,
+        "validatedCommentCount": 58,
+        "commentCoverage": 0.2204261572373255,
         "limited": false,
         "points": 238,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 18
+            "count": 20
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 18
+            "count": 20
           },
           {
             "id": "price",
@@ -6340,7 +6367,7 @@
           {
             "id": "writing",
             "label": "Writing",
-            "count": 6
+            "count": 5
           },
           {
             "id": "speed",
@@ -6350,7 +6377,7 @@
           {
             "id": "multimodal",
             "label": "Image/video",
-            "count": 4
+            "count": 3
           },
           {
             "id": "context",
@@ -6382,7 +6409,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 42,
+            "discussions": 41,
             "isEstimated": true
           },
           {
@@ -6397,58 +6424,48 @@
         "model": "Claude",
         "version": "Claude Fable 5.1",
         "org": "Anthropic",
-        "rawStoryHits": 1016,
+        "rawStoryHits": 1029,
         "fetchedStoryCount": 300,
-        "validatedStoryCount": 39,
-        "storyCoverage": 0.2952755905511811,
-        "estimatedRelevantDiscussions": 136,
+        "validatedStoryCount": 38,
+        "storyCoverage": 0.2915451895043732,
+        "estimatedRelevantDiscussions": 134,
         "isEstimated": true,
-        "rawCommentHits": 7870,
+        "rawCommentHits": 7920,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 29,
-        "commentCoverage": 0.03811944091486658,
+        "validatedCommentCount": 42,
+        "commentCoverage": 0.03787878787878788,
         "limited": false,
         "points": 278,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 15
+            "count": 21
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 12
+            "count": 18
           },
           {
             "id": "writing",
             "label": "Writing",
-            "count": 7
+            "count": 8
           },
           {
             "id": "price",
             "label": "Price",
-            "count": 6
-          },
-          {
-            "id": "local",
-            "label": "Local use",
-            "count": 3
+            "count": 4
           },
           {
             "id": "multimodal",
             "label": "Image/video",
-            "count": 2
+            "count": 4
           },
           {
             "id": "speed",
             "label": "Speed",
-            "count": 1
-          },
-          {
-            "id": "reliability",
-            "label": "Reliability",
-            "count": 1
+            "count": 3
           },
           {
             "id": "safety",
@@ -6475,7 +6492,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 132,
+            "discussions": 130,
             "isEstimated": true
           },
           {
@@ -6490,33 +6507,33 @@
         "model": "Gemini",
         "version": "Gemini 3.1 Pro Preview",
         "org": "Google DeepMind",
-        "rawStoryHits": 182,
-        "fetchedStoryCount": 182,
-        "validatedStoryCount": 31,
+        "rawStoryHits": 184,
+        "fetchedStoryCount": 184,
+        "validatedStoryCount": 32,
         "storyCoverage": 1,
-        "estimatedRelevantDiscussions": 41,
+        "estimatedRelevantDiscussions": 42,
         "isEstimated": true,
-        "rawCommentHits": 1646,
+        "rawCommentHits": 1650,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 59,
-        "commentCoverage": 0.1822600243013366,
+        "validatedCommentCount": 58,
+        "commentCoverage": 0.18181818181818182,
         "limited": false,
-        "points": 382,
+        "points": 383,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 34
+            "count": 35
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 9
+            "count": 8
           },
           {
             "id": "multimodal",
             "label": "Image/video",
-            "count": 9
+            "count": 8
           },
           {
             "id": "writing",
@@ -6526,12 +6543,12 @@
           {
             "id": "speed",
             "label": "Speed",
-            "count": 6
+            "count": 7
           },
           {
             "id": "price",
             "label": "Price",
-            "count": 6
+            "count": 7
           },
           {
             "id": "context",
@@ -6539,19 +6556,19 @@
             "count": 4
           },
           {
+            "id": "local",
+            "label": "Local use",
+            "count": 3
+          },
+          {
             "id": "reliability",
             "label": "Reliability",
             "count": 2
           },
           {
-            "id": "local",
-            "label": "Local use",
-            "count": 2
-          },
-          {
             "id": "safety",
             "label": "Safety",
-            "count": 2
+            "count": 1
           }
         ],
         "topThreads": [
@@ -6573,7 +6590,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 31,
+            "discussions": 32,
             "isEstimated": false
           },
           {
@@ -6593,16 +6610,16 @@
         "model": "Grok",
         "version": "Grok 4.6",
         "org": "xAI",
-        "rawStoryHits": 574,
+        "rawStoryHits": 584,
         "fetchedStoryCount": 300,
         "validatedStoryCount": 13,
-        "storyCoverage": 0.5226480836236934,
+        "storyCoverage": 0.5136986301369864,
         "estimatedRelevantDiscussions": 25,
         "isEstimated": true,
-        "rawCommentHits": 10213,
+        "rawCommentHits": 10359,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 24,
-        "commentCoverage": 0.029374326838343286,
+        "validatedCommentCount": 25,
+        "commentCoverage": 0.028960324355632783,
         "limited": false,
         "points": 96,
         "themes": [
@@ -6681,18 +6698,18 @@
         "model": "Llama",
         "version": "Llama 4 Maverick",
         "org": "Meta",
-        "rawStoryHits": 76,
-        "fetchedStoryCount": 76,
-        "validatedStoryCount": 7,
+        "rawStoryHits": 74,
+        "fetchedStoryCount": 74,
+        "validatedStoryCount": 8,
         "storyCoverage": 1,
-        "estimatedRelevantDiscussions": 7,
+        "estimatedRelevantDiscussions": 8,
         "isEstimated": false,
-        "rawCommentHits": 509,
+        "rawCommentHits": 510,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 47,
-        "commentCoverage": 0.5893909626719057,
-        "limited": true,
-        "points": 356,
+        "validatedCommentCount": 48,
+        "commentCoverage": 0.5882352941176471,
+        "limited": false,
+        "points": 357,
         "themes": [
           {
             "id": "local",
@@ -6700,28 +6717,28 @@
             "count": 17
           },
           {
+            "id": "reasoning",
+            "label": "Reasoning",
+            "count": 13
+          },
+          {
+            "id": "coding",
+            "label": "Coding",
+            "count": 12
+          },
+          {
             "id": "speed",
             "label": "Speed",
             "count": 12
           },
           {
-            "id": "coding",
-            "label": "Coding",
-            "count": 11
-          },
-          {
-            "id": "reasoning",
-            "label": "Reasoning",
-            "count": 11
+            "id": "writing",
+            "label": "Writing",
+            "count": 6
           },
           {
             "id": "context",
             "label": "Context limits",
-            "count": 7
-          },
-          {
-            "id": "writing",
-            "label": "Writing",
             "count": 6
           },
           {
@@ -6764,7 +6781,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 7,
+            "discussions": 8,
             "isEstimated": false
           }
         ]
@@ -6774,23 +6791,23 @@
         "model": "DeepSeek",
         "version": "DeepSeek V4.1 Flash",
         "org": "DeepSeek",
-        "rawStoryHits": 98,
-        "fetchedStoryCount": 98,
+        "rawStoryHits": 91,
+        "fetchedStoryCount": 91,
         "validatedStoryCount": 12,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 12,
         "isEstimated": false,
-        "rawCommentHits": 991,
+        "rawCommentHits": 974,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 58,
-        "commentCoverage": 0.30272452068617556,
+        "validatedCommentCount": 61,
+        "commentCoverage": 0.3080082135523614,
         "limited": false,
         "points": 87,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 18
+            "count": 19
           },
           {
             "id": "reasoning",
@@ -6800,7 +6817,7 @@
           {
             "id": "price",
             "label": "Price",
-            "count": 13
+            "count": 14
           },
           {
             "id": "writing",
@@ -6815,7 +6832,7 @@
           {
             "id": "local",
             "label": "Local use",
-            "count": 4
+            "count": 5
           },
           {
             "id": "multimodal",
@@ -6862,16 +6879,16 @@
         "model": "Qwen",
         "version": "Qwen3.8 Max",
         "org": "Alibaba",
-        "rawStoryHits": 231,
-        "fetchedStoryCount": 231,
+        "rawStoryHits": 238,
+        "fetchedStoryCount": 238,
         "validatedStoryCount": 11,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 13,
         "isEstimated": false,
-        "rawCommentHits": 4762,
+        "rawCommentHits": 4795,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 35,
-        "commentCoverage": 0.06299874002519949,
+        "validatedCommentCount": 33,
+        "commentCoverage": 0.06256517205422316,
         "limited": false,
         "points": 305,
         "themes": [
@@ -6883,7 +6900,7 @@
           {
             "id": "coding",
             "label": "Coding",
-            "count": 9
+            "count": 7
           },
           {
             "id": "writing",
@@ -6906,13 +6923,13 @@
             "count": 3
           },
           {
-            "id": "multimodal",
-            "label": "Image/video",
-            "count": 2
-          },
-          {
             "id": "context",
             "label": "Context limits",
+            "count": 1
+          },
+          {
+            "id": "multimodal",
+            "label": "Image/video",
             "count": 1
           }
         ],
@@ -6950,18 +6967,6 @@
       {
         "modelId": "gpt",
         "themes": [
-          "multimodal",
-          "local"
-        ],
-        "excerpt": "…under rules the team agrees on)- An MCP server, so Claude, ChatGPT or Cursor can read your notes: free on your computer (named pipe, no open port), or from anywhere with ProOn…",
-        "source": "Hacker News",
-        "author": "vladsamonin",
-        "publishedAt": "2026-12-01T21:52:38.000Z",
-        "url": "https://news.ycombinator.com/item?id=50721576"
-      },
-      {
-        "modelId": "gpt",
-        "themes": [
           "reasoning",
           "writing"
         ],
@@ -6986,14 +6991,24 @@
       {
         "modelId": "gpt",
         "themes": [
-          "coding",
-          "speed"
+          "local"
         ],
-        "excerpt": "…NoTechnologies: AI (Agents, Harnesses, OpenAI, Anthropic, ChatGPT), Django, FastAPI, Python, React, Roku BrightScript, Linux, AWS, Google Cloud, DigitalOcean, Ant Media Server…",
+        "excerpt": "…it, but eventually most people will be able to ask their ChatGPT to update their software and get it to switch to a new model on…",
         "source": "Hacker News",
-        "author": "rv888",
-        "publishedAt": "2026-12-02T22:06:54.000Z",
-        "url": "https://news.ycombinator.com/item?id=50737089"
+        "author": "Aurornis",
+        "publishedAt": "2026-12-07T22:29:03.000Z",
+        "url": "https://news.ycombinator.com/item?id=50801586"
+      },
+      {
+        "modelId": "gpt",
+        "themes": [
+          "multimodal"
+        ],
+        "excerpt": "I’ve always preferred the ChatGPT line actually but Claude was useful on a project before ChatGPT introduced projects. The fact that it’s imagegen also by default wins over Claude…",
+        "source": "Hacker News",
+        "author": "AndrewKemendo",
+        "publishedAt": "2026-12-07T01:26:25.000Z",
+        "url": "https://news.ycombinator.com/item?id=50789860"
       },
       {
         "modelId": "claude",
@@ -7035,6 +7050,18 @@
         "modelId": "claude",
         "themes": [
           "coding",
+          "speed"
+        ],
+        "excerpt": "…Redis, BullMQ, Docker, AWS. LLMs: OpenAI, Anthropic Claude, Google Gemini (tool calling, structured outputs, RAG, embeddings, evals).Résumé/CV:…",
+        "source": "Hacker News",
+        "author": "mirzaarri",
+        "publishedAt": "2026-12-07T19:13:49.000Z",
+        "url": "https://news.ycombinator.com/item?id=50799188"
+      },
+      {
+        "modelId": "claude",
+        "themes": [
+          "coding",
           "writing"
         ],
         "excerpt": "…for Jensen and open-weight models. I've been happily using Claude, Codex and Antigravity but it's undeniable that their prices are quite substantial for those of us living in…",
@@ -7046,38 +7073,24 @@
       {
         "modelId": "claude",
         "themes": [
-          "coding",
-          "writing"
+          "multimodal"
         ],
-        "excerpt": "…Commodore assembly since 1986. Since 3 months I use Claude Opus 5.5 but review the C++/CUDA output, surely not as thorough as Don reviews the error reports, but with…",
+        "excerpt": "…diagrams of various internal systems. I basically gave Claude a three sentence prompt to research our internal architecture, compile all of the knowledge into Penrose,…",
         "source": "Hacker News",
-        "author": "erwincoumans",
-        "publishedAt": "2026-12-06T14:11:21.000Z",
-        "url": "https://news.ycombinator.com/item?id=50783939"
-      },
-      {
-        "modelId": "claude",
-        "themes": [
-          "reasoning",
-          "price"
-        ],
-        "excerpt": "A Claude subscription is also heavily subsidized. Nobody is paying the actual cost of inference and the burn rate of Anthropic is astronomical.When hardware is artificially…",
-        "source": "Hacker News",
-        "author": "mingus88",
-        "publishedAt": "2026-12-06T15:56:43.000Z",
-        "url": "https://news.ycombinator.com/item?id=50784813"
+        "author": "Xcelerate",
+        "publishedAt": "2026-12-07T22:42:19.000Z",
+        "url": "https://news.ycombinator.com/item?id=50801748"
       },
       {
         "modelId": "gemini",
         "themes": [
-          "coding",
-          "multimodal"
+          "price"
         ],
-        "excerpt": "Hello @Eric_Kai , gemini-2.5-pro-preview-tts is scheduled for shutdown on December 18, 2026 per the https://ai.google.dev/gemini-api/docs/deprecations#audio-preview-models Gemini…",
+        "excerpt": "I have formally filed a complaint w/ the NY AG via Verizon. This is straight up fraud. Nothing you have linked in both my GA Pro subscription nor Verizon spells out any usage or…",
         "source": "Google AI forum",
-        "author": "Pooja_Kapse",
-        "publishedAt": "2026-12-07T12:56:56.268Z",
-        "url": "https://discuss.ai.google.dev/t/request-to-postpone-gemini-2-5-pro-preview-tts-deprecation-due-to-long-form-prosody-regressions-in-gemini-3-8-flash-tts/207017"
+        "author": "psychic99",
+        "publishedAt": "2026-12-07T19:52:36.188Z",
+        "url": "https://discuss.ai.google.dev/t/clarity-on-anti-gravity-usage-restrictions-for-users-using-gemini-pro-via-carrier-offers-verizon-jio/207768"
       },
       {
         "modelId": "gemini",
@@ -7118,17 +7131,6 @@
       {
         "modelId": "gemini",
         "themes": [
-          "multimodal"
-        ],
-        "excerpt": "…where ChatGPT fails but those are ok tradeoffsI only use Gemini as a replacement for above the fold search on Google and all the embedded Gsuite stuff. I have played with…",
-        "source": "Hacker News",
-        "author": "AndrewKemendo",
-        "publishedAt": "2026-12-07T01:26:25.000Z",
-        "url": "https://news.ycombinator.com/item?id=50789860"
-      },
-      {
-        "modelId": "gemini",
-        "themes": [
           "speed",
           "context"
         ],
@@ -7148,6 +7150,17 @@
         "author": "alex0015",
         "publishedAt": "2026-12-04T01:16:14.000Z",
         "url": "https://news.ycombinator.com/item?id=50755035"
+      },
+      {
+        "modelId": "gemini",
+        "themes": [
+          "speed"
+        ],
+        "excerpt": "…the labs publish when they release new models. Except for Gemini, of course: they are too far from the frontier to matter in this discussion.\"which is in itself outdated as…",
+        "source": "Hacker News",
+        "author": "nakedrobot2",
+        "publishedAt": "2026-12-02T15:00:45.000Z",
+        "url": "https://news.ycombinator.com/item?id=50729864"
       },
       {
         "modelId": "grok",
@@ -7197,6 +7210,30 @@
       {
         "modelId": "llama",
         "themes": [
+          "coding",
+          "reasoning"
+        ],
+        "excerpt": "…loop with four weaker models (gpt-oss-120b, gpt-oss-20b, llama-3.3-70b, mistral-small-3.2) (forks, cloning the best one, etc) get 0.7 at best.Ideas, structure and…",
+        "source": "Hacker News",
+        "author": "michaeloblak",
+        "publishedAt": "2026-12-08T02:18:32.000Z",
+        "url": "https://news.ycombinator.com/item?id=50803503"
+      },
+      {
+        "modelId": "llama",
+        "themes": [
+          "coding",
+          "reasoning"
+        ],
+        "excerpt": "…Chrome MV3 extension and companion Go daemon using llama.cpp/Ollama distillation and 768-dim sqlite-vec/HNSW retrieval.3)Fleetorch…",
+        "source": "Hacker News",
+        "author": "mayanks108",
+        "publishedAt": "2026-12-07T16:59:08.000Z",
+        "url": "https://news.ycombinator.com/item?id=50797495"
+      },
+      {
+        "modelId": "llama",
+        "themes": [
           "reasoning",
           "writing"
         ],
@@ -7217,30 +7254,6 @@
         "author": "alexhans",
         "publishedAt": "2026-12-06T14:16:02.000Z",
         "url": "https://news.ycombinator.com/item?id=50783974"
-      },
-      {
-        "modelId": "llama",
-        "themes": [
-          "speed",
-          "reliability"
-        ],
-        "excerpt": "…text into structured JSON, self hosted on our own GPU with llama.cpp: accuracy ~65% to ~85% over the old Mask R-CNN setup - Then beat that LLM with a YOLO + perspective…",
-        "source": "Hacker News",
-        "author": "umer_usman",
-        "publishedAt": "2026-12-01T19:34:38.000Z",
-        "url": "https://news.ycombinator.com/item?id=50719867"
-      },
-      {
-        "modelId": "llama",
-        "themes": [
-          "reasoning",
-          "local"
-        ],
-        "excerpt": "…bugs, harness, etc. (FWIW I'm running Q8/medium thinking/llama.cpp on macOS/Pi)Earlier (~ early 2026) models did tend to loop quite a bit, but in the recent couple releases…",
-        "source": "Hacker News",
-        "author": "hnfong",
-        "publishedAt": "2026-12-06T16:48:06.000Z",
-        "url": "https://news.ycombinator.com/item?id=50785267"
       },
       {
         "modelId": "deepseek",
@@ -7270,11 +7283,11 @@
           "price",
           "local"
         ],
-        "excerpt": "…you need to run it locally because most providers botch it).DeepSeek v4.1 Flash 0731 was so horrible I can't even believe they released it. Somehow it got good points when it…",
+        "excerpt": "…The importance of this cannot be overstated.Then we got DeepSeek v4.1 Flash 1017 (do not confuse it with 0731 that was atrocious). It is a large model, but very efficient at…",
         "source": "Hacker News",
         "author": "Roark66",
-        "publishedAt": "2026-12-04T14:04:53.000Z",
-        "url": "https://news.ycombinator.com/item?id=50760921"
+        "publishedAt": "2026-12-07T14:57:46.000Z",
+        "url": "https://news.ycombinator.com/item?id=50795976"
       },
       {
         "modelId": "deepseek",
