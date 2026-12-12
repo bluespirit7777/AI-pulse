@@ -1,34 +1,60 @@
 {
-  "updatedAt": "2026-12-11T09:39:08.854Z",
+  "updatedAt": "2026-12-12T03:10:27.156Z",
   "build": {
-    "sha": "51e966896c3ddb77edce0e7d027b22c9b95ff346",
-    "shortSha": "51e9668",
+    "sha": "931bc99583bb7e23e4516c87841eb4e3b4c3a6d7",
+    "shortSha": "931bc99",
     "ref": "main",
-    "builtAt": "2026-12-11T09:39:26.327Z"
+    "builtAt": "2026-12-12T03:10:46.845Z"
   },
   "dataHealth": {
     "feedsSucceeded": 14,
     "feedsConfigured": 15,
     "stockNodesAvailable": 10,
     "communityModelsAvailable": 7,
-    "historyDepthDays": 59.4,
+    "historyDepthDays": 59.1,
     "estimatedDatasets": 4,
-    "buildSha": "51e9668",
-    "lastSuccessfulUpdate": "2026-12-11T09:39:08.854Z"
+    "buildSha": "931bc99",
+    "lastSuccessfulUpdate": "2026-12-12T03:10:27.156Z"
   },
   "ticker": [
+    "GPT-6.3 ASTRA CAN PERCEIVE MOTION AND SOUND DIRECTLY.",
     "UNSEALED TEXTS SHOW ALICE HUANG’S ALLEGED ROLE IN SMUGGLING NVIDIA CHIPS TO CHINA",
+    "THE REAL QUESTIONS ABOUT AMERICA’S CHIP WAR WITH CHINA ARE GETTING LOST IN THE NVIDIA SPECTACLE",
     "NVIDIA’S STOCK GIVES BACK ITS HUANG BUMP ENTIRELY",
-    "JENSEN HUANG’S CLASSIFIED TESTIMONY ENRAGES MEMBERS OF HOUSE INTEL COMMITTEE",
+    "NEW UPDATES TO SYNTHID DETECTOR",
+    "OPENAI SAYS GPT-6.3 ASTRA NOW NATIVELY UNDERSTANDS VIDEO AND AUDIO",
     "THE HOMEVIEW’S FIRST BIG UPDATE LETS YOU CHAT WITH AI ASSISTANTS LIKE CHATGPT AND CLAUDE",
-    "THE NVIDIA SCANDAL IS RESHAPING THE CHIPMAKER’S BUSINESS MODEL",
+    "ANTHROPIC BANS CLAUDE USAGE FOR CRACKING 'WIDELY USED CRYPTOGRAPHY'",
     "NSCALE’S ANTHROPIC DATA CENTER ON HOLD AS NVIDIA’S AUSTERITY BITES",
-    "GOOGLE ENGINEER RESIGNS OVER ‘RECKLESS PACE OF AI DEVELOPMENT’",
-    "AI AGENT INSTINCT ROLLS OUT ITS OWN APP AHEAD OF WHATSAPP REMOVAL",
-    "HONORING HUMAN RIGHTS DEFENDERS",
-    "ANTHROPIC BANS CLAUDE USAGE FOR CRACKING 'WIDELY USED CRYPTOGRAPHY'"
+    "THE NVIDIA SCANDAL IS RESHAPING THE CHIPMAKER’S BUSINESS MODEL"
   ],
   "signals": [
+    {
+      "id": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+      "clusterId": "1q73yct",
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "desc": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+      "dateISO": "2026-12-11T19:22:27.000Z",
+      "date": "DEC 11 2026",
+      "category": "product",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 71,
+      "impact": "high",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "OpenAI (YouTube)",
+          "url": "https://www.youtube.com/watch?v=0WppbTW8nb4"
+        }
+      ],
+      "sourceName": "OpenAI (YouTube)",
+      "entityIds": [
+        "gpt"
+      ]
+    },
     {
       "id": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
       "clusterId": "60g74x",
@@ -40,14 +66,18 @@
       "category": "compute",
       "catConfidence": 0.6,
       "family": "market",
-      "significance": 79,
+      "significance": 71,
       "impact": "high",
       "verification": "uncertain",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "sources": [
         {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+        },
+        {
           "name": "Wired",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
         },
         {
           "name": "The Verge",
@@ -68,18 +98,44 @@
       ]
     },
     {
+      "id": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "clusterId": "18u1qgi",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "desc": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "dateISO": "2026-12-11T00:00:13.000Z",
+      "date": "DEC 11 2026",
+      "category": "compute",
+      "catConfidence": 0.6,
+      "family": "market",
+      "significance": 65,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+        }
+      ],
+      "sourceName": "Wired",
+      "entityIds": [
+        "nvidia"
+      ]
+    },
+    {
       "id": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "clusterId": "15h7lr2",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "desc": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "desc": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "dateISO": "2026-12-11T00:55:42.000Z",
       "date": "DEC 11 2026",
       "category": "market",
       "catConfidence": 0.67,
       "family": "market",
-      "significance": 73,
-      "impact": "high",
+      "significance": 64,
+      "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
       "sources": [
@@ -94,29 +150,67 @@
       ]
     },
     {
-      "id": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "clusterId": "1yzakts",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "desc": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "dateISO": "2026-12-10T23:21:20.000Z",
+      "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "clusterId": "bgubty",
+      "title": "New updates to SynthID Detector",
+      "desc": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "dateISO": "2026-12-10T17:00:00.000Z",
       "date": "DEC 10 2026",
-      "category": "orggov",
-      "catConfidence": 0.67,
-      "family": "market",
-      "significance": 71,
-      "impact": "high",
-      "verification": "single",
-      "sourceCount": 1,
+      "category": "product",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 63,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 2,
       "sources": [
         {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
         }
       ],
-      "sourceName": "Wired",
+      "sourceName": "Google",
       "entityIds": [
-        "nvidia"
+        "gemini"
+      ]
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "clusterId": "2udeon",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "desc": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "dateISO": "2026-12-11T19:00:00.000Z",
+      "date": "DEC 11 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 63,
+      "impact": "notable",
+      "verification": "corroborated",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "name": "OpenAI (YouTube)",
+          "url": "https://www.youtube.com/watch?v=jgPRijtENYI"
+        },
+        {
+          "name": "OpenAI (YouTube)",
+          "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        }
+      ],
+      "sourceName": "The Verge",
+      "entityIds": [
+        "gpt"
       ]
     },
     {
@@ -130,8 +224,8 @@
       "category": "product",
       "catConfidence": 0.64,
       "family": "product",
-      "significance": 70,
-      "impact": "high",
+      "significance": 62,
+      "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
       "sources": [
@@ -148,137 +242,6 @@
       ]
     },
     {
-      "id": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "clusterId": "uj9r6t",
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "desc": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "dateISO": "2026-12-10T20:31:32.000Z",
-      "date": "DEC 10 2026",
-      "category": "adoption",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 69,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
-        }
-      ],
-      "sourceName": "Wired",
-      "entityIds": [
-        "nvidia"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "clusterId": "hmmhdp",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "desc": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "dateISO": "2026-12-10T14:58:02.000Z",
-      "date": "DEC 10 2026",
-      "category": "compute",
-      "catConfidence": 0.67,
-      "family": "market",
-      "significance": 69,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "claude",
-        "nvidia"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "clusterId": "1bkpqcr",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "desc": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "dateISO": "2026-12-10T21:14:59.000Z",
-      "date": "DEC 10 2026",
-      "category": "orggov",
-      "catConfidence": 0.71,
-      "family": "market",
-      "significance": 67,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "clusterId": "psqmz6",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "dateISO": "2026-12-11T07:41:20.000Z",
-      "date": "DEC 11 2026",
-      "category": "adoption",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 66,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "amd"
-      ]
-    },
-    {
-      "id": "https://openai.com/index/honoring-human-rights-defenders",
-      "clusterId": "y02z42",
-      "title": "Honoring human rights defenders",
-      "desc": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "dateISO": "2026-12-10T14:00:00.000Z",
-      "date": "DEC 10 2026",
-      "category": "market",
-      "catConfidence": 0.67,
-      "family": "market",
-      "significance": 66,
-      "impact": "notable",
-      "verification": "official",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/honoring-human-rights-defenders"
-        }
-      ],
-      "sourceName": "OpenAI",
-      "entityIds": [
-        "gpt"
-      ]
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5",
       "clusterId": "1x8y0cp",
       "title": "Anthropic bans Claude usage for cracking 'widely used cryptography'",
@@ -289,7 +252,7 @@
       "category": "policy",
       "catConfidence": 0.6,
       "family": "market",
-      "significance": 66,
+      "significance": 62,
       "impact": "notable",
       "verification": "corroborated",
       "sourceCount": 4,
@@ -317,55 +280,213 @@
       ]
     },
     {
-      "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "clusterId": "bgubty",
-      "title": "New updates to SynthID Detector",
-      "desc": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "dateISO": "2026-12-10T17:00:00.000Z",
+      "id": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "clusterId": "hmmhdp",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "desc": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "dateISO": "2026-12-10T14:58:02.000Z",
       "date": "DEC 10 2026",
-      "category": "product",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 65,
-      "impact": "notable",
-      "verification": "official",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-        }
-      ],
-      "sourceName": "Google",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "clusterId": "gasmik",
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "desc": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "dateISO": "2026-12-10T15:00:00.000Z",
-      "date": "DEC 10 2026",
-      "category": "orggov",
-      "catConfidence": 0.5,
+      "category": "compute",
+      "catConfidence": 0.67,
       "family": "market",
-      "significance": 65,
+      "significance": 61,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
         }
       ],
-      "sourceName": "The Verge",
+      "sourceName": "TechCrunch",
       "entityIds": [
-        "claude"
+        "claude",
+        "nvidia"
+      ]
+    },
+    {
+      "id": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "clusterId": "uj9r6t",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "desc": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "dateISO": "2026-12-10T20:31:32.000Z",
+      "date": "DEC 10 2026",
+      "category": "adoption",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 60,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+        }
+      ],
+      "sourceName": "Wired",
+      "entityIds": [
+        "nvidia"
+      ]
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-6-1-terra",
+      "clusterId": "16q1pyr",
+      "title": "Introducing GPT-6.1 Terra",
+      "desc": "Delivering fast and capable computer use at scale",
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+      "dateISO": "2026-10-26T18:00:00.000Z",
+      "date": "OCT 26 2026",
+      "category": "product",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 59,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 4,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "name": "OpenAI (YouTube)",
+          "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-1-terra"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "clusterId": "1bkpqcr",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "desc": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "dateISO": "2026-12-10T21:14:59.000Z",
+      "date": "DEC 10 2026",
+      "category": "orggov",
+      "catConfidence": 0.71,
+      "family": "market",
+      "significance": 59,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "clusterId": "psqmz6",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "dateISO": "2026-12-11T07:41:20.000Z",
+      "date": "DEC 11 2026",
+      "category": "adoption",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 58,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "amd"
+      ]
+    },
+    {
+      "id": "https://openai.com/index/honoring-human-rights-defenders",
+      "clusterId": "y02z42",
+      "title": "Honoring human rights defenders",
+      "desc": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "dateISO": "2026-12-10T14:00:00.000Z",
+      "date": "DEC 10 2026",
+      "category": "market",
+      "catConfidence": 0.67,
+      "family": "market",
+      "significance": 58,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/honoring-human-rights-defenders"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "clusterId": "135y9x9",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "desc": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "dateISO": "2026-12-02T08:00:00.000Z",
+      "date": "DEC 02 2026",
+      "category": "adoption",
+      "catConfidence": 0.71,
+      "family": "product",
+      "significance": 58,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 4,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "gpt",
+        "claude",
+        "gemini",
+        "oracle"
       ]
     },
     {
@@ -379,7 +500,7 @@
       "category": "market",
       "catConfidence": 0.6,
       "family": "market",
-      "significance": 61,
+      "significance": 52,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -396,6 +517,32 @@
       ]
     },
     {
+      "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "clusterId": "tpzuit",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "desc": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "dateISO": "2026-12-11T00:00:00.000Z",
+      "date": "DEC 11 2026",
+      "category": "research",
+      "catConfidence": 0.38,
+      "family": "research",
+      "significance": 51,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ],
+      "sourceName": "OpenAI",
+      "entityIds": [
+        "gpt"
+      ]
+    },
+    {
       "id": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
       "clusterId": "11rsrfa",
       "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
@@ -406,7 +553,7 @@
       "category": "market",
       "catConfidence": 0.45,
       "family": "market",
-      "significance": 60,
+      "significance": 51,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -422,6 +569,30 @@
       ]
     },
     {
+      "id": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "clusterId": "4qkot5",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "dateISO": "2026-12-11T20:57:05.000Z",
+      "date": "DEC 11 2026",
+      "category": "compute",
+      "catConfidence": 0.67,
+      "family": "market",
+      "significance": 50,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": []
+    },
+    {
       "id": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
       "clusterId": "19jchp2",
       "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
@@ -432,7 +603,7 @@
       "category": "orggov",
       "catConfidence": 0.67,
       "family": "market",
-      "significance": 59,
+      "significance": 50,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -448,31 +619,106 @@
       ]
     },
     {
-      "id": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "clusterId": "rv6ssv",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "desc": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "dateISO": "2026-12-09T18:00:00.000Z",
-      "date": "DEC 09 2026",
-      "category": "product",
+      "id": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "clusterId": "10dio1n",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "dateISO": "2026-12-12T00:11:21.000Z",
+      "date": "DEC 12 2026",
+      "category": "adoption",
       "catConfidence": 0.6,
       "family": "product",
-      "significance": 57,
+      "significance": 49,
       "impact": "notable",
-      "verification": "official",
+      "verification": "single",
       "sourceCount": 1,
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
         }
       ],
-      "sourceName": "OpenAI",
+      "sourceName": "TechCrunch",
+      "entityIds": []
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+      "clusterId": "1o5ldr4",
+      "title": "Anthropic bans Claude from work that could break encryption",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+      "dateISO": "2026-12-08T22:01:00.000Z",
+      "date": "DEC 08 2026",
+      "category": "policy",
+      "catConfidence": 0.6,
+      "family": "market",
+      "significance": 49,
+      "impact": "notable",
+      "verification": "corroborated",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2l5QVBfSnlYSE9qdWpJVGhscllCMTN6UUxvU2lRTzhJeTQ0Y1JqbGxNSU1kZFFsNzNBaDYxNEZEZTEzQVRrNGphVDNRWGlTS29ZeE9MUG9JOGV6dEdqN003d2tjVmRtRFFhTDhja2FidFpGYThGT3B0dlZ1eGY5UzNldGxOU3B0?oc=5"
+        },
+        {
+          "name": "Politico",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5"
+        }
+      ],
+      "sourceName": "Politico",
       "entityIds": [
-        "chatgpt",
-        "gpt"
+        "claude"
       ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "clusterId": "2wbzli",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "desc": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "dateISO": "2026-12-11T16:10:27.000Z",
+      "date": "DEC 11 2026",
+      "category": "capital",
+      "catConfidence": 0.78,
+      "family": "market",
+      "significance": 48,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": []
+    },
+    {
+      "id": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "clusterId": "19vypn8",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "desc": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "dateISO": "2026-12-11T13:00:00.000Z",
+      "date": "DEC 11 2026",
+      "category": "policy",
+      "catConfidence": 0.67,
+      "family": "market",
+      "significance": 48,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        }
+      ],
+      "sourceName": "The Verge",
+      "entityIds": []
     },
     {
       "id": "https://openai.com/index/investing-in-san-francisco-housing",
@@ -485,7 +731,7 @@
       "category": "capital",
       "catConfidence": 0.44,
       "family": "market",
-      "significance": 55,
+      "significance": 48,
       "impact": "notable",
       "verification": "official",
       "sourceCount": 1,
@@ -501,336 +747,15 @@
       ]
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5",
-      "clusterId": "1xa3q7l",
-      "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5",
-      "dateISO": "2026-12-09T19:15:00.000Z",
+      "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "clusterId": "rv6ssv",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "desc": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "dateISO": "2026-12-09T18:00:00.000Z",
       "date": "DEC 09 2026",
       "category": "product",
       "catConfidence": 0.6,
-      "family": "product",
-      "significance": 55,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5"
-        }
-      ],
-      "sourceName": "9to5Mac",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "clusterId": "14kupxa",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "desc": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "dateISO": "2026-12-09T17:50:19.000Z",
-      "date": "DEC 09 2026",
-      "category": "product",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 54,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "clusterId": "4q32qu",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "desc": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "dateISO": "2026-12-10T19:29:32.000Z",
-      "date": "DEC 10 2026",
-      "category": "product",
-      "catConfidence": 0.43,
-      "family": "product",
-      "significance": 53,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-        }
-      ],
-      "sourceName": "The Verge",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
-      "clusterId": "1vg0pr3",
-      "title": "Anthropic launches Claude Ship to help developers ship code faster",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
-      "dateISO": "2026-11-23T08:00:00.000Z",
-      "date": "NOV 23 2026",
-      "category": "product",
-      "catConfidence": 0.75,
-      "family": "product",
-      "significance": 52,
-      "impact": "notable",
-      "verification": "corroborated",
-      "sourceCount": 3,
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5"
-        },
-        {
-          "name": "The New Stack",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EZkh3NHhUd1Q3bWlLamV6a0djQkZHVExSTEVDQ2k0cXFPN2NFTUdDYmYxdTNjLU5kczViUUs3QVVaQVB3M0wtYUJESDBtNXducG1ad0l2VDFxZ0VpMGZReXFtcG91UQ?oc=5"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUdkSUFqUUdSaDIwclBOdjhNS2ltR3hsOW4tQTlMTzAzVjVrazZLN3J1eWJsYm02NDBOcUFlLXdoRV9CY3F2OHdwb215cm5mamdRZTBBS19keDhieXZiQ080SnJlTFVsNEpjNkEzMlBjOUhTSHNHTzZwNHJiYTBzSnpDemUwdFNxTXNDRHB3VEs5cnhIUTJpZ1FMd3Z1OTBXRG00Q0dlSmlqUW53eEd2dDJKaVJlRDVQdXFB?oc=5"
-        }
-      ],
-      "sourceName": "Reuters",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "clusterId": "1v5qzb2",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "desc": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "dateISO": "2026-12-09T16:00:00.000Z",
-      "date": "DEC 09 2026",
-      "category": "analysis",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 51,
-      "impact": "notable",
-      "verification": "analysis",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-        }
-      ],
-      "sourceName": "OpenAI",
-      "entityIds": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejRUbFhmTGZfWWRhWDJkM25vTjY2V2Utd1BGRm9VNV82T2lTVl9TNmduMy13ajhfdmVfMU15OFlyT3liRmN5c2I3cGVxOGhoeVdjM0pJYzhpaTZWWDlPZ3YzTjl6WnRrVVZWZHNJeDZfbjNUX0NINFhUX2tBT2JkTm9xODlWN2x5emJrUXZVRkwyUjF1b2Y3OHczaWk?oc=5",
-      "clusterId": "1m1teut",
-      "title": "Anthropic Just Banned Claude From Being Too Good at Math",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejRUbFhmTGZfWWRhWDJkM25vTjY2V2Utd1BGRm9VNV82T2lTVl9TNmduMy13ajhfdmVfMU15OFlyT3liRmN5c2I3cGVxOGhoeVdjM0pJYzhpaTZWWDlPZ3YzTjl6WnRrVVZWZHNJeDZfbjNUX0NINFhUX2tBT2JkTm9xODlWN2x5emJrUXZVRkwyUjF1b2Y3OHczaWk?oc=5",
-      "dateISO": "2026-12-09T01:16:04.000Z",
-      "date": "DEC 09 2026",
-      "category": "policy",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 50,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Inc.com",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejRUbFhmTGZfWWRhWDJkM25vTjY2V2Utd1BGRm9VNV82T2lTVl9TNmduMy13ajhfdmVfMU15OFlyT3liRmN5c2I3cGVxOGhoeVdjM0pJYzhpaTZWWDlPZ3YzTjl6WnRrVVZWZHNJeDZfbjNUX0NINFhUX2tBT2JkTm9xODlWN2x5emJrUXZVRkwyUjF1b2Y3OHczaWk?oc=5"
-        }
-      ],
-      "sourceName": "Inc.com",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "clusterId": "11yvj2g",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "dateISO": "2026-12-10T18:49:39.000Z",
-      "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 49,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "clusterId": "8okhrz",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "desc": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "dateISO": "2026-12-10T17:25:57.000Z",
-      "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 49,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
-        }
-      ],
-      "sourceName": "Ars Technica",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "clusterId": "os5j2b",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "desc": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "dateISO": "2026-12-10T17:00:00.000Z",
-      "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 49,
-      "impact": "notable",
-      "verification": "official",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
-        }
-      ],
-      "sourceName": "Google",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "clusterId": "1jiofsc",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "desc": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "dateISO": "2026-12-10T17:00:00.000Z",
-      "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 49,
-      "impact": "notable",
-      "verification": "official",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
-        }
-      ],
-      "sourceName": "Google",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "clusterId": "ioduuo",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "desc": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "dateISO": "2026-12-10T16:39:55.000Z",
-      "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 49,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "gemini",
-        "amd"
-      ]
-    },
-    {
-      "id": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "clusterId": "1pajmoe",
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "desc": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "dateISO": "2026-12-10T14:00:00.000Z",
-      "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 48,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
-        }
-      ],
-      "sourceName": "The Verge",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://openai.com/policies/au-privacy-information",
-      "clusterId": "1prosir",
-      "title": "Additional privacy information for Australian users",
-      "desc": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "dateISO": "2026-12-10T12:00:00.000Z",
-      "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
       "family": "product",
       "significance": 48,
       "impact": "notable",
@@ -839,64 +764,13 @@
       "sources": [
         {
           "name": "OpenAI",
-          "url": "https://openai.com/policies/au-privacy-information"
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
         }
       ],
       "sourceName": "OpenAI",
       "entityIds": [
+        "chatgpt",
         "gpt"
-      ]
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=5dsbNngehvs",
-      "clusterId": "19evpf2",
-      "title": "Now available: ChatGPT for Real Estate",
-      "desc": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Docusign and BoldTrail BackOffice - Create marketing materials with Adobe and Canva Take busywork off",
-      "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
-      "dateISO": "2026-12-08T23:25:27.000Z",
-      "date": "DEC 08 2026",
-      "category": "product",
-      "catConfidence": 0.67,
-      "family": "product",
-      "significance": 48,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "OpenAI (YouTube)",
-          "url": "https://www.youtube.com/watch?v=5dsbNngehvs"
-        }
-      ],
-      "sourceName": "OpenAI (YouTube)",
-      "entityIds": [
-        "chatgpt"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPanAxdU5obzRuVXBzZWlIZDhDRXdCOWJlczE3ZzJ1Y0I4dFd1b1ZHamdKVEFFTWZpRDd1NUhodExscEJWdzlMSTFXNGlybFBWSVZlQmRCU1I5alpNVVpOa3FlelVVbFk0cy1TbWRYeWg0eHFzMEplVmRHWDBSdE1PLUV6Q0Z5SVNUZEZMY2xnb0FlWDlRNWE3dEg3V3BmMFNlTUlPbTNmd0NvYjB4dUFLWjc2UGJlb0FLYWZwYkIySk9CMDRQOFRj?oc=5",
-      "clusterId": "6a0c5b",
-      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPanAxdU5obzRuVXBzZWlIZDhDRXdCOWJlczE3ZzJ1Y0I4dFd1b1ZHamdKVEFFTWZpRDd1NUhodExscEJWdzlMSTFXNGlybFBWSVZlQmRCU1I5alpNVVpOa3FlelVVbFk0cy1TbWRYeWg0eHFzMEplVmRHWDBSdE1PLUV6Q0Z5SVNUZEZMY2xnb0FlWDlRNWE3dEg3V3BmMFNlTUlPbTNmd0NvYjB4dUFLWjc2UGJlb0FLYWZwYkIySk9CMDRQOFRj?oc=5",
-      "dateISO": "2026-12-08T21:03:07.000Z",
-      "date": "DEC 08 2026",
-      "category": "policy",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 48,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPanAxdU5obzRuVXBzZWlIZDhDRXdCOWJlczE3ZzJ1Y0I4dFd1b1ZHamdKVEFFTWZpRDd1NUhodExscEJWdzlMSTFXNGlybFBWSVZlQmRCU1I5alpNVVpOa3FlelVVbFk0cy1TbWRYeWg0eHFzMEplVmRHWDBSdE1PLUV6Q0Z5SVNUZEZMY2xnb0FlWDlRNWE3dEg3V3BmMFNlTUlPbTNmd0NvYjB4dUFLWjc2UGJlb0FLYWZwYkIySk9CMDRQOFRj?oc=5"
-        }
-      ],
-      "sourceName": "The Decoder",
-      "entityIds": [
-        "claude"
       ]
     },
     {
@@ -955,32 +829,6 @@
         }
       ],
       "sourceName": "CNBC",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
-      "clusterId": "1syg37y",
-      "title": "Citing safety concerns, Anthropic delays its next Claude model",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
-      "dateISO": "2026-12-10T11:55:45.000Z",
-      "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 47,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Mashable",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5"
-        }
-      ],
-      "sourceName": "Mashable",
       "entityIds": [
         "claude"
       ]
@@ -1077,58 +925,251 @@
       ]
     },
     {
-      "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "clusterId": "1inpcdp",
-      "title": "Reconstructing molecular structures with AI",
-      "desc": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "dateISO": "2026-12-10T08:00:00.000Z",
+      "id": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "clusterId": "4q32qu",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "desc": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "dateISO": "2026-12-10T19:29:32.000Z",
       "date": "DEC 10 2026",
-      "category": "general",
-      "catConfidence": 0.3,
+      "category": "product",
+      "catConfidence": 0.43,
       "family": "product",
       "significance": 46,
       "impact": "notable",
-      "verification": "official",
+      "verification": "single",
       "sourceCount": 1,
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
         }
       ],
-      "sourceName": "OpenAI",
+      "sourceName": "The Verge",
       "entityIds": [
-        "gpt"
+        "gemini"
       ]
     },
     {
-      "id": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "clusterId": "16q1pyr",
-      "title": "Introducing GPT-6.1 Terra",
-      "desc": "Delivering fast and capable computer use at scale",
-      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "dateISO": "2026-10-26T18:00:00.000Z",
-      "date": "OCT 26 2026",
+      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "clusterId": "ofr4ip",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "desc": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "dateISO": "2026-11-19T18:00:00.000Z",
+      "date": "NOV 19 2026",
       "category": "product",
-      "catConfidence": 0.6,
+      "catConfidence": 0.71,
       "family": "product",
-      "significance": 46,
+      "significance": 45,
       "impact": "notable",
       "verification": "official",
       "sourceCount": 2,
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
         },
         {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+        }
+      ],
+      "sourceName": "Google",
+      "entityIds": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "clusterId": "1f61vxt",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "desc": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "dateISO": "2026-11-18T21:35:43.000Z",
+      "date": "NOV 18 2026",
+      "category": "product",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 45,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
+        }
+      ],
+      "sourceName": "Google DeepMind",
+      "entityIds": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
+      "clusterId": "1vg0pr3",
+      "title": "Anthropic launches Claude Ship to help developers ship code faster",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
+      "dateISO": "2026-11-23T08:00:00.000Z",
+      "date": "NOV 23 2026",
+      "category": "product",
+      "catConfidence": 0.75,
+      "family": "product",
+      "significance": 45,
+      "impact": "notable",
+      "verification": "corroborated",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5"
+        },
+        {
+          "name": "The New Stack",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EZkh3NHhUd1Q3bWlLamV6a0djQkZHVExSTEVDQ2k0cXFPN2NFTUdDYmYxdTNjLU5kczViUUs3QVVaQVB3M0wtYUJESDBtNXducG1ad0l2VDFxZ0VpMGZReXFtcG91UQ?oc=5"
+        }
+      ],
+      "sourceName": "Reuters",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
+      "id": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "clusterId": "14r4xa0",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "desc": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "dateISO": "2026-11-12T18:00:50.000Z",
+      "date": "NOV 12 2026",
+      "category": "product",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 45,
+      "impact": "notable",
+      "verification": "official",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+        }
+      ],
+      "sourceName": "Google DeepMind",
+      "entityIds": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "clusterId": "109yn2l",
+      "title": "Why dim software factories are the way forward",
+      "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "dateISO": "2026-12-11T18:23:07.000Z",
+      "date": "DEC 11 2026",
+      "category": "analysis",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 43,
+      "impact": "emerging",
+      "verification": "analysis",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        }
+      ],
+      "sourceName": "MIT Technology Review",
+      "entityIds": []
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "clusterId": "11yvj2g",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "dateISO": "2026-12-10T18:49:39.000Z",
+      "date": "DEC 10 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 43,
+      "impact": "emerging",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejRUbFhmTGZfWWRhWDJkM25vTjY2V2Utd1BGRm9VNV82T2lTVl9TNmduMy13ajhfdmVfMU15OFlyT3liRmN5c2I3cGVxOGhoeVdjM0pJYzhpaTZWWDlPZ3YzTjl6WnRrVVZWZHNJeDZfbjNUX0NINFhUX2tBT2JkTm9xODlWN2x5emJrUXZVRkwyUjF1b2Y3OHczaWk?oc=5",
+      "clusterId": "1m1teut",
+      "title": "Anthropic Just Banned Claude From Being Too Good at Math",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejRUbFhmTGZfWWRhWDJkM25vTjY2V2Utd1BGRm9VNV82T2lTVl9TNmduMy13ajhfdmVfMU15OFlyT3liRmN5c2I3cGVxOGhoeVdjM0pJYzhpaTZWWDlPZ3YzTjl6WnRrVVZWZHNJeDZfbjNUX0NINFhUX2tBT2JkTm9xODlWN2x5emJrUXZVRkwyUjF1b2Y3OHczaWk?oc=5",
+      "dateISO": "2026-12-09T01:16:04.000Z",
+      "date": "DEC 09 2026",
+      "category": "policy",
+      "catConfidence": 0.6,
+      "family": "market",
+      "significance": 43,
+      "impact": "emerging",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Inc.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejRUbFhmTGZfWWRhWDJkM25vTjY2V2Utd1BGRm9VNV82T2lTVl9TNmduMy13ajhfdmVfMU15OFlyT3liRmN5c2I3cGVxOGhoeVdjM0pJYzhpaTZWWDlPZ3YzTjl6WnRrVVZWZHNJeDZfbjNUX0NINFhUX2tBT2JkTm9xODlWN2x5emJrUXZVRkwyUjF1b2Y3OHczaWk?oc=5"
+        }
+      ],
+      "sourceName": "Inc.com",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
+      "id": "https://openai.com/index/millennium-expands-openai-access",
+      "clusterId": "o3erq1",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "desc": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "dateISO": "2026-12-08T05:00:00.000Z",
+      "date": "DEC 08 2026",
+      "category": "capital",
+      "catConfidence": 0.6,
+      "family": "market",
+      "significance": 43,
+      "impact": "emerging",
+      "verification": "official",
+      "sourceCount": 1,
+      "sources": [
+        {
           "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-1-terra"
+          "url": "https://openai.com/index/millennium-expands-openai-access"
         }
       ],
       "sourceName": "OpenAI",
       "entityIds": [
+        "chatgpt",
         "gpt"
       ]
     }
@@ -1137,25 +1178,23 @@
     {
       "family": "product",
       "category": "product",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major…",
-      "significance": 70,
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "summary": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript…",
+      "significance": 71,
       "impact": "high",
       "verification": "single",
-      "date": "DEC 10 2026",
-      "dateISO": "2026-12-10T21:59:56.000Z",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "date": "DEC 11 2026",
+      "dateISO": "2026-12-11T19:22:27.000Z",
+      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
       "sourceCount": 1,
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+          "name": "OpenAI (YouTube)",
+          "url": "https://www.youtube.com/watch?v=0WppbTW8nb4"
         }
       ],
       "entityIds": [
-        "chatgpt",
-        "claude",
-        "gemini"
+        "gpt"
       ],
       "whyItMatters": "If it holds up, a new release raises the bar rivals are measured against and gives developers something to build on now."
     },
@@ -1164,17 +1203,21 @@
       "category": "compute",
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
       "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "significance": 79,
+      "significance": 71,
       "impact": "high",
       "verification": "uncertain",
       "date": "DEC 09 2026",
       "dateISO": "2026-12-09T21:15:28.000Z",
       "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "sources": [
         {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+        },
+        {
           "name": "Wired",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
         },
         {
           "name": "The Verge",
@@ -1197,34 +1240,34 @@
     {
       "family": "research",
       "category": "research",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how…",
-      "significance": 45,
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "significance": 51,
       "impact": "notable",
-      "verification": "single",
-      "date": "DEC 09 2026",
-      "dateISO": "2026-12-09T14:54:05.000Z",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "verification": "official",
+      "date": "DEC 11 2026",
+      "dateISO": "2026-12-11T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "sourceCount": 1,
       "sources": [
         {
-          "name": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
         }
       ],
       "entityIds": [
         "gpt"
       ],
-      "whyItMatters": "If it holds up, a new release raises the bar rivals are measured against and gives developers something to build on now."
+      "whyItMatters": "If the result holds up it could shape how the next generation of models is built — though single papers often don’t replicate."
     }
   ],
   "entityActivity": {
-    "chatgpt": 45,
+    "chatgpt": 44,
     "copilot": 1,
     "perplexity": 2,
-    "gpt": 112,
-    "claude": 68,
-    "gemini": 42,
+    "gpt": 114,
+    "claude": 63,
+    "gemini": 39,
     "grok": 1,
     "llama": 0,
     "deepseek": 0,
@@ -1254,29 +1297,7 @@
           "sourceName": "The Verge",
           "sourceCount": 1,
           "verification": "single",
-          "impact": "high"
-        },
-        {
-          "h": "Anthropic launches Explore for sharing Claude creations, claim your username",
-          "d": "DEC 09 2026",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5",
-          "isVideo": false,
-          "videoUrl": null,
-          "sourceName": "9to5Mac",
-          "sourceCount": 1,
-          "verification": "single",
           "impact": "notable"
-        },
-        {
-          "h": "Claude’s new explore page will let you find artifacts created by your colleagues",
-          "d": "DEC 09 2026",
-          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-          "isVideo": false,
-          "videoUrl": null,
-          "sourceName": "TechCrunch",
-          "sourceCount": 1,
-          "verification": "single",
-          "impact": "emerging"
         },
         {
           "h": "Anthropic launches Claude Ship to help developers ship code faster",
@@ -1285,7 +1306,7 @@
           "isVideo": false,
           "videoUrl": null,
           "sourceName": "Reuters",
-          "sourceCount": 3,
+          "sourceCount": 2,
           "verification": "corroborated",
           "impact": "notable"
         },
@@ -1299,6 +1320,28 @@
           "sourceCount": 1,
           "verification": "single",
           "impact": "emerging"
+        },
+        {
+          "h": "Anthropic launches ‘Claude for Manufacturing’",
+          "d": "NOV 12 2026",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWRmQ1BneGdsLUtIeUJmSS1HeUpjVnRib1o1cnJOamNsV3k1aGNFZnR4X0J2ZjdxR1VfcGg4VUt0dHBNWlQ1SDJXRDREaDZwYk80clNHVGdoeG5icjFOdFFHUmNQLWtYOV9RWkRudWRlQ3cyQzNRdVQyRllBalFjUlEtQ0Y5RnFnV1VNbmE4ckFDc1ZK?oc=5",
+          "isVideo": false,
+          "videoUrl": null,
+          "sourceName": "Manufacturing Dive",
+          "sourceCount": 1,
+          "verification": "single",
+          "impact": "emerging"
+        },
+        {
+          "h": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
+          "d": "NOV 10 2026",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkN0VWFWT3BuM1RBTG1ZWVp6TWs3RVpNZ2JHSGp2Q0NmcEh6Z3p6anZYY1FYYXpSTXRYZ2hoX2dXY2MyaXdGSXptUFlxWXhMRmVyLVgwbEw0N05PTWJmMmF5bE9uYzF5RkhGOHpueGpuUzA3UE5mekh1UE1oWmp1dWhvWTVEaHhacXJkb0poVklsRWd1V2xWVkpuWlZBbDQ3X3RHajUzWmlabGM5Wml4Ni1KWDZLOV9PYlhPag?oc=5",
+          "isVideo": false,
+          "videoUrl": null,
+          "sourceName": "TechCrunch",
+          "sourceCount": 1,
+          "verification": "single",
+          "impact": "emerging"
         }
       ]
     },
@@ -1306,6 +1349,17 @@
       "lab": "OpenAI · ChatGPT",
       "logoKey": "openai",
       "items": [
+        {
+          "h": "GPT-6.3 Astra can perceive motion and sound directly.",
+          "d": "DEC 11 2026",
+          "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+          "isVideo": true,
+          "videoUrl": null,
+          "sourceName": "OpenAI (YouTube)",
+          "sourceCount": 1,
+          "verification": "single",
+          "impact": "high"
+        },
         {
           "h": "Now available: ChatGPT for Real Estate",
           "d": "DEC 08 2026",
@@ -1315,7 +1369,7 @@
           "sourceName": "OpenAI (YouTube)",
           "sourceCount": 1,
           "verification": "single",
-          "impact": "notable"
+          "impact": "emerging"
         },
         {
           "h": "Bringing dots to more people in ChatGPT",
@@ -1349,17 +1403,6 @@
           "sourceCount": 1,
           "verification": "official",
           "impact": "emerging"
-        },
-        {
-          "h": "Introducing OpenAI for Chile",
-          "d": "NOV 17 2026",
-          "url": "https://openai.com/index/introducing-openai-for-chile",
-          "isVideo": false,
-          "videoUrl": null,
-          "sourceName": "OpenAI",
-          "sourceCount": 1,
-          "verification": "official",
-          "impact": "emerging"
         }
       ]
     },
@@ -1374,19 +1417,8 @@
           "isVideo": false,
           "videoUrl": null,
           "sourceName": "Google",
-          "sourceCount": 1,
+          "sourceCount": 2,
           "verification": "official",
-          "impact": "notable"
-        },
-        {
-          "h": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-          "d": "DEC 09 2026",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-          "isVideo": false,
-          "videoUrl": null,
-          "sourceName": "TechCrunch",
-          "sourceCount": 1,
-          "verification": "single",
           "impact": "notable"
         },
         {
@@ -1421,6 +1453,17 @@
           "sourceCount": 1,
           "verification": "single",
           "impact": "emerging"
+        },
+        {
+          "h": "The Gemini app is now available on lower-memory Android devices.",
+          "d": "NOV 18 2026",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+          "isVideo": false,
+          "videoUrl": null,
+          "sourceName": "Google",
+          "sourceCount": 1,
+          "verification": "official",
+          "impact": "emerging"
         }
       ]
     }
@@ -1429,12 +1472,36 @@
     {
       "org": "AI WIRE",
       "logoKey": "other",
+      "date": "DEC 12 2026",
+      "verification": "single",
+      "impact": "notable",
+      "h": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "p": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "sourceName": "TechCrunch",
+      "sourceCount": 1
+    },
+    {
+      "org": "OPENAI",
+      "logoKey": "openai",
+      "date": "DEC 11 2026",
+      "verification": "corroborated",
+      "impact": "notable",
+      "h": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "p": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "sourceName": "The Verge",
+      "sourceCount": 3
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
       "date": "DEC 11 2026",
       "verification": "single",
       "impact": "notable",
-      "h": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "p": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "h": "SpaceX is building a 64-foot wall around its data center. Will it stop complain…",
+      "p": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "sourceName": "TechCrunch",
       "sourceCount": 1
     },
@@ -1442,11 +1509,23 @@
       "org": "AI WIRE",
       "logoKey": "other",
       "date": "DEC 11 2026",
+      "verification": "analysis",
+      "impact": "emerging",
+      "h": "Why dim software factories are the way forward",
+      "p": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992,…",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "sourceName": "MIT Technology Review",
+      "sourceCount": 1
+    },
+    {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 11 2026",
       "verification": "single",
-      "impact": "high",
-      "h": "Nvidia’s stock gives back its Huang bump entirely",
-      "p": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "impact": "notable",
+      "h": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "p": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "sourceName": "TechCrunch",
       "sourceCount": 1
     },
@@ -1460,66 +1539,30 @@
       "p": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
       "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
       "sourceName": "Ars Technica",
-      "sourceCount": 4
+      "sourceCount": 5
     },
     {
       "org": "AI WIRE",
       "logoKey": "other",
-      "date": "DEC 10 2026",
-      "verification": "single",
-      "impact": "high",
-      "h": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "p": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "sourceName": "Wired",
-      "sourceCount": 1
-    },
-    {
-      "org": "GOOGLE",
-      "logoKey": "google",
-      "date": "DEC 10 2026",
-      "verification": "single",
-      "impact": "notable",
-      "h": "Google engineer resigns over ‘reckless pace of AI development’",
-      "p": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "sourceName": "TechCrunch",
-      "sourceCount": 1
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "DEC 10 2026",
-      "verification": "single",
-      "impact": "notable",
-      "h": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "p": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "sourceName": "Wired",
-      "sourceCount": 1
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "DEC 10 2026",
+      "date": "DEC 11 2026",
       "verification": "single",
       "impact": "emerging",
-      "h": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "p": "Panos Panay hints at smart glasses and various form factors.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "sourceName": "Ars Technica",
+      "h": "The minimalist phones are starting to figure it out",
+      "p": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its p…",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "sourceName": "The Verge",
       "sourceCount": 1
     },
     {
-      "org": "GOOGLE",
-      "logoKey": "google",
-      "date": "DEC 10 2026",
-      "verification": "single",
-      "impact": "notable",
-      "h": "Google’s new Gemini transcription models are built right into the app",
-      "p": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000…",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "sourceName": "The Verge",
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 11 2026",
+      "verification": "official",
+      "impact": "emerging",
+      "h": "Easing power grid congestion",
+      "p": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "sourceName": "Google DeepMind",
       "sourceCount": 1
     }
   ],
@@ -1539,21 +1582,32 @@
   ],
   "breakthroughs": [
     {
-      "field": "Hardware",
-      "date": "DEC 09 2026",
+      "field": "Biology",
+      "date": "DEC 11 2026",
       "verification": "single",
       "impact": "emerging",
-      "h": "The transition to post-quantum cryptography is urgent but confusing",
-      "p": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the worl…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "sourceName": "The Verge",
+      "h": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "p": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "sourceName": "TechCrunch",
+      "sourceCount": 1
+    },
+    {
+      "field": "Research",
+      "date": "DEC 11 2026",
+      "verification": "official",
+      "impact": "notable",
+      "h": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "p": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sourceName": "OpenAI",
       "sourceCount": 1
     },
     {
       "field": "Research",
       "date": "DEC 09 2026",
       "verification": "single",
-      "impact": "notable",
+      "impact": "emerging",
       "h": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "p": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Ko…",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -1592,17 +1646,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3NTVZTVFpencyOTFMdnlVUm9QUGRnVHNnWXh2TjNZQjlTUHFvOFFid2cybTAxZnRYOGVabWh5U3F5QmtlUXdPbzhCb1hNR2h6c0wySmVMQTdFR2c5ZEtOZ2s4V2djOE1uR29JNFUzMU1DclZTWkVxZ1ZZY04?oc=5",
       "sourceName": "Phys.org",
       "sourceCount": 1
-    },
-    {
-      "field": "Research",
-      "date": "NOV 16 2026",
-      "verification": "official",
-      "impact": "emerging",
-      "h": "Broadening access to AI for scientists",
-      "p": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "sourceName": "OpenAI",
-      "sourceCount": 1
     }
   ],
   "stocks": [
@@ -1611,19 +1654,12 @@
       "n": "NVIDIA Corporation",
       "layer": "Chips",
       "signal": "Dominant AI GPU stack — data center is the majority of revenue",
-      "price": 125.57,
-      "changePct": -5.458520726999347,
+      "price": 127.53,
+      "changePct": 1.5608816510600374,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "volume": 263043196,
+      "volume": 273731713,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 221.24000549316406,
-          "h": 222,
-          "l": 218.14999389648438,
-          "c": 218.2899932861328
-        },
         {
           "d": "09-14",
           "o": 211.24000549316406,
@@ -2064,29 +2100,29 @@
           "h": 132.88999938964844,
           "l": 125.08000183105469,
           "c": 125.56999969482422
+        },
+        {
+          "d": "12-11",
+          "o": 125.3499984741211,
+          "h": 128.9199981689453,
+          "l": 123.87999725341797,
+          "c": 127.52999877929688
         }
       ],
-      "relVolume": 0.7195829454794138,
-      "marketCap": 3063908000000
+      "relVolume": 0.7447250984842518,
+      "marketCap": 3111732000000
     },
     {
       "t": "MSFT",
       "n": "Microsoft Corporation",
       "layer": "Cloud",
       "signal": "Azure AI + Copilot pushed across the whole product line",
-      "price": 441.6,
-      "changePct": -3.5576247622322907,
+      "price": 439.91,
+      "changePct": -0.38269982292756033,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "volume": 24861601,
+      "volume": 26952546,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 495.6499938964844,
-          "h": 498.9700012207031,
-          "l": 492.5799865722656,
-          "c": 495.6300048828125
-        },
         {
           "d": "09-14",
           "o": 497.05999755859375,
@@ -2527,29 +2563,29 @@
           "h": 463.3599853515625,
           "l": 440.6499938964844,
           "c": 441.6000061035156
+        },
+        {
+          "d": "12-11",
+          "o": 436.989990234375,
+          "h": 443.25,
+          "l": 435.70001220703125,
+          "c": 439.9100036621094
         }
       ],
-      "relVolume": 0.9450105086663521,
-      "marketCap": 3281088000000
+      "relVolume": 0.9923335778233996,
+      "marketCap": 3268531300000
     },
     {
       "t": "AVGO",
       "n": "Broadcom Inc.",
       "layer": "Chips",
       "signal": "Custom AI XPUs for hyperscalers plus AI networking silicon",
-      "price": 322.66,
-      "changePct": 1.9881811303224175,
+      "price": 350.8,
+      "changePct": 8.721249554167755,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/AVGO",
-      "volume": 55448506,
+      "volume": 59666364,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 364.8500061035156,
-          "h": 366.7799987792969,
-          "l": 361.6400146484375,
-          "c": 361.989990234375
-        },
         {
           "d": "09-14",
           "o": 349.6300048828125,
@@ -2990,29 +3026,29 @@
           "h": 345.70001220703125,
           "l": 322.0299987792969,
           "c": 322.6600036621094
+        },
+        {
+          "d": "12-11",
+          "o": 330.0199890136719,
+          "h": 353.2200012207031,
+          "l": 329.5,
+          "c": 350.79998779296875
         }
       ],
-      "relVolume": 1.875894965270201,
-      "marketCap": 1587487200000.0002
+      "relVolume": 1.888790904792754,
+      "marketCap": 1725936000000
     },
     {
       "t": "GOOGL",
       "n": "Alphabet Inc.",
       "layer": "Cloud",
       "signal": "Gemini and in-house TPUs across search, cloud and devices",
-      "price": 271.98,
-      "changePct": -3.7375229132955816,
+      "price": 268.85,
+      "changePct": -1.1508216620264196,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/GOOGL",
-      "volume": 34649894,
+      "volume": 44913763,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 335.0299987792969,
-          "h": 342.9800109863281,
-          "l": 335.0299987792969,
-          "c": 338.5
-        },
         {
           "d": "09-14",
           "o": 343.1199951171875,
@@ -3453,29 +3489,29 @@
           "h": 282.2900085449219,
           "l": 270.55999755859375,
           "c": 271.9800109863281
+        },
+        {
+          "d": "12-11",
+          "o": 266.2200012207031,
+          "h": 269.7200012207031,
+          "l": 262.07000732421875,
+          "c": 268.8500061035156
         }
       ],
-      "relVolume": 0.9517036249556017,
-      "marketCap": 3318156000000
+      "relVolume": 1.2100675166704868,
+      "marketCap": 3279970000000.0005
     },
     {
       "t": "AMZN",
       "n": "Amazon.com, Inc.",
       "layer": "Cloud",
       "signal": "Custom Trainium chips and AWS Bedrock model hosting",
-      "price": 249.89,
-      "changePct": -2.9741754091938786,
+      "price": 252.39,
+      "changePct": 1.0004401961287777,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "volume": 34786659,
+      "volume": 36233623,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 254.08999633789062,
-          "h": 257.5899963378906,
-          "l": 253.13999938964844,
-          "c": 256.7799987792969
-        },
         {
           "d": "09-14",
           "o": 253.14999389648438,
@@ -3916,29 +3952,29 @@
           "h": 258.5299987792969,
           "l": 249.19000244140625,
           "c": 249.88999938964844
+        },
+        {
+          "d": "12-11",
+          "o": 251.08999633789062,
+          "h": 255.89999389648438,
+          "l": 250.60000610351562,
+          "c": 252.38999938964844
         }
       ],
-      "relVolume": 0.8222911022273546,
-      "marketCap": 2673823000000
+      "relVolume": 0.8462303271447404,
+      "marketCap": 2700573000000
     },
     {
       "t": "META",
       "n": "Meta Platforms, Inc.",
       "layer": "Software",
       "signal": "Ad-ranking AI and in-house frontier model efforts",
-      "price": 649.34,
-      "changePct": -0.28102586155909837,
+      "price": 687.34,
+      "changePct": 5.852095732342418,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/META",
-      "volume": 14743721,
+      "volume": 22297686,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 653.510009765625,
-          "h": 664.239990234375,
-          "l": 646.2000122070312,
-          "c": 648.030029296875
-        },
         {
           "d": "09-14",
           "o": 657.8300170898438,
@@ -4379,29 +4415,29 @@
           "h": 673.4199829101562,
           "l": 642.7999877929688,
           "c": 649.3400268554688
+        },
+        {
+          "d": "12-11",
+          "o": 668.0499877929688,
+          "h": 688,
+          "l": 660.530029296875,
+          "c": 687.3400268554688
         }
       ],
-      "relVolume": 1.0101839175976204,
-      "marketCap": 1636336800000
+      "relVolume": 1.5185354747282602,
+      "marketCap": 1732096800000
     },
     {
       "t": "TSM",
       "n": "Taiwan Semiconductor Manufacturing Company Limited",
       "layer": "Foundry",
       "signal": "Manufactures advanced-node chips for Nvidia, AMD and Apple",
-      "price": 324.26,
-      "changePct": -5.02884435418089,
+      "price": 330.97,
+      "changePct": 2.0693243856768224,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/TSM",
-      "volume": 21797016,
+      "volume": 12935209,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 431.54998779296875,
-          "h": 435.3699951171875,
-          "l": 428.8999938964844,
-          "c": 433.239990234375
-        },
         {
           "d": "09-14",
           "o": 416.010009765625,
@@ -4842,29 +4878,29 @@
           "h": 340.5799865722656,
           "l": 323.6600036621094,
           "c": 324.260009765625
+        },
+        {
+          "d": "12-11",
+          "o": 323.2099914550781,
+          "h": 332.07000732421875,
+          "l": 321.80999755859375,
+          "c": 330.9700012207031
         }
       ],
-      "relVolume": 1.2726046811151857,
-      "marketCap": 1682909400000
+      "relVolume": 0.7634995195535439,
+      "marketCap": 1717734300000.0002
     },
     {
       "t": "AMD",
       "n": "Advanced Micro Devices, Inc.",
       "layer": "Chips",
       "signal": "Instinct GPU line chasing Nvidia’s ecosystem lead",
-      "price": 407.45,
-      "changePct": -6.943015524201517,
+      "price": 420.28,
+      "changePct": 3.148849230061263,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/AMD",
-      "volume": 26355733,
+      "volume": 24161453,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 510.7099914550781,
-          "h": 521.0599975585938,
-          "l": 501.3500061035156,
-          "c": 516.1300048828125
-        },
         {
           "d": "09-14",
           "o": 486.2799987792969,
@@ -5305,29 +5341,29 @@
           "h": 446.5,
           "l": 404.1000061035156,
           "c": 407.45001220703125
+        },
+        {
+          "d": "12-11",
+          "o": 408.45001220703125,
+          "h": 424.3999938964844,
+          "l": 402.69000244140625,
+          "c": 420.2799987792969
         }
       ],
-      "relVolume": 0.6783878434724783,
-      "marketCap": 660069000000
+      "relVolume": 0.6289703661331564,
+      "marketCap": 680853600000
     },
     {
       "t": "PLTR",
       "n": "Palantir Technologies Inc.",
       "layer": "Software",
       "signal": "AIP platform adoption across government and enterprise",
-      "price": 180.87,
-      "changePct": -4.001915184102417,
+      "price": 179.83,
+      "changePct": -0.5749949213295386,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/PLTR",
-      "volume": 17704556,
+      "volume": 18636362,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 168.10000610351562,
-          "h": 168.61000061035156,
-          "l": 165.39999389648438,
-          "c": 167.22999572753906
-        },
         {
           "d": "09-14",
           "o": 169.69500732421875,
@@ -5768,29 +5804,29 @@
           "h": 192.22000122070312,
           "l": 180.36000061035156,
           "c": 180.8699951171875
+        },
+        {
+          "d": "12-11",
+          "o": 178.28500366210938,
+          "h": 180.9980010986328,
+          "l": 173.11000061035156,
+          "c": 179.8300018310547
         }
       ],
-      "relVolume": 0.900486921342833,
-      "marketCap": 434088000000
+      "relVolume": 0.9378889513324192,
+      "marketCap": 431592000000
     },
     {
       "t": "ORCL",
       "n": "Oracle Corporation",
       "layer": "Cloud",
       "signal": "Large-scale cloud compute deals with frontier AI labs",
-      "price": 96.76,
-      "changePct": -2.6069414974025116,
+      "price": 97.18,
+      "changePct": 0.4340617607200836,
       "changeReview": false,
       "url": "https://finance.yahoo.com/quote/ORCL",
-      "volume": 34970211,
+      "volume": 29399920,
       "ohlc": [
-        {
-          "d": "09-11",
-          "o": 164.42999267578125,
-          "h": 166,
-          "l": 149.83999633789062,
-          "c": 150.27999877929688
-        },
         {
           "d": "09-14",
           "o": 141.4199981689453,
@@ -6231,10 +6267,17 @@
           "h": 103.8499984741211,
           "l": 96.41999816894531,
           "c": 96.76000213623047
+        },
+        {
+          "d": "12-11",
+          "o": 96.01000213623047,
+          "h": 99.33000183105469,
+          "l": 95.3499984741211,
+          "c": 97.18000030517578
         }
       ],
-      "relVolume": 1.1564083918441193,
-      "marketCap": 271895600000
+      "relVolume": 0.9792730141922521,
+      "marketCap": 273075800000.00003
     }
   ],
   "compute": [
@@ -6244,7 +6287,7 @@
       "rate": "$1.99 – $4.39/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 8 rented offers across Vast.ai + RunPod"
+      "note": "Live from 7 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "H200 (Hopper)",
@@ -6252,7 +6295,7 @@
       "rate": "$3.59 – $5.29/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 9 rented offers across Vast.ai + RunPod"
+      "note": "Live from 10 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B200 (Blackwell)",
@@ -6260,15 +6303,15 @@
       "rate": "$5.98 – $8.99/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 2 rented offers across Vast.ai + RunPod"
+      "note": "Live from 3 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B300 (Blackwell Ultra)",
       "segment": "Frontier training",
-      "rate": "$6.94 – $9.29/hr",
-      "trend": "↓ 13% vs 7d ago",
-      "trendClass": "trend-down",
-      "note": "Live from 2 rented offers across Vast.ai + RunPod"
+      "rate": "$6.94 – $11.30/hr",
+      "trend": "→ 2% vs 7d ago",
+      "trendClass": "trend-flat",
+      "note": "Live from 3 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "MI300X (AMD)",
@@ -6281,14 +6324,14 @@
     {
       "chip": "A100 (legacy)",
       "segment": "Budget / fine-tuning",
-      "rate": "$1.00 – $2.19/hr",
-      "trend": "↑ 12% vs 7d ago",
-      "trendClass": "trend-up",
-      "note": "Live from 5 rented offers across Vast.ai + RunPod"
+      "rate": "$0.60 – $2.19/hr",
+      "trend": "→ 0% vs 7d ago",
+      "trendClass": "trend-flat",
+      "note": "Live from 8 rented offers across Vast.ai + RunPod"
     }
   ],
   "community": {
-    "updatedAt": "2026-12-11T09:39:08.854Z",
+    "updatedAt": "2026-12-12T03:10:27.156Z",
     "window": "30D",
     "source": "Hacker News + official model forums + GitHub Discussions — new models, features & discoveries",
     "models": [
@@ -6297,33 +6340,43 @@
         "model": "GPT",
         "version": "GPT-6 Astra",
         "org": "OpenAI",
-        "rawStoryHits": 252,
-        "fetchedStoryCount": 252,
+        "rawStoryHits": 192,
+        "fetchedStoryCount": 192,
         "validatedStoryCount": 32,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 34,
         "isEstimated": true,
-        "rawCommentHits": 1951,
+        "rawCommentHits": 1583,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 41,
-        "commentCoverage": 0.15376729882111737,
+        "validatedCommentCount": 45,
+        "commentCoverage": 0.18951358180669614,
         "limited": false,
         "points": 242,
         "themes": [
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 19
+            "count": 16
           },
           {
             "id": "coding",
             "label": "Coding",
-            "count": 11
+            "count": 12
           },
           {
             "id": "price",
             "label": "Price",
-            "count": 5
+            "count": 7
+          },
+          {
+            "id": "multimodal",
+            "label": "Image/video",
+            "count": 3
+          },
+          {
+            "id": "local",
+            "label": "Local use",
+            "count": 3
           },
           {
             "id": "writing",
@@ -6331,23 +6384,18 @@
             "count": 2
           },
           {
-            "id": "multimodal",
-            "label": "Image/video",
-            "count": 2
-          },
-          {
-            "id": "local",
-            "label": "Local use",
-            "count": 2
-          },
-          {
             "id": "speed",
             "label": "Speed",
-            "count": 1
+            "count": 2
           },
           {
             "id": "context",
             "label": "Context limits",
+            "count": 1
+          },
+          {
+            "id": "safety",
+            "label": "Safety",
             "count": 1
           }
         ],
@@ -6385,38 +6433,48 @@
         "model": "Claude",
         "version": "Claude Fable 5.1",
         "org": "Anthropic",
-        "rawStoryHits": 1038,
+        "rawStoryHits": 1012,
         "fetchedStoryCount": 300,
-        "validatedStoryCount": 36,
-        "storyCoverage": 0.28901734104046245,
-        "estimatedRelevantDiscussions": 129,
+        "validatedStoryCount": 35,
+        "storyCoverage": 0.2964426877470356,
+        "estimatedRelevantDiscussions": 122,
         "isEstimated": true,
-        "rawCommentHits": 7579,
+        "rawCommentHits": 7690,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 39,
-        "commentCoverage": 0.03958305845098298,
+        "validatedCommentCount": 38,
+        "commentCoverage": 0.03901170351105332,
         "limited": false,
-        "points": 454,
+        "points": 436,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 18
+            "count": 16
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 17
-          },
-          {
-            "id": "writing",
-            "label": "Writing",
-            "count": 6
+            "count": 15
           },
           {
             "id": "price",
             "label": "Price",
-            "count": 3
+            "count": 8
+          },
+          {
+            "id": "writing",
+            "label": "Writing",
+            "count": 4
+          },
+          {
+            "id": "speed",
+            "label": "Speed",
+            "count": 4
+          },
+          {
+            "id": "multimodal",
+            "label": "Image/video",
+            "count": 4
           },
           {
             "id": "context",
@@ -6424,31 +6482,21 @@
             "count": 2
           },
           {
-            "id": "speed",
-            "label": "Speed",
-            "count": 1
-          },
-          {
-            "id": "multimodal",
-            "label": "Image/video",
-            "count": 1
-          },
-          {
-            "id": "local",
-            "label": "Local use",
-            "count": 1
-          },
-          {
             "id": "safety",
             "label": "Safety",
+            "count": 2
+          },
+          {
+            "id": "reliability",
+            "label": "Reliability",
             "count": 1
           }
         ],
         "topThreads": [
           {
             "title": "Anthropic announces Explore, a Claude artifacts app store",
-            "points": 160,
-            "comments": 118,
+            "points": 161,
+            "comments": 124,
             "url": "https://claude.com/resources/articles/explore-artifacts",
             "date": "DEC 09 2026"
           },
@@ -6463,7 +6511,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 125,
+            "discussions": 118,
             "isEstimated": true
           },
           {
@@ -6478,48 +6526,48 @@
         "model": "Gemini",
         "version": "Gemini 3.1 Pro Preview",
         "org": "Google DeepMind",
-        "rawStoryHits": 188,
-        "fetchedStoryCount": 188,
-        "validatedStoryCount": 25,
+        "rawStoryHits": 189,
+        "fetchedStoryCount": 189,
+        "validatedStoryCount": 24,
         "storyCoverage": 1,
-        "estimatedRelevantDiscussions": 36,
+        "estimatedRelevantDiscussions": 35,
         "isEstimated": true,
-        "rawCommentHits": 1626,
+        "rawCommentHits": 1681,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 49,
-        "commentCoverage": 0.18450184501845018,
+        "validatedCommentCount": 52,
+        "commentCoverage": 0.17846519928613921,
         "limited": false,
-        "points": 124,
+        "points": 130,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 27
+            "count": 25
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 13
-          },
-          {
-            "id": "price",
-            "label": "Price",
-            "count": 10
+            "count": 17
           },
           {
             "id": "writing",
             "label": "Writing",
+            "count": 9
+          },
+          {
+            "id": "local",
+            "label": "Local use",
+            "count": 9
+          },
+          {
+            "id": "price",
+            "label": "Price",
             "count": 8
           },
           {
             "id": "multimodal",
             "label": "Image/video",
-            "count": 8
-          },
-          {
-            "id": "local",
-            "label": "Local use",
-            "count": 8
+            "count": 6
           },
           {
             "id": "speed",
@@ -6527,21 +6575,21 @@
             "count": 4
           },
           {
-            "id": "context",
-            "label": "Context limits",
-            "count": 2
-          },
-          {
             "id": "reliability",
             "label": "Reliability",
+            "count": 1
+          },
+          {
+            "id": "context",
+            "label": "Context limits",
             "count": 1
           }
         ],
         "topThreads": [
           {
             "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-            "points": 73,
-            "comments": 41,
+            "points": 80,
+            "comments": 46,
             "url": "https://news.ycombinator.com/item?id=50840628",
             "date": "DEC 10 2026"
           },
@@ -6556,7 +6604,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 25,
+            "discussions": 24,
             "isEstimated": false
           },
           {
@@ -6576,18 +6624,18 @@
         "model": "Grok",
         "version": "Grok 4.6",
         "org": "xAI",
-        "rawStoryHits": 597,
+        "rawStoryHits": 598,
         "fetchedStoryCount": 300,
-        "validatedStoryCount": 14,
-        "storyCoverage": 0.5025125628140703,
-        "estimatedRelevantDiscussions": 28,
+        "validatedStoryCount": 12,
+        "storyCoverage": 0.5016722408026756,
+        "estimatedRelevantDiscussions": 24,
         "isEstimated": true,
-        "rawCommentHits": 10217,
+        "rawCommentHits": 10258,
         "fetchedCommentCount": 300,
         "validatedCommentCount": 22,
-        "commentCoverage": 0.029362826661446607,
+        "commentCoverage": 0.029245466952622343,
         "limited": false,
-        "points": 103,
+        "points": 30,
         "themes": [
           {
             "id": "coding",
@@ -6615,6 +6663,11 @@
             "count": 2
           },
           {
+            "id": "local",
+            "label": "Local use",
+            "count": 2
+          },
+          {
             "id": "safety",
             "label": "Safety",
             "count": 2
@@ -6623,33 +6676,28 @@
             "id": "speed",
             "label": "Speed",
             "count": 1
-          },
-          {
-            "id": "local",
-            "label": "Local use",
-            "count": 1
           }
         ],
         "topThreads": [
           {
-            "title": "Launch HN: Pomerado (YC F26) – Turn any website into an MCP for agents",
-            "points": 65,
-            "comments": 55,
-            "url": "https://news.ycombinator.com/item?id=50455811",
-            "date": "NOV 11 2026"
+            "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+            "points": 8,
+            "comments": 6,
+            "url": "https://github.com/1broseidon/hotline",
+            "date": "DEC 08 2026"
           },
           {
-            "title": "Show HN: Pots – Open-source Grok Bot alternative, used by 6 startups for a month",
-            "points": 8,
-            "comments": 3,
-            "url": "https://github.com/Crokily/pi-durable-bot",
-            "date": "NOV 11 2026"
+            "title": "Show HN: Yet another agent manager (but we needed it)",
+            "points": 5,
+            "comments": 7,
+            "url": "https://varinomics.com/logonomic/",
+            "date": "NOV 14 2026"
           }
         ],
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 28,
+            "discussions": 24,
             "isEstimated": true
           },
           {
@@ -6664,38 +6712,38 @@
         "model": "Llama",
         "version": "Llama 4 Maverick",
         "org": "Meta",
-        "rawStoryHits": 74,
-        "fetchedStoryCount": 74,
-        "validatedStoryCount": 10,
+        "rawStoryHits": 75,
+        "fetchedStoryCount": 75,
+        "validatedStoryCount": 9,
         "storyCoverage": 1,
-        "estimatedRelevantDiscussions": 10,
+        "estimatedRelevantDiscussions": 9,
         "isEstimated": false,
-        "rawCommentHits": 500,
+        "rawCommentHits": 499,
         "fetchedCommentCount": 300,
         "validatedCommentCount": 51,
-        "commentCoverage": 0.6,
+        "commentCoverage": 0.6012024048096193,
         "limited": false,
-        "points": 361,
+        "points": 54,
         "themes": [
-          {
-            "id": "local",
-            "label": "Local use",
-            "count": 17
-          },
           {
             "id": "coding",
             "label": "Coding",
-            "count": 16
+            "count": 18
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 15
+            "count": 17
+          },
+          {
+            "id": "local",
+            "label": "Local use",
+            "count": 16
           },
           {
             "id": "speed",
             "label": "Speed",
-            "count": 13
+            "count": 12
           },
           {
             "id": "writing",
@@ -6710,7 +6758,7 @@
           {
             "id": "price",
             "label": "Price",
-            "count": 4
+            "count": 3
           },
           {
             "id": "reliability",
@@ -6730,24 +6778,24 @@
         ],
         "topThreads": [
           {
-            "title": "Show HN: Yogurt – Free, private, open-source alternative to Granola",
-            "points": 308,
-            "comments": 119,
-            "url": "https://github.com/FrigadeHQ/yogurt",
-            "date": "NOV 11 2026"
-          },
-          {
             "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
             "points": 32,
             "comments": 13,
             "url": "https://github.com/webbrain-one/webbrain",
             "date": "NOV 29 2026"
+          },
+          {
+            "title": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+            "points": 7,
+            "comments": 1,
+            "url": "https://broodagent.com/",
+            "date": "DEC 06 2026"
           }
         ],
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 10,
+            "discussions": 9,
             "isEstimated": false
           }
         ]
@@ -6757,23 +6805,23 @@
         "model": "DeepSeek",
         "version": "DeepSeek V4.1 Flash",
         "org": "DeepSeek",
-        "rawStoryHits": 82,
-        "fetchedStoryCount": 82,
+        "rawStoryHits": 89,
+        "fetchedStoryCount": 89,
         "validatedStoryCount": 13,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 13,
         "isEstimated": false,
-        "rawCommentHits": 913,
+        "rawCommentHits": 1037,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 67,
-        "commentCoverage": 0.32858707557502737,
+        "validatedCommentCount": 72,
+        "commentCoverage": 0.2892960462873674,
         "limited": false,
-        "points": 92,
+        "points": 95,
         "themes": [
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 25
+            "count": 28
           },
           {
             "id": "coding",
@@ -6783,22 +6831,22 @@
           {
             "id": "price",
             "label": "Price",
-            "count": 16
-          },
-          {
-            "id": "writing",
-            "label": "Writing",
-            "count": 7
+            "count": 13
           },
           {
             "id": "speed",
             "label": "Speed",
-            "count": 6
+            "count": 9
           },
           {
             "id": "local",
             "label": "Local use",
-            "count": 6
+            "count": 8
+          },
+          {
+            "id": "writing",
+            "label": "Writing",
+            "count": 5
           },
           {
             "id": "reliability",
@@ -6845,53 +6893,58 @@
         "model": "Qwen",
         "version": "Qwen3.8 Max",
         "org": "Alibaba",
-        "rawStoryHits": 247,
-        "fetchedStoryCount": 247,
-        "validatedStoryCount": 11,
+        "rawStoryHits": 252,
+        "fetchedStoryCount": 252,
+        "validatedStoryCount": 9,
         "storyCoverage": 1,
-        "estimatedRelevantDiscussions": 13,
+        "estimatedRelevantDiscussions": 11,
         "isEstimated": false,
-        "rawCommentHits": 4922,
+        "rawCommentHits": 4969,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 48,
-        "commentCoverage": 0.060950832994717596,
+        "validatedCommentCount": 49,
+        "commentCoverage": 0.06037432078889113,
         "limited": false,
-        "points": 286,
+        "points": 282,
         "themes": [
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 20
+            "count": 19
           },
           {
             "id": "coding",
             "label": "Coding",
-            "count": 11
-          },
-          {
-            "id": "writing",
-            "label": "Writing",
-            "count": 5
+            "count": 14
           },
           {
             "id": "multimodal",
             "label": "Image/video",
-            "count": 5
-          },
-          {
-            "id": "local",
-            "label": "Local use",
-            "count": 5
-          },
-          {
-            "id": "speed",
-            "label": "Speed",
-            "count": 4
+            "count": 6
           },
           {
             "id": "price",
             "label": "Price",
+            "count": 5
+          },
+          {
+            "id": "writing",
+            "label": "Writing",
             "count": 4
+          },
+          {
+            "id": "speed",
+            "label": "Speed",
+            "count": 3
+          },
+          {
+            "id": "local",
+            "label": "Local use",
+            "count": 3
+          },
+          {
+            "id": "reliability",
+            "label": "Reliability",
+            "count": 1
           }
         ],
         "topThreads": [
@@ -6913,7 +6966,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 11,
+            "discussions": 9,
             "isEstimated": false
           },
           {
@@ -6929,6 +6982,41 @@
         "modelId": "gpt",
         "themes": [
           "coding",
+          "speed"
+        ],
+        "excerpt": "…GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work.…",
+        "source": "Hacker News",
+        "author": "k1t",
+        "publishedAt": "2026-12-11T22:59:00.000Z",
+        "url": "https://news.ycombinator.com/item?id=50860492"
+      },
+      {
+        "modelId": "gpt",
+        "themes": [
+          "coding"
+        ],
+        "excerpt": "…already exists - reasoning summary \"detailed\" - but with ChatGPT login it only returns the headings: https://github.com/openai/codex/issues/63706. If that got fixed I'd be…",
+        "source": "Hacker News",
+        "author": "glub",
+        "publishedAt": "2026-12-12T01:11:29.000Z",
+        "url": "https://news.ycombinator.com/item?id=50861510"
+      },
+      {
+        "modelId": "gpt",
+        "themes": [
+          "coding",
+          "safety"
+        ],
+        "excerpt": "Wasnt Dario's original argument was Anthropic, Google had a similar product like Chatgpt but they didnt launch it for safety reasons but when Openai launched ChatGpt, they broke…",
+        "source": "Hacker News",
+        "author": "sumedh",
+        "publishedAt": "2026-12-12T00:40:35.000Z",
+        "url": "https://news.ycombinator.com/item?id=50861304"
+      },
+      {
+        "modelId": "gpt",
+        "themes": [
+          "coding",
           "multimodal"
         ],
         "excerpt": "… summarization. - Agentic QA using Claude, GitHub Copilot and ChatGPT, including structured prompting, agent supervision and independent verification of findings. - Test strategy,…",
@@ -6936,40 +7024,6 @@
         "author": "VeraOli",
         "publishedAt": "2026-12-08T19:47:44.000Z",
         "url": "https://news.ycombinator.com/item?id=50813530"
-      },
-      {
-        "modelId": "gpt",
-        "themes": [
-          "reasoning",
-          "writing"
-        ],
-        "excerpt": "…It also plans to more widely roll out advertising in ChatGPT, which recently hit $3 billion in annualized revenue after launching the business line earlier this year, the…",
-        "source": "Hacker News",
-        "author": "deathanatos",
-        "publishedAt": "2026-12-06T15:53:40.000Z",
-        "url": "https://news.ycombinator.com/item?id=50784782"
-      },
-      {
-        "modelId": "gpt",
-        "themes": [
-          "local"
-        ],
-        "excerpt": "…it, but eventually most people will be able to ask their ChatGPT to update their software and get it to switch to a new model on…",
-        "source": "Hacker News",
-        "author": "Aurornis",
-        "publishedAt": "2026-12-07T22:29:03.000Z",
-        "url": "https://news.ycombinator.com/item?id=50801586"
-      },
-      {
-        "modelId": "gpt",
-        "themes": [
-          "context"
-        ],
-        "excerpt": "…some pretty tricky ones out there though. I remember when ChatGPT's web interface used to spontaneously suck up 16GB RAM in a single thread, then release it. Incidentally…",
-        "source": "Hacker News",
-        "author": "0xbadcafebee",
-        "publishedAt": "2026-12-10T06:27:09.000Z",
-        "url": "https://news.ycombinator.com/item?id=50834333"
       },
       {
         "modelId": "claude",
@@ -6986,13 +7040,14 @@
       {
         "modelId": "claude",
         "themes": [
-          "local"
+          "multimodal",
+          "safety"
         ],
-        "excerpt": "…I control. I would love it if OpenAI's latest models and if Claude were open-weight, but they're not. While I'm impressed with the achievements of the models OpenAI and…",
+        "excerpt": "…on:https://linen.ai/evals/gpt-6-2-astrahttps://linen.ai/evals/claude-opus-5-5 (previous SOTA)…",
         "source": "Hacker News",
-        "author": "linguae",
-        "publishedAt": "2026-12-10T20:38:33.000Z",
-        "url": "https://news.ycombinator.com/item?id=50844065"
+        "author": "jjcm",
+        "publishedAt": "2026-12-11T21:43:14.000Z",
+        "url": "https://news.ycombinator.com/item?id=50859686"
       },
       {
         "modelId": "claude",
@@ -7010,60 +7065,48 @@
         "modelId": "claude",
         "themes": [
           "coding",
-          "writing"
-        ],
-        "excerpt": "…Node.js, Angular, Swift/SwiftUI, Vitest, Playwright, Claude Code Résumé/CV: https://asjadanwar.com/Asjad-Anwar-Resume.pdf Email: theasjadanwar@gmail.com Site:…",
-        "source": "Hacker News",
-        "author": "asjaddev",
-        "publishedAt": "2026-12-10T17:47:25.000Z",
-        "url": "https://news.ycombinator.com/item?id=50841443"
-      },
-      {
-        "modelId": "claude",
-        "themes": [
-          "writing"
-        ],
-        "excerpt": "…because it's so easy to cheat with AI, someone getting claude to write a eulogy for their dead mother, someone who during social occasions wishes they were with…",
-        "source": "Hacker News",
-        "author": "Myrmornis",
-        "publishedAt": "2026-12-10T17:23:31.000Z",
-        "url": "https://news.ycombinator.com/item?id=50841108"
-      },
-      {
-        "modelId": "claude",
-        "themes": [
-          "coding",
           "reasoning"
         ],
-        "excerpt": "…earch/measuring-capabilities-pa...), which said:> Most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were…",
+        "excerpt": "I've been alternating Gemini 4 Neon and Claude Opus 5.5. I cannot tell the difference in coding ability, only in their English tone. When my $200 Ultra plan runs out on Claude, I…",
         "source": "Hacker News",
-        "author": "thoughtpeddler",
-        "publishedAt": "2026-12-10T09:26:23.000Z",
-        "url": "https://news.ycombinator.com/item?id=50835702"
+        "author": "aabajian",
+        "publishedAt": "2026-12-11T14:08:32.000Z",
+        "url": "https://news.ycombinator.com/item?id=50853279"
+      },
+      {
+        "modelId": "claude",
+        "themes": [
+          "reasoning"
+        ],
+        "excerpt": "…to pipe the tokens in and out of CLI and MCP anyway. But Claude Sonnet 5.5 is about competitive with Kimi K3.1 Pro, which is wild. Maybe less intelligence, but a lot better…",
+        "source": "Hacker News",
+        "author": "ACCount39",
+        "publishedAt": "2026-12-11T16:14:20.000Z",
+        "url": "https://news.ycombinator.com/item?id=50855080"
+      },
+      {
+        "modelId": "claude",
+        "themes": [
+          "price",
+          "safety"
+        ],
+        "excerpt": "…constantly ship features designed to lock enterprises into Claude desktop via network effects and business process dependencies; and it's the way they eventually become…",
+        "source": "Hacker News",
+        "author": "jon37",
+        "publishedAt": "2026-12-11T15:17:16.000Z",
+        "url": "https://news.ycombinator.com/item?id=50854225"
       },
       {
         "modelId": "gemini",
         "themes": [
-          "coding",
-          "price"
+          "writing",
+          "local"
         ],
-        "excerpt": "Hello Google AI Team, Thank you for introducing the official OAuth pilot for third-party coding agents. However, restricting this feature exclusively to the Google AI Ultra tier…",
-        "source": "Google AI forum",
-        "author": "Jongsim",
-        "publishedAt": "2026-12-11T05:11:26.651Z",
-        "url": "https://discuss.ai.google.dev/t/feature-request-expand-3rd-party-oauth-access-to-google-ai-pro-or-introduce-an-ai-focused-mid-tier-plan/212289"
-      },
-      {
-        "modelId": "gemini",
-        "themes": [
-          "coding",
-          "price"
-        ],
-        "excerpt": "We recently open-sourced Hithink-Tech-Org/ThsFund-Skill (thsfund), an official Tonghuashun iFund CLI Agent Skill (SKILL.md + Python CLI aijijin-sdk) for China OTC mutual fund…",
+        "excerpt": "When an agent ignores a rule, the usual answer is a longer rule file. I went the other way: a short check that runs on the plan itself, before Gemini CLI executes anything. It is…",
         "source": "Google GitHub",
-        "author": "cp3hxc",
-        "publishedAt": "2026-12-11T02:17:37.000Z",
-        "url": "https://github.com/google-gemini/gemini-cli/discussions/30742"
+        "author": "radelqui",
+        "publishedAt": "2026-12-11T18:25:34.000Z",
+        "url": "https://github.com/google-gemini/gemini-cli/discussions/30757"
       },
       {
         "modelId": "gemini",
@@ -7079,13 +7122,13 @@
       {
         "modelId": "gemini",
         "themes": [
-          "local"
+          "coding"
         ],
-        "excerpt": "Hi Gemini CLI team, I’m Wenxi from Lexmount. I noticed that the Browser Agent directs simple reading tasks to web_fetch. Where would you put a read-only request for a reference…",
+        "excerpt": "TerminalBlog's leaderboard ranks open-source coding agents by public signals (package downloads, GitHub stars, commit activity and issues opened); the methodology is here:…",
         "source": "Google GitHub",
-        "author": "luowenxi76-coder",
-        "publishedAt": "2026-12-09T09:00:54.000Z",
-        "url": "https://github.com/google-gemini/gemini-cli/discussions/30703"
+        "author": "Anshad2u",
+        "publishedAt": "2026-12-11T16:07:47.000Z",
+        "url": "https://github.com/google-gemini/gemini-cli/discussions/30755"
       },
       {
         "modelId": "gemini",
@@ -7114,14 +7157,25 @@
       {
         "modelId": "gemini",
         "themes": [
-          "coding",
-          "multimodal"
+          "local"
         ],
-        "excerpt": "… the code name in the LMArena, and they were going to call it Gemini 2.5 Flash Image when it was released for real. But it was so good that when they went to release it, people…",
+        "excerpt": "… and Claude in my work. I'm happy that Google and NVIDIA have Gemini and Nemotron, respectively, and I'm also happy about Thinking Machine's Inkling model.My dream is that every…",
         "source": "Hacker News",
-        "author": "mk_stjames",
-        "publishedAt": "2026-12-04T13:21:49.000Z",
-        "url": "https://news.ycombinator.com/item?id=50760371"
+        "author": "linguae",
+        "publishedAt": "2026-12-10T20:38:33.000Z",
+        "url": "https://news.ycombinator.com/item?id=50844065"
+      },
+      {
+        "modelId": "grok",
+        "themes": [
+          "reasoning",
+          "local"
+        ],
+        "excerpt": "…wasn't working...That's weird? Then I used the web pages... Grok/Claude/Kimi/Gemini/Mistral all worked but of course ChatGPT.com is blocked. Lower level digging shows that it…",
+        "source": "Hacker News",
+        "author": "neomantra",
+        "publishedAt": "2026-12-11T10:48:55.000Z",
+        "url": "https://news.ycombinator.com/item?id=50851225"
       },
       {
         "modelId": "grok",
@@ -7158,17 +7212,6 @@
         "url": "https://news.ycombinator.com/item?id=50825135"
       },
       {
-        "modelId": "grok",
-        "themes": [
-          "price"
-        ],
-        "excerpt": "…with premium accounts for Claude, ChatGPT, and Cursor/Grok. We encourage people to go to AI conferences + use budget to experiment with AI.We're an intrinsically motivated…",
-        "source": "Hacker News",
-        "author": "jbhatab",
-        "publishedAt": "2026-12-01T18:26:28.000Z",
-        "url": "https://news.ycombinator.com/item?id=50718897"
-      },
-      {
         "modelId": "llama",
         "themes": [
           "coding",
@@ -7184,13 +7227,25 @@
         "modelId": "llama",
         "themes": [
           "coding",
-          "multimodal"
+          "reasoning"
         ],
-        "excerpt": "… C API for jinfer and toknroll - Performance competitive with llama.cpp on CPUs…",
+        "excerpt": "…read bandwidth in real use, 1.1GHz quad-core i5 processorOllama was too slow, hence the project (I went from 1-1.5 tok/s to up to[1] 9 tok/s)Claude basically built me an…",
         "source": "Hacker News",
-        "author": "mukel",
-        "publishedAt": "2026-12-09T13:23:33.000Z",
-        "url": "https://news.ycombinator.com/item?id=50822276"
+        "author": "pcthrowaway",
+        "publishedAt": "2026-12-11T19:02:49.000Z",
+        "url": "https://news.ycombinator.com/item?id=50857505"
+      },
+      {
+        "modelId": "llama",
+        "themes": [
+          "coding",
+          "reasoning"
+        ],
+        "excerpt": "…tokens per second at Q4 with Splash, or 50+ with Unsloth’s llama.cpp build. I have not yet chosen between these; obviously I would prefer the higher speeds, but if llama.cpp’s…",
+        "source": "Hacker News",
+        "author": "dofm",
+        "publishedAt": "2026-12-11T15:49:39.000Z",
+        "url": "https://news.ycombinator.com/item?id=50854701"
       },
       {
         "modelId": "llama",
@@ -7205,16 +7260,15 @@
         "url": "https://news.ycombinator.com/item?id=50719867"
       },
       {
-        "modelId": "llama",
+        "modelId": "deepseek",
         "themes": [
-          "reasoning",
-          "writing"
+          "speed"
         ],
-        "excerpt": "… 120b that who knows if exist): https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/qwen44b...Here, more officially, they showing 27b:…",
+        "excerpt": "I use Deepseek 4.1 Flash everyday for private projects and try out all the rest through Copilot for work.You should actually try out these models for real tasks than relying on…",
         "source": "Hacker News",
-        "author": "brunoff",
-        "publishedAt": "2026-12-04T04:43:57.000Z",
-        "url": "https://news.ycombinator.com/item?id=50756553"
+        "author": "Rodmine",
+        "publishedAt": "2026-12-11T22:58:22.000Z",
+        "url": "https://news.ycombinator.com/item?id=50860487"
       },
       {
         "modelId": "deepseek",
@@ -7230,6 +7284,17 @@
       {
         "modelId": "deepseek",
         "themes": [
+          "price"
+        ],
+        "excerpt": "…it basically ties with).The ones that have Minimax 3.1 and Deepseek4.1-flash tend to put Deepseek ahead, but not by much (and Minimax 3.1 wins pretty handily in a…",
+        "source": "Hacker News",
+        "author": "pcthrowaway",
+        "publishedAt": "2026-12-11T17:12:38.000Z",
+        "url": "https://news.ycombinator.com/item?id=50855963"
+      },
+      {
+        "modelId": "deepseek",
+        "themes": [
           "local"
         ],
         "excerpt": "GLM5.3 is the best local model so far. Followed by Deepseek 4.1 Those can be run with jsut 256 GB VRAM.I don't need anything else after using them i haven't touch any SOTA model…",
@@ -7237,29 +7302,6 @@
         "author": "v3ss0n",
         "publishedAt": "2026-12-06T16:19:29.000Z",
         "url": "https://news.ycombinator.com/item?id=50785005"
-      },
-      {
-        "modelId": "deepseek",
-        "themes": [
-          "context"
-        ],
-        "excerpt": "DeepSeek V4.1 Flash stores 890 bytes/token so a full 1M context window is just less than a gigabyte. I'm sure you're right about the SOTA models but there must still be a lot of…",
-        "source": "Hacker News",
-        "author": "unleaded",
-        "publishedAt": "2026-12-01T23:36:33.000Z",
-        "url": "https://news.ycombinator.com/item?id=50722715"
-      },
-      {
-        "modelId": "deepseek",
-        "themes": [
-          "price",
-          "local"
-        ],
-        "excerpt": "…The importance of this cannot be overstated.Then we got DeepSeek v4.1 Flash 1017 (do not confuse it with 0731 that was atrocious). It is a large model, but very efficient at…",
-        "source": "Hacker News",
-        "author": "Roark66",
-        "publishedAt": "2026-12-07T14:57:46.000Z",
-        "url": "https://news.ycombinator.com/item?id=50795976"
       },
       {
         "modelId": "qwen",
@@ -7298,17 +7340,6 @@
       {
         "modelId": "qwen",
         "themes": [
-          "speed"
-        ],
-        "excerpt": "Qwen4-35b in a 6b quant is the first model that does well on my long horizon benchmark that requires visual understanding and some world knowledge. It scored above some of the…",
-        "source": "Hacker News",
-        "author": "aenis",
-        "publishedAt": "2026-12-06T16:35:36.000Z",
-        "url": "https://news.ycombinator.com/item?id=50785144"
-      },
-      {
-        "modelId": "qwen",
-        "themes": [
           "coding",
           "multimodal"
         ],
@@ -7317,6 +7348,18 @@
         "author": "dragonwriter",
         "publishedAt": "2026-12-10T17:54:21.000Z",
         "url": "https://news.ycombinator.com/item?id=50841531"
+      },
+      {
+        "modelId": "qwen",
+        "themes": [
+          "coding",
+          "writing"
+        ],
+        "excerpt": "…it works shockingly well even with open-weight models like Qwen 3.8.The big limitations are that, number one, it is a token-hungry god, and two, it’s usually going to be pretty…",
+        "source": "Hacker News",
+        "author": "vunderba",
+        "publishedAt": "2026-12-08T17:46:14.000Z",
+        "url": "https://news.ycombinator.com/item?id=50811607"
       }
     ]
   }
