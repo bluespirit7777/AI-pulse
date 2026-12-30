@@ -1,34 +1,60 @@
 {
-  "updatedAt": "2026-12-30T03:41:24.153Z",
+  "updatedAt": "2026-12-30T11:43:49.928Z",
   "build": {
-    "sha": "625aa9d0aecaf244a5b41dcb17e546aa28491396",
-    "shortSha": "625aa9d",
+    "sha": "34cad63ed951c6a13186ab549979c4fb9b0d0ed3",
+    "shortSha": "34cad63",
     "ref": "main",
-    "builtAt": "2026-12-30T03:41:40.487Z"
+    "builtAt": "2026-12-30T11:44:18.117Z"
   },
   "dataHealth": {
-    "feedsSucceeded": 9,
+    "feedsSucceeded": 14,
     "feedsConfigured": 15,
     "stockNodesAvailable": 10,
     "communityModelsAvailable": 7,
-    "historyDepthDays": 59.2,
-    "estimatedDatasets": 3,
-    "buildSha": "625aa9d",
-    "lastSuccessfulUpdate": "2026-12-30T03:41:24.153Z"
+    "historyDepthDays": 59.5,
+    "estimatedDatasets": 4,
+    "buildSha": "34cad63",
+    "lastSuccessfulUpdate": "2026-12-30T11:43:49.928Z"
   },
   "ticker": [
+    "GOOGLE PULLS YET ANOTHER PIXEL AI FEATURE THAT IT HYPED AT LAUNCH",
     "NVIDIA’S BIGGEST STARTUP BETS SINCE 2023, FROM AI LABS TO ROBOTS",
     "60 OF OUR BIGGEST ANNOUNCEMENTS IN 2026",
     "ANTHROPIC SHUTS DOWN CLAUDE DEVICE-SCANNING TEST, ADMITS IT WENT TOO FAR",
     "INTRODUCING GPT-6.2 ASTRA AND SOL",
     "ANTHROPIC LAUNCHES CLAUDE SHIP, LETTING AI AGENTS REVIEW, FIX, AND APPROVE CODE CHANGES",
     "INTRODUCING GEMINI 4 HYDROGEN",
-    "ANTHROPIC REMOVES CLAUDE APP SYSTEM SCANNER AFTER PRIVACY BACKLASH",
-    "WHAT IS UMBER FINCH? ANTHROPIC SHUTS DOWN CLAUDE DESKTOP TRACKING TOOL",
+    "EVERY TIME ANTHROPIC INTRODUCES A MORE CAPABLE MODEL, CLAUDE GETS LESS USEFUL",
     "ANTHROPIC BANS CLAUDE FROM WORK THAT COULD BREAK ENCRYPTION",
-    "ANTHROPIC REMOVES CLAUDE FEATURE THAT SILENTLY SCANNED YOUR DEVICES"
+    "ANTHROPIC REMOVES CLAUDE APP SYSTEM SCANNER AFTER PRIVACY BACKLASH"
   ],
   "signals": [
+    {
+      "id": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "clusterId": "s87u2f",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "desc": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "dateISO": "2026-12-30T11:00:48.000Z",
+      "date": "DEC 30 2026",
+      "category": "product",
+      "catConfidence": 0.69,
+      "family": "product",
+      "significance": 73,
+      "impact": "high",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+        }
+      ],
+      "sourceName": "The Verge",
+      "entityIds": [
+        "gemini"
+      ]
+    },
     {
       "id": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "clusterId": "1k3s1cx",
@@ -40,8 +66,8 @@
       "category": "capital",
       "catConfidence": 0.6,
       "family": "market",
-      "significance": 73,
-      "impact": "high",
+      "significance": 69,
+      "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
       "sources": [
@@ -66,7 +92,7 @@
       "category": "product",
       "catConfidence": 0.6,
       "family": "product",
-      "significance": 67,
+      "significance": 63,
       "impact": "notable",
       "verification": "official",
       "sourceCount": 1,
@@ -87,12 +113,12 @@
       "title": "Anthropic shuts down Claude device-scanning test, admits it went too far",
       "desc": "",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZDNEak96dk9mRHJYWlhkdS0xa1dkdjVBTTFKd1o1SFFQdTRlbEpORE55eG9JbGZtR3NPUmJnUGlMMzBUR1ltUmlRMFFhbzRhUi1JWDR4M2dVVjN5aTFPLWF1NU5iNHRlX1NMYzRsd21seHZuMEJNS2NxYnZDNkRVcVhZZw?oc=5",
-      "dateISO": "2026-12-29T07:35:00.000Z",
+      "dateISO": "2026-12-29T08:19:52.000Z",
       "date": "DEC 29 2026",
       "category": "product",
       "catConfidence": 0.67,
       "family": "product",
-      "significance": 64,
+      "significance": 61,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -223,53 +249,15 @@
       ]
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5",
-      "clusterId": "hplcnh",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkN5eVRRUHRKUDhCTlU3dGhId3h5Z2NMQXlrQUlMLW95R09uY05hdlp0R0xGMWRwWERxcnB0V0hEc2RBd05fdUJlRzJFdTFjaXl2dWs4V3VSczRMMXhSbHlmU291NUpDLVEtNFY3SmhnbFNGMGJWRzhkSHNDRUNPZEdwcFdsTWFqR3RqakRYdFFfSnIwYmRtc1lxc3d4SV9xSzhhV0pWbGc3WlVBSFVvX2NyaGZqY2M?oc=5",
+      "clusterId": "17jhwel",
+      "title": "Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful",
       "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5",
-      "dateISO": "2026-12-28T15:23:54.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkN5eVRRUHRKUDhCTlU3dGhId3h5Z2NMQXlrQUlMLW95R09uY05hdlp0R0xGMWRwWERxcnB0V0hEc2RBd05fdUJlRzJFdTFjaXl2dWs4V3VSczRMMXhSbHlmU291NUpDLVEtNFY3SmhnbFNGMGJWRzhkSHNDRUNPZEdwcFdsTWFqR3RqakRYdFFfSnIwYmRtc1lxc3d4SV9xSzhhV0pWbGc3WlVBSFVvX2NyaGZqY2M?oc=5",
+      "dateISO": "2026-12-28T21:08:27.000Z",
       "date": "DEC 28 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 56,
-      "impact": "notable",
-      "verification": "corroborated",
-      "sourceCount": 4,
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalVwYUtCeEJ3d0ltWDJDeWlldjdUVzRKaWl5STU3b2JKMi04bl96bDVNQ1R4dC1xZ193RThtdGhvbXBZVmFaZGUtQlZzanMxWEdJLUhISjg5TW1PcGhiamU5WXdKOVZOZXM2SVV5aVRTdUhNN1JkZnFJd0JkbHNXTllRQ3Z3ejZ4bzNyYlRpOHpmZzd0OXFUa29PSUhsMlp6cmtJUlBERVU2STJHSUdORzVvcWptUkNPdWU3VmpDbnV6emh5UVVMdzlKdVc1WVU?oc=5"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY0liOU44S1hSTVBJQUp6S2pqMXhvdlc0Szg4TWdaSHBlUElkT2Zaei1YT1ZRVVotNFVxMWZ6aU1DbmtxUlJqWWl5djExU2lfRk1oeDJySlJfc1dNUWM3NXBKbGxPeDBzNlNVSDBGU2pzVEttNmw3Wi0zTDZHNG1XNkJIRVJXVGpSakt3VnVjVlFpMmPSAZgBQVVfeXFMTmVpWlhTdlB6Q2xuZG9JV0ppSFd0TGtieUtuOUpieTgtSk1YTHRHWXpoZmozXzFIWFhPMlU4emlJcllZcFFhYjBFd041dkdjclEySlp1a3ktTWE3djRxbEJ3LWd0VnpVTEp4azI5Y3lxcVd2WlM4VGlQTFN5Z1piZ29Ddm8wWE40YzdiM0U1cnQ5NkNvS200MnM?oc=5"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5"
-        }
-      ],
-      "sourceName": "BleepingComputer",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
-      "clusterId": "1e5k2e8",
-      "title": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
-      "dateISO": "2026-12-29T16:33:16.000Z",
-      "date": "DEC 29 2026",
       "category": "product",
-      "catConfidence": 0.44,
+      "catConfidence": 0.6,
       "family": "product",
       "significance": 55,
       "impact": "notable",
@@ -277,11 +265,11 @@
       "sourceCount": 1,
       "sources": [
         {
-          "name": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5"
+          "name": "Inc.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkN5eVRRUHRKUDhCTlU3dGhId3h5Z2NMQXlrQUlMLW95R09uY05hdlp0R0xGMWRwWERxcnB0V0hEc2RBd05fdUJlRzJFdTFjaXl2dWs4V3VSczRMMXhSbHlmU291NUpDLVEtNFY3SmhnbFNGMGJWRzhkSHNDRUNPZEdwcFdsTWFqR3RqakRYdFFfSnIwYmRtc1lxc3d4SV9xSzhhV0pWbGc3WlVBSFVvX2NyaGZqY2M?oc=5"
         }
       ],
-      "sourceName": "Forbes",
+      "sourceName": "Inc.com",
       "entityIds": [
         "claude"
       ]
@@ -321,31 +309,91 @@
       ]
     },
     {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "clusterId": "wuzjph",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "dateISO": "2026-12-29T11:11:29.000Z",
-      "date": "DEC 29 2026",
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5",
+      "clusterId": "hplcnh",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5",
+      "dateISO": "2026-12-28T15:23:54.000Z",
+      "date": "DEC 28 2026",
       "category": "general",
       "catConfidence": 0.3,
       "family": "product",
-      "significance": 54,
+      "significance": 53,
       "impact": "notable",
       "verification": "corroborated",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5"
         },
         {
-          "name": "The Verge",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5"
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalVwYUtCeEJ3d0ltWDJDeWlldjdUVzRKaWl5STU3b2JKMi04bl96bDVNQ1R4dC1xZ193RThtdGhvbXBZVmFaZGUtQlZzanMxWEdJLUhISjg5TW1PcGhiamU5WXdKOVZOZXM2SVV5aVRTdUhNN1JkZnFJd0JkbHNXTllRQ3Z3ejZ4bzNyYlRpOHpmZzd0OXFUa29PSUhsMlp6cmtJUlBERVU2STJHSUdORzVvcWptUkNPdWU3VmpDbnV6emh5UVVMdzlKdVc1WVU?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY0liOU44S1hSTVBJQUp6S2pqMXhvdlc0Szg4TWdaSHBlUElkT2Zaei1YT1ZRVVotNFVxMWZ6aU1DbmtxUlJqWWl5djExU2lfRk1oeDJySlJfc1dNUWM3NXBKbGxPeDBzNlNVSDBGU2pzVEttNmw3Wi0zTDZHNG1XNkJIRVJXVGpSakt3VnVjVlFpMmPSAZgBQVVfeXFMTmVpWlhTdlB6Q2xuZG9JV0ppSFd0TGtieUtuOUpieTgtSk1YTHRHWXpoZmozXzFIWFhPMlU4emlJcllZcFFhYjBFd041dkdjclEySlp1a3ktTWE3djRxbEJ3LWd0VnpVTEp4azI5Y3lxcVd2WlM4VGlQTFN5Z1piZ29Ddm8wWE40YzdiM0U1cnQ5NkNvS200MnM?oc=5"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5"
         }
       ],
-      "sourceName": "The Verge",
+      "sourceName": "BleepingComputer",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+      "clusterId": "spxzgi",
+      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+      "dateISO": "2026-12-30T02:36:56.000Z",
+      "date": "DEC 30 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 52,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5"
+        }
+      ],
+      "sourceName": "Axios",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
+      "clusterId": "1e5k2e8",
+      "title": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
+      "dateISO": "2026-12-29T16:33:16.000Z",
+      "date": "DEC 29 2026",
+      "category": "product",
+      "catConfidence": 0.44,
+      "family": "product",
+      "significance": 52,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5"
+        }
+      ],
+      "sourceName": "Forbes",
       "entityIds": [
         "claude"
       ]
@@ -385,6 +433,36 @@
       ]
     },
     {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "clusterId": "wuzjph",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "dateISO": "2026-12-29T11:11:29.000Z",
+      "date": "DEC 29 2026",
+      "category": "general",
+      "catConfidence": 0.3,
+      "family": "product",
+      "significance": 51,
+      "impact": "notable",
+      "verification": "corroborated",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5"
+        }
+      ],
+      "sourceName": "The Verge",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGVQbVY4dnJ3STRFNlgxSVVrN1JKV3U4VXJmV29kenN3Q1h2THNyUkYtNHZPRUlwckRrZXMxQ2ZUN0VycG52NzJnOVE5NzJJYTZuajRZRTNqdl9MbTdpREhUMVBIcHR4QTd1SnotOXd4Y3ZIdW1kOFpsb2FQTnhWZkFEeU1VdVRLeDZHSGhRNUluUzNXVnQ2SHFMYw?oc=5",
       "clusterId": "bo6syx",
       "title": "Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash",
@@ -395,7 +473,7 @@
       "category": "general",
       "catConfidence": 0.3,
       "family": "product",
-      "significance": 51,
+      "significance": 48,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -421,7 +499,7 @@
       "category": "general",
       "catConfidence": 0.3,
       "family": "product",
-      "significance": 51,
+      "significance": 48,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -437,30 +515,6 @@
       ]
     },
     {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "clusterId": "jez9pm",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "desc": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "dateISO": "2026-12-29T22:44:41.000Z",
-      "date": "DEC 29 2026",
-      "category": "research",
-      "catConfidence": 0.6,
-      "family": "research",
-      "significance": 50,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-        }
-      ],
-      "sourceName": "The Verge",
-      "entityIds": []
-    },
-    {
       "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "clusterId": "1jxzxpc",
       "title": "The latest AI news we announced in December 2026",
@@ -471,7 +525,7 @@
       "category": "general",
       "catConfidence": 0.3,
       "family": "product",
-      "significance": 50,
+      "significance": 47,
       "impact": "notable",
       "verification": "official",
       "sourceCount": 1,
@@ -497,7 +551,7 @@
       "category": "general",
       "catConfidence": 0.3,
       "family": "product",
-      "significance": 50,
+      "significance": 47,
       "impact": "notable",
       "verification": "single",
       "sourceCount": 1,
@@ -511,82 +565,6 @@
       "entityIds": [
         "claude",
         "gemini"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
-      "clusterId": "spxzgi",
-      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
-      "dateISO": "2026-12-29T10:35:42.000Z",
-      "date": "DEC 29 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 49,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5"
-        }
-      ],
-      "sourceName": "Axios",
-      "entityIds": [
-        "claude"
-      ]
-    },
-    {
-      "id": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "clusterId": "6npc79",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "desc": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "dateISO": "2026-12-29T13:00:00.000Z",
-      "date": "DEC 29 2026",
-      "category": "policy",
-      "catConfidence": 0.8,
-      "family": "market",
-      "significance": 48,
-      "impact": "notable",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-        }
-      ],
-      "sourceName": "The Verge",
-      "entityIds": []
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "clusterId": "wfkgjd",
-      "title": "Can a word-guessing game keep AI under control?",
-      "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "dateISO": "2026-12-28T21:27:00.000Z",
-      "date": "DEC 28 2026",
-      "category": "analysis",
-      "catConfidence": 0.6,
-      "family": "product",
-      "significance": 47,
-      "impact": "notable",
-      "verification": "analysis",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-        }
-      ],
-      "sourceName": "TechCrunch",
-      "entityIds": [
-        "perplexity"
       ]
     },
     {
@@ -620,6 +598,30 @@
       ]
     },
     {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "clusterId": "jez9pm",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "desc": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "dateISO": "2026-12-29T22:44:41.000Z",
+      "date": "DEC 29 2026",
+      "category": "research",
+      "catConfidence": 0.6,
+      "family": "research",
+      "significance": 46,
+      "impact": "notable",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        }
+      ],
+      "sourceName": "The Verge",
+      "entityIds": []
+    },
+    {
       "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "clusterId": "js2ppy",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -650,29 +652,32 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "clusterId": "vqd0dm",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "dateISO": "2026-12-28T20:33:01.000Z",
-      "date": "DEC 28 2026",
-      "category": "analysis",
-      "catConfidence": 0.38,
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+      "clusterId": "1vf1c34",
+      "title": "Introducing Claude Conjectures",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+      "dateISO": "2026-12-17T08:00:00.000Z",
+      "date": "DEC 17 2026",
+      "category": "product",
+      "catConfidence": 0.6,
       "family": "product",
       "significance": 45,
       "impact": "notable",
-      "verification": "analysis",
-      "sourceCount": 1,
+      "verification": "official",
+      "sourceCount": 2,
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+          "name": "Anthropic (YouTube)",
+          "url": "https://www.youtube.com/watch?v=1tyywaRhWck"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5"
         }
       ],
-      "sourceName": "TechCrunch",
+      "sourceName": "Anthropic",
       "entityIds": [
-        "gpt",
         "claude"
       ]
     },
@@ -733,6 +738,56 @@
       ]
     },
     {
+      "id": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "clusterId": "6npc79",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "desc": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "dateISO": "2026-12-29T13:00:00.000Z",
+      "date": "DEC 29 2026",
+      "category": "policy",
+      "catConfidence": 0.8,
+      "family": "market",
+      "significance": 44,
+      "impact": "emerging",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+        }
+      ],
+      "sourceName": "The Verge",
+      "entityIds": []
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "clusterId": "wfkgjd",
+      "title": "Can a word-guessing game keep AI under control?",
+      "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "dateISO": "2026-12-28T21:27:00.000Z",
+      "date": "DEC 28 2026",
+      "category": "analysis",
+      "catConfidence": 0.6,
+      "family": "product",
+      "significance": 43,
+      "impact": "emerging",
+      "verification": "analysis",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "perplexity"
+      ]
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
       "clusterId": "wjs2a5",
       "title": "Anthropic restricts Claude AI models from being used to break cryptography",
@@ -766,6 +821,32 @@
         }
       ],
       "sourceName": "CNBC",
+      "entityIds": [
+        "claude"
+      ]
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5",
+      "clusterId": "1x8y0cp",
+      "title": "Anthropic bans Claude usage for cracking 'widely used cryptography'",
+      "desc": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5",
+      "dateISO": "2026-12-08T08:00:00.000Z",
+      "date": "DEC 08 2026",
+      "category": "policy",
+      "catConfidence": 0.6,
+      "family": "market",
+      "significance": 43,
+      "impact": "emerging",
+      "verification": "single",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5"
+        }
+      ],
+      "sourceName": "Yahoo Finance",
       "entityIds": [
         "claude"
       ]
@@ -847,6 +928,33 @@
       "sourceName": "OpenAI",
       "entityIds": [
         "chatgpt"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "clusterId": "vqd0dm",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "dateISO": "2026-12-28T20:33:01.000Z",
+      "date": "DEC 28 2026",
+      "category": "analysis",
+      "catConfidence": 0.38,
+      "family": "product",
+      "significance": 42,
+      "impact": "emerging",
+      "verification": "analysis",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        }
+      ],
+      "sourceName": "TechCrunch",
+      "entityIds": [
+        "gpt",
+        "claude"
       ]
     },
     {
@@ -1058,143 +1166,39 @@
         "chatgpt",
         "gpt"
       ]
-    },
-    {
-      "id": "https://openai.com/index/franklin-templeton",
-      "clusterId": "lc41yx",
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "desc": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-      "url": "https://openai.com/index/franklin-templeton",
-      "dateISO": "2026-11-05T00:00:00.000Z",
-      "date": "NOV 05 2026",
-      "category": "capital",
-      "catConfidence": 0.6,
-      "family": "market",
-      "significance": 42,
-      "impact": "emerging",
-      "verification": "official",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/franklin-templeton"
-        }
-      ],
-      "sourceName": "OpenAI",
-      "entityIds": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "https://openai.com/index/openai-to-acquire-pierre",
-      "clusterId": "fhic8w",
-      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-      "desc": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "dateISO": "2026-11-04T14:30:00.000Z",
-      "date": "NOV 04 2026",
-      "category": "capital",
-      "catConfidence": 0.71,
-      "family": "market",
-      "significance": 42,
-      "impact": "emerging",
-      "verification": "official",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/openai-to-acquire-pierre"
-        }
-      ],
-      "sourceName": "OpenAI",
-      "entityIds": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "clusterId": "u2wfmv",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "desc": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "dateISO": "2026-12-28T16:00:00.000Z",
-      "date": "DEC 28 2026",
-      "category": "general",
-      "catConfidence": 0.3,
-      "family": "product",
-      "significance": 41,
-      "impact": "emerging",
-      "verification": "official",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-        }
-      ],
-      "sourceName": "Google",
-      "entityIds": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5",
-      "clusterId": "s9jdrq",
-      "title": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\"",
-      "desc": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5",
-      "dateISO": "2026-12-26T11:50:00.000Z",
-      "date": "DEC 26 2026",
-      "category": "research",
-      "catConfidence": 0.6,
-      "family": "research",
-      "significance": 41,
-      "impact": "emerging",
-      "verification": "single",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "name": "Futurism",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5"
-        }
-      ],
-      "sourceName": "Futurism",
-      "entityIds": [
-        "claude"
-      ]
     }
   ],
   "waves": [
     {
       "family": "product",
       "category": "product",
-      "title": "60 of our biggest announcements in 2026",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "significance": 67,
-      "impact": "notable",
-      "verification": "official",
-      "date": "DEC 29 2026",
-      "dateISO": "2026-12-29T15:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users,…",
+      "significance": 73,
+      "impact": "high",
+      "verification": "single",
+      "date": "DEC 30 2026",
+      "dateISO": "2026-12-30T11:00:48.000Z",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "sourceCount": 1,
       "sources": [
         {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
         }
       ],
       "entityIds": [
         "gemini"
       ],
-      "whyItMatters": "A new release raises the bar rivals are measured against and gives developers something to build on now."
+      "whyItMatters": "If it holds up, a new release raises the bar rivals are measured against and gives developers something to build on now."
     },
     {
       "family": "market",
       "category": "capital",
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "significance": 73,
-      "impact": "high",
+      "significance": 69,
+      "impact": "notable",
       "verification": "single",
       "date": "DEC 29 2026",
       "dateISO": "2026-12-29T16:05:00.000Z",
@@ -1216,7 +1220,7 @@
       "category": "research",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun…",
-      "significance": 50,
+      "significance": 46,
       "impact": "notable",
       "verification": "single",
       "date": "DEC 29 2026",
@@ -1234,12 +1238,12 @@
     }
   ],
   "entityActivity": {
-    "chatgpt": 39,
+    "chatgpt": 40,
     "copilot": 1,
     "perplexity": 3,
     "gpt": 92,
-    "claude": 72,
-    "gemini": 34,
+    "claude": 74,
+    "gemini": 35,
     "grok": 0,
     "llama": 0,
     "deepseek": 0,
@@ -1250,7 +1254,7 @@
     "gcp": 0,
     "oracle": 1,
     "coreweave": 0,
-    "nvidia": 2,
+    "nvidia": 1,
     "amd": 0,
     "tsmc": 0,
     "broadcom": 0
@@ -1260,6 +1264,17 @@
       "lab": "Anthropic · Claude",
       "logoKey": "anthropic",
       "items": [
+        {
+          "h": "Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful",
+          "d": "DEC 28 2026",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkN5eVRRUHRKUDhCTlU3dGhId3h5Z2NMQXlrQUlMLW95R09uY05hdlp0R0xGMWRwWERxcnB0V0hEc2RBd05fdUJlRzJFdTFjaXl2dWs4V3VSczRMMXhSbHlmU291NUpDLVEtNFY3SmhnbFNGMGJWRzhkSHNDRUNPZEdwcFdsTWFqR3RqakRYdFFfSnIwYmRtc1lxc3d4SV9xSzhhV0pWbGc3WlVBSFVvX2NyaGZqY2M?oc=5",
+          "isVideo": false,
+          "videoUrl": null,
+          "sourceName": "Inc.com",
+          "sourceCount": 1,
+          "verification": "single",
+          "impact": "notable"
+        },
         {
           "h": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
           "d": "DEC 21 2026",
@@ -1298,22 +1313,11 @@
           "d": "DEC 17 2026",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
           "isVideo": false,
-          "videoUrl": null,
+          "videoUrl": "https://www.youtube.com/watch?v=1tyywaRhWck",
           "sourceName": "Anthropic",
-          "sourceCount": 1,
+          "sourceCount": 2,
           "verification": "official",
-          "impact": "emerging"
-        },
-        {
-          "h": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-          "d": "DEC 10 2026",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5",
-          "isVideo": false,
-          "videoUrl": null,
-          "sourceName": "The Decoder",
-          "sourceCount": 1,
-          "verification": "single",
-          "impact": "emerging"
+          "impact": "notable"
         }
       ]
     },
@@ -1326,10 +1330,21 @@
           "d": "DEC 21 2026",
           "url": "https://openai.com/index/voyager",
           "isVideo": false,
-          "videoUrl": null,
+          "videoUrl": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
           "sourceName": "OpenAI",
-          "sourceCount": 1,
+          "sourceCount": 2,
           "verification": "official",
+          "impact": "emerging"
+        },
+        {
+          "h": "Introducing Skydive",
+          "d": "DEC 20 2026",
+          "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+          "isVideo": true,
+          "videoUrl": null,
+          "sourceName": "OpenAI (YouTube)",
+          "sourceCount": 1,
+          "verification": "single",
           "impact": "emerging"
         },
         {
@@ -1364,17 +1379,6 @@
           "sourceCount": 1,
           "verification": "official",
           "impact": "emerging"
-        },
-        {
-          "h": "Introducing GPT-6.2 Astra and Sol",
-          "d": "NOV 17 2026",
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-          "isVideo": false,
-          "videoUrl": null,
-          "sourceName": "OpenAI",
-          "sourceCount": 4,
-          "verification": "official",
-          "impact": "notable"
         }
       ]
     },
@@ -1382,6 +1386,17 @@
       "lab": "Google · Gemini",
       "logoKey": "google",
       "items": [
+        {
+          "h": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "d": "DEC 30 2026",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "isVideo": false,
+          "videoUrl": null,
+          "sourceName": "The Verge",
+          "sourceCount": 1,
+          "verification": "single",
+          "impact": "high"
+        },
         {
           "h": "60 of our biggest announcements in 2026",
           "d": "DEC 29 2026",
@@ -1431,6 +1446,18 @@
   ],
   "wire": [
     {
+      "org": "AI WIRE",
+      "logoKey": "other",
+      "date": "DEC 30 2026",
+      "verification": "single",
+      "impact": "emerging",
+      "h": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "p": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "sourceName": "Wired",
+      "sourceCount": 1
+    },
+    {
       "org": "ANTHROPIC",
       "logoKey": "anthropic",
       "date": "DEC 28 2026",
@@ -1441,6 +1468,18 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5",
       "sourceName": "BleepingComputer",
       "sourceCount": 4
+    },
+    {
+      "org": "ANTHROPIC",
+      "logoKey": "anthropic",
+      "date": "DEC 30 2026",
+      "verification": "single",
+      "impact": "notable",
+      "h": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "p": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+      "sourceName": "Axios",
+      "sourceCount": 1
     },
     {
       "org": "META",
@@ -1500,30 +1539,6 @@
       "p": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
       "sourceName": "Forbes",
-      "sourceCount": 1
-    },
-    {
-      "org": "ANTHROPIC",
-      "logoKey": "anthropic",
-      "date": "DEC 29 2026",
-      "verification": "single",
-      "impact": "notable",
-      "h": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar…",
-      "p": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOURhR3dNa2oxVHN0NmJfV2FiRUZBc1dKY1N4Sk1Tc3NRUC1XTkF6SDJyTFVJYk10SmF2d2dyaTRYMmlfV3RsYzY4RHpUWFlrcEZTNktwaW9kZE55cU92WERVS1dTejBxZ2g4cjZtN0FGbF9QcnR5VXM0anhSUnFxYUpPSFk?oc=5",
-      "sourceName": "The Hacker News",
-      "sourceCount": 1
-    },
-    {
-      "org": "AI WIRE",
-      "logoKey": "other",
-      "date": "DEC 29 2026",
-      "verification": "single",
-      "impact": "high",
-      "h": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "p": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "sourceName": "TechCrunch",
       "sourceCount": 1
     }
   ],
@@ -6178,15 +6193,15 @@
       "rate": "$1.99 – $4.39/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 8 rented offers across Vast.ai + RunPod"
+      "note": "Live from 7 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "H200 (Hopper)",
       "segment": "Inference / long context",
       "rate": "$3.47 – $5.29/hr",
-      "trend": "→ 2% vs 7d ago",
+      "trend": "→ 1% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 10 rented offers across Vast.ai + RunPod"
+      "note": "Live from 9 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B200 (Blackwell)",
@@ -6194,7 +6209,7 @@
       "rate": "$5.98 – $8.99/hr",
       "trend": "→ 0% vs 7d ago",
       "trendClass": "trend-flat",
-      "note": "Live from 9 rented offers across Vast.ai + RunPod"
+      "note": "Live from 8 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "B300 (Blackwell Ultra)",
@@ -6202,7 +6217,7 @@
       "rate": "$6.94 – $9.29/hr",
       "trend": "↓ 4% vs 7d ago",
       "trendClass": "trend-down",
-      "note": "Live from 4 rented offers across Vast.ai + RunPod"
+      "note": "Live from 6 rented offers across Vast.ai + RunPod"
     },
     {
       "chip": "MI300X (AMD)",
@@ -6215,14 +6230,14 @@
     {
       "chip": "A100 (legacy)",
       "segment": "Budget / fine-tuning",
-      "rate": "$0.54 – $2.19/hr",
-      "trend": "↓ 4% vs 7d ago",
+      "rate": "$0.38 – $2.19/hr",
+      "trend": "↓ 9% vs 7d ago",
       "trendClass": "trend-down",
-      "note": "Live from 9 rented offers across Vast.ai + RunPod"
+      "note": "Live from 7 rented offers across Vast.ai + RunPod"
     }
   ],
   "community": {
-    "updatedAt": "2026-12-30T03:41:24.153Z",
+    "updatedAt": "2026-12-30T11:43:49.928Z",
     "window": "30D",
     "source": "Hacker News + official model forums + GitHub Discussions — new models, features & discoveries",
     "models": [
@@ -6231,33 +6246,33 @@
         "model": "GPT",
         "version": "GPT-6 Astra",
         "org": "OpenAI",
-        "rawStoryHits": 315,
-        "fetchedStoryCount": 300,
+        "rawStoryHits": 316,
+        "fetchedStoryCount": 240,
         "validatedStoryCount": 36,
-        "storyCoverage": 0.9523809523809523,
-        "estimatedRelevantDiscussions": 38,
+        "storyCoverage": 0.759493670886076,
+        "estimatedRelevantDiscussions": 47,
         "isEstimated": true,
-        "rawCommentHits": 2397,
+        "rawCommentHits": 2404,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 46,
-        "commentCoverage": 0.1251564455569462,
+        "validatedCommentCount": 44,
+        "commentCoverage": 0.12479201331114809,
         "limited": false,
-        "points": 276,
+        "points": 277,
         "themes": [
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 21
+            "count": 22
           },
           {
             "id": "coding",
             "label": "Coding",
-            "count": 17
+            "count": 16
           },
           {
             "id": "writing",
             "label": "Writing",
-            "count": 6
+            "count": 7
           },
           {
             "id": "speed",
@@ -6267,17 +6282,12 @@
           {
             "id": "multimodal",
             "label": "Image/video",
-            "count": 4
+            "count": 3
           },
           {
             "id": "local",
             "label": "Local use",
             "count": 2
-          },
-          {
-            "id": "safety",
-            "label": "Safety",
-            "count": 1
           }
         ],
         "topThreads": [
@@ -6299,7 +6309,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 38,
+            "discussions": 47,
             "isEstimated": true
           },
           {
@@ -6314,37 +6324,37 @@
         "model": "Claude",
         "version": "Claude Fable 5.1",
         "org": "Anthropic",
-        "rawStoryHits": 1101,
+        "rawStoryHits": 1106,
         "fetchedStoryCount": 300,
-        "validatedStoryCount": 23,
-        "storyCoverage": 0.2724795640326976,
-        "estimatedRelevantDiscussions": 85,
+        "validatedStoryCount": 22,
+        "storyCoverage": 0.27124773960216997,
+        "estimatedRelevantDiscussions": 82,
         "isEstimated": true,
-        "rawCommentHits": 10001,
+        "rawCommentHits": 10044,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 31,
-        "commentCoverage": 0.029997000299970003,
+        "validatedCommentCount": 16,
+        "commentCoverage": 0.02986857825567503,
         "limited": false,
-        "points": 2465,
+        "points": 2463,
         "themes": [
           {
             "id": "coding",
             "label": "Coding",
-            "count": 18
+            "count": 8
           },
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 12
-          },
-          {
-            "id": "price",
-            "label": "Price",
-            "count": 3
+            "count": 5
           },
           {
             "id": "writing",
             "label": "Writing",
+            "count": 3
+          },
+          {
+            "id": "price",
+            "label": "Price",
             "count": 2
           },
           {
@@ -6353,28 +6363,18 @@
             "count": 2
           },
           {
-            "id": "local",
-            "label": "Local use",
-            "count": 2
-          },
-          {
-            "id": "safety",
-            "label": "Safety",
-            "count": 2
-          },
-          {
             "id": "speed",
             "label": "Speed",
             "count": 1
           },
           {
-            "id": "reliability",
-            "label": "Reliability",
+            "id": "multimodal",
+            "label": "Image/video",
             "count": 1
           },
           {
-            "id": "multimodal",
-            "label": "Image/video",
+            "id": "safety",
+            "label": "Safety",
             "count": 1
           }
         ],
@@ -6397,7 +6397,7 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 84,
+            "discussions": 81,
             "isEstimated": true
           },
           {
@@ -6412,16 +6412,16 @@
         "model": "Gemini",
         "version": "Gemini 3.1 Pro Preview",
         "org": "Google DeepMind",
-        "rawStoryHits": 180,
-        "fetchedStoryCount": 180,
+        "rawStoryHits": 181,
+        "fetchedStoryCount": 181,
         "validatedStoryCount": 31,
         "storyCoverage": 1,
-        "estimatedRelevantDiscussions": 39,
+        "estimatedRelevantDiscussions": 38,
         "isEstimated": true,
-        "rawCommentHits": 2156,
+        "rawCommentHits": 2157,
         "fetchedCommentCount": 300,
         "validatedCommentCount": 52,
-        "commentCoverage": 0.1391465677179963,
+        "commentCoverage": 0.13908205841446453,
         "limited": false,
         "points": 208,
         "themes": [
@@ -6433,16 +6433,16 @@
           {
             "id": "reasoning",
             "label": "Reasoning",
-            "count": 21
-          },
-          {
-            "id": "writing",
-            "label": "Writing",
-            "count": 7
+            "count": 18
           },
           {
             "id": "local",
             "label": "Local use",
+            "count": 8
+          },
+          {
+            "id": "writing",
+            "label": "Writing",
             "count": 7
           },
           {
@@ -6456,13 +6456,13 @@
             "count": 5
           },
           {
-            "id": "reliability",
-            "label": "Reliability",
-            "count": 2
-          },
-          {
             "id": "context",
             "label": "Context limits",
+            "count": 3
+          },
+          {
+            "id": "reliability",
+            "label": "Reliability",
             "count": 2
           },
           {
@@ -6500,7 +6500,7 @@
           },
           {
             "name": "Google GitHub",
-            "discussions": 7,
+            "discussions": 6,
             "isEstimated": true
           }
         ]
@@ -6510,16 +6510,16 @@
         "model": "Grok",
         "version": "Grok 4.6",
         "org": "xAI",
-        "rawStoryHits": 71,
-        "fetchedStoryCount": 71,
+        "rawStoryHits": 563,
+        "fetchedStoryCount": 300,
         "validatedStoryCount": 18,
-        "storyCoverage": 1,
-        "estimatedRelevantDiscussions": 18,
-        "isEstimated": false,
-        "rawCommentHits": 10378,
+        "storyCoverage": 0.5328596802841918,
+        "estimatedRelevantDiscussions": 34,
+        "isEstimated": true,
+        "rawCommentHits": 10386,
         "fetchedCommentCount": 300,
         "validatedCommentCount": 25,
-        "commentCoverage": 0.028907303912121797,
+        "commentCoverage": 0.028885037550548817,
         "limited": false,
         "points": 78,
         "themes": [
@@ -6573,8 +6573,8 @@
         "sources": [
           {
             "name": "Hacker News",
-            "discussions": 18,
-            "isEstimated": false
+            "discussions": 34,
+            "isEstimated": true
           },
           {
             "name": "xAI GitHub",
@@ -6588,8 +6588,8 @@
         "model": "Llama",
         "version": "Llama 4 Maverick",
         "org": "Meta",
-        "rawStoryHits": 71,
-        "fetchedStoryCount": 71,
+        "rawStoryHits": 69,
+        "fetchedStoryCount": 69,
         "validatedStoryCount": 12,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 12,
@@ -6671,16 +6671,16 @@
         "model": "DeepSeek",
         "version": "DeepSeek V4.1 Flash",
         "org": "DeepSeek",
-        "rawStoryHits": 100,
-        "fetchedStoryCount": 100,
+        "rawStoryHits": 98,
+        "fetchedStoryCount": 98,
         "validatedStoryCount": 10,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 10,
         "isEstimated": false,
-        "rawCommentHits": 2067,
+        "rawCommentHits": 2104,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 56,
-        "commentCoverage": 0.14513788098693758,
+        "validatedCommentCount": 52,
+        "commentCoverage": 0.14258555133079848,
         "limited": false,
         "points": 263,
         "themes": [
@@ -6692,7 +6692,7 @@
           {
             "id": "coding",
             "label": "Coding",
-            "count": 18
+            "count": 17
           },
           {
             "id": "speed",
@@ -6700,19 +6700,19 @@
             "count": 7
           },
           {
-            "id": "writing",
-            "label": "Writing",
-            "count": 6
-          },
-          {
             "id": "local",
             "label": "Local use",
             "count": 6
           },
           {
+            "id": "writing",
+            "label": "Writing",
+            "count": 5
+          },
+          {
             "id": "price",
             "label": "Price",
-            "count": 4
+            "count": 3
           },
           {
             "id": "reliability",
@@ -6759,28 +6759,28 @@
         "model": "Qwen",
         "version": "Qwen3.8 Max",
         "org": "Alibaba",
-        "rawStoryHits": 280,
-        "fetchedStoryCount": 280,
+        "rawStoryHits": 281,
+        "fetchedStoryCount": 281,
         "validatedStoryCount": 7,
         "storyCoverage": 1,
         "estimatedRelevantDiscussions": 9,
         "isEstimated": false,
-        "rawCommentHits": 5223,
+        "rawCommentHits": 5238,
         "fetchedCommentCount": 300,
-        "validatedCommentCount": 28,
-        "commentCoverage": 0.05743825387708214,
+        "validatedCommentCount": 29,
+        "commentCoverage": 0.0572737686139748,
         "limited": false,
         "points": 30,
         "themes": [
           {
-            "id": "reasoning",
-            "label": "Reasoning",
+            "id": "coding",
+            "label": "Coding",
             "count": 12
           },
           {
-            "id": "coding",
-            "label": "Coding",
-            "count": 11
+            "id": "reasoning",
+            "label": "Reasoning",
+            "count": 12
           },
           {
             "id": "local",
@@ -6849,17 +6849,6 @@
       {
         "modelId": "gpt",
         "themes": [
-          "coding"
-        ],
-        "excerpt": "… program that makes basic music.Maybe the author is using the ChatGPT/Codex desktop application, that ships with a lot of cruft and other unneeded stuff?Edit: I added \"Could you…",
-        "source": "Hacker News",
-        "author": "embedding-shape",
-        "publishedAt": "2026-12-24T14:32:39.000Z",
-        "url": "https://news.ycombinator.com/item?id=51038151"
-      },
-      {
-        "modelId": "gpt",
-        "themes": [
           "reasoning",
           "writing"
         ],
@@ -6868,6 +6857,17 @@
         "author": "grey-area",
         "publishedAt": "2026-12-29T11:19:57.000Z",
         "url": "https://news.ycombinator.com/item?id=51102045"
+      },
+      {
+        "modelId": "gpt",
+        "themes": [
+          "local"
+        ],
+        "excerpt": "…(and others) • You pick the AI that writes the notes: ChatGPT, Claude, Gemini, or Ollama to keep it all local • Every line of the notes points to the moment it was said •…",
+        "source": "Hacker News",
+        "author": "sirlab",
+        "publishedAt": "2026-12-27T00:39:05.000Z",
+        "url": "https://news.ycombinator.com/item?id=51068744"
       },
       {
         "modelId": "gpt",
@@ -6884,13 +6884,13 @@
       {
         "modelId": "gpt",
         "themes": [
-          "local"
+          "coding"
         ],
-        "excerpt": "…(and others) • You pick the AI that writes the notes: ChatGPT, Claude, Gemini, or Ollama to keep it all local • Every line of the notes points to the moment it was said •…",
+        "excerpt": "… there were other such products out there. Even though I used ChatGPT outside of coding before then. Familiarity with the CC ecosystem (and model quirks) makes switching to the…",
         "source": "Hacker News",
-        "author": "sirlab",
-        "publishedAt": "2026-12-27T00:39:05.000Z",
-        "url": "https://news.ycombinator.com/item?id=51068744"
+        "author": "0xzerolight",
+        "publishedAt": "2026-12-27T10:37:11.000Z",
+        "url": "https://news.ycombinator.com/item?id=51072450"
       },
       {
         "modelId": "claude",
@@ -6903,6 +6903,18 @@
         "author": "connorhriley",
         "publishedAt": "2026-12-22T14:11:28.000Z",
         "url": "https://github.com/anthropics/claude-code-action/discussions/2216"
+      },
+      {
+        "modelId": "claude",
+        "themes": [
+          "coding",
+          "safety"
+        ],
+        "excerpt": "As someone who never believed they weren't training models on our claude code sessions, I was reluctantly fine with it when I thought we were getting access to cutting edge AI…",
+        "source": "Hacker News",
+        "author": "bad_haircut72",
+        "publishedAt": "2026-12-30T05:22:53.000Z",
+        "url": "https://news.ycombinator.com/item?id=51114777"
       },
       {
         "modelId": "claude",
@@ -6930,18 +6942,6 @@
       {
         "modelId": "claude",
         "themes": [
-          "local",
-          "safety"
-        ],
-        "excerpt": "This isn’t new. I was experimenting with OCR workflows last spring and claude got very antsy about potential misuse, kept shutting down my sessions, etc. Eventually I built up…",
-        "source": "Hacker News",
-        "author": "RGS1811",
-        "publishedAt": "2026-12-29T15:46:56.000Z",
-        "url": "https://news.ycombinator.com/item?id=51105373"
-      },
-      {
-        "modelId": "claude",
-        "themes": [
           "price",
           "context"
         ],
@@ -6954,25 +6954,25 @@
       {
         "modelId": "gemini",
         "themes": [
-          "reasoning"
+          "local"
         ],
-        "excerpt": "I've been experiencing exactly the same problem for several weeks with my React, TypeScript and Vite application - to the point I was tearing my hair out and eventually cancelled…",
+        "excerpt": "Sharing a project we released, built on google/medgemma-4b-it per HAI-DEF: PersonalFamilyHealth , a LoRA adapter (29.8M trainable params, language layer) with one narrow job —…",
         "source": "Google AI forum",
-        "author": "SueC",
-        "publishedAt": "2026-12-30T01:17:21.312Z",
-        "url": "https://discuss.ai.google.dev/t/google-ai-studio-preview-shows-a-blank-white-screen-with-rate-exceeded-error/219148"
+        "author": "Fer_Hui",
+        "publishedAt": "2026-12-30T08:20:34.023Z",
+        "url": "https://discuss.ai.google.dev/t/showcase-personalfamilyhealth-a-medgemma-4b-lora-adapter-for-personal-family-medical-records-local-first-guard-augmented/219721"
       },
       {
         "modelId": "gemini",
         "themes": [
-          "writing",
-          "local"
+          "coding",
+          "writing"
         ],
-        "excerpt": "I maintain AstraDesk, a Windows child desktop with a local stdio MCP server. I wanted a Gemini CLI task to check whether that desktop was available without giving it a way to…",
+        "excerpt": "Just shipped a native Gemini CLI extension (gemini-extension.json) for outprinted (AGPL-3.0) — a local parametric 3D CAD workbench and MCP server. Install as a Gemini CLI…",
         "source": "Google GitHub",
-        "author": "Moresyl",
-        "publishedAt": "2026-12-29T22:14:40.000Z",
-        "url": "https://github.com/google-gemini/gemini-cli/discussions/31169"
+        "author": "Anerco",
+        "publishedAt": "2026-12-30T08:47:14.000Z",
+        "url": "https://github.com/google-gemini/gemini-cli/discussions/31179"
       },
       {
         "modelId": "gemini",
@@ -6989,14 +6989,14 @@
       {
         "modelId": "gemini",
         "themes": [
-          "coding",
+          "writing",
           "local"
         ],
-        "excerpt": "Hey everyone! 👋 I'm Kushagra, an undergraduate student interested in open-source development and AI-powered developer tools. I've recently started exploring Gemini CLI with the…",
+        "excerpt": "I maintain AstraDesk, a Windows child desktop with a local stdio MCP server. I wanted a Gemini CLI task to check whether that desktop was available without giving it a way to…",
         "source": "Google GitHub",
-        "author": "Kushagra-2006",
-        "publishedAt": "2026-12-27T16:01:59.000Z",
-        "url": "https://github.com/google-gemini/gemini-cli/discussions/31093"
+        "author": "Moresyl",
+        "publishedAt": "2026-12-29T22:14:40.000Z",
+        "url": "https://github.com/google-gemini/gemini-cli/discussions/31169"
       },
       {
         "modelId": "gemini",
@@ -7024,14 +7024,14 @@
       {
         "modelId": "gemini",
         "themes": [
-          "reasoning",
-          "writing"
+          "coding",
+          "context"
         ],
-        "excerpt": "…record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026).That seems a lot more realistic than claiming Qwen 3.8 27b is the equivalent of…",
+        "excerpt": "… but on the same 4B backbone it beats Hybrid Reranker, Google gemini-embedding, and OpenAI text-embedding-3-large while being 30x+ smaller. Hope you get to try that one…",
         "source": "Hacker News",
-        "author": "nl",
-        "publishedAt": "2026-12-27T01:01:12.000Z",
-        "url": "https://news.ycombinator.com/item?id=51068900"
+        "author": "CostasSarantino",
+        "publishedAt": "2026-12-29T17:43:14.000Z",
+        "url": "https://news.ycombinator.com/item?id=51107140"
       },
       {
         "modelId": "grok",
@@ -7163,14 +7163,14 @@
       {
         "modelId": "deepseek",
         "themes": [
-          "coding",
-          "writing"
+          "price",
+          "local"
         ],
-        "excerpt": "…Code (e.g. Opus 5.6 or Astra 6.3 on 3D work), or even to DeepSeek V4.1 Flash for high volume dumb work. Carbon is also nice but I expect that Google's release cadence won't…",
+        "excerpt": "… subscription for a year, and now I'm migrating to local Qwen/Deepseek Flash. Invest in open model releases, not the fearmonger crap that US labs spend your money…",
         "source": "Hacker News",
-        "author": "KronisLV",
-        "publishedAt": "2026-12-24T12:13:52.000Z",
-        "url": "https://news.ycombinator.com/item?id=51036534"
+        "author": "bigyabai",
+        "publishedAt": "2026-12-28T21:33:49.000Z",
+        "url": "https://news.ycombinator.com/item?id=51094719"
       },
       {
         "modelId": "qwen",
@@ -7197,6 +7197,18 @@
       {
         "modelId": "qwen",
         "themes": [
+          "reasoning",
+          "writing"
+        ],
+        "excerpt": "… February 2026).That seems a lot more realistic than claiming Qwen 3.8 27b is the equivalent of GPT-5, which it isn't in anyway.I think perhaps the high position of Qwen is the…",
+        "source": "Hacker News",
+        "author": "nl",
+        "publishedAt": "2026-12-27T01:01:12.000Z",
+        "url": "https://news.ycombinator.com/item?id=51068900"
+      },
+      {
+        "modelId": "qwen",
+        "themes": [
           "coding",
           "writing"
         ],
@@ -7205,18 +7217,6 @@
         "author": "accrual",
         "publishedAt": "2026-12-29T20:57:28.000Z",
         "url": "https://news.ycombinator.com/item?id=51109856"
-      },
-      {
-        "modelId": "qwen",
-        "themes": [
-          "price",
-          "local"
-        ],
-        "excerpt": "…subscription for a year, and now I'm migrating to local Qwen/Deepseek Flash. Invest in open model releases, not the fearmonger crap that US labs spend your money…",
-        "source": "Hacker News",
-        "author": "bigyabai",
-        "publishedAt": "2026-12-28T21:33:49.000Z",
-        "url": "https://news.ycombinator.com/item?id=51094719"
       },
       {
         "modelId": "qwen",
