@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T10:08:59.953Z",
-  "historyDepthDays": 59.4,
+  "generatedAt": "2027-01-01T18:26:50.681Z",
+  "historyDepthDays": 59.8,
   "ranges": {
     "24H": {
       "entityActivity": {
@@ -8,7 +8,7 @@
         "copilot": 0,
         "perplexity": 0,
         "gpt": 2,
-        "claude": 0,
+        "claude": 2,
         "gemini": 0,
         "grok": 0,
         "llama": 0,
@@ -30,8 +30,8 @@
         "copilot": 0,
         "perplexity": 0,
         "gpt": 2,
-        "claude": -7,
-        "gemini": -9,
+        "claude": -3,
+        "gemini": 0,
         "grok": -2,
         "llama": 0,
         "deepseek": 0,
@@ -41,25 +41,31 @@
         "aws": 0,
         "gcp": 0,
         "oracle": 0,
-        "coreweave": -3,
-        "nvidia": -3,
+        "coreweave": 0,
+        "nvidia": 0,
         "amd": 0,
         "tsmc": 0,
         "broadcom": 0
       },
       "categoryCounts": {
-        "capital": 2,
-        "general": 6,
-        "product": 2
+        "product": 2,
+        "general": 5,
+        "analysis": 1,
+        "policy": 1
       },
       "topEntities": [
         {
           "id": "gpt",
           "count": 2,
           "delta": 2
+        },
+        {
+          "id": "claude",
+          "count": 2,
+          "delta": -3
         }
       ],
-      "eventCount": 10,
+      "eventCount": 9,
       "previousWindowComplete": true
     },
     "7D": {
@@ -68,7 +74,7 @@
         "copilot": 0,
         "perplexity": 4,
         "gpt": 6,
-        "claude": 77,
+        "claude": 81,
         "gemini": 51,
         "grok": 2,
         "llama": 0,
@@ -80,18 +86,18 @@
         "gcp": 0,
         "oracle": 0,
         "coreweave": 3,
-        "nvidia": 13,
+        "nvidia": 7,
         "amd": 0,
         "tsmc": 0,
         "broadcom": 0
       },
       "entityDelta": {
-        "chatgpt": -43,
+        "chatgpt": -39,
         "copilot": 0,
         "perplexity": 0,
-        "gpt": -164,
-        "claude": -194,
-        "gemini": -37,
+        "gpt": -145,
+        "claude": -174,
+        "gemini": -7,
         "grok": 2,
         "llama": 0,
         "deepseek": 0,
@@ -102,41 +108,41 @@
         "gcp": -9,
         "oracle": 0,
         "coreweave": 3,
-        "nvidia": -7,
+        "nvidia": -14,
         "amd": -7,
         "tsmc": 0,
         "broadcom": 0
       },
       "categoryCounts": {
-        "general": 177,
-        "policy": 15,
+        "policy": 16,
+        "general": 175,
         "research": 18,
         "compute": 5,
         "orggov": 7,
-        "analysis": 17,
-        "product": 17,
+        "analysis": 18,
+        "product": 18,
         "capital": 6
       },
       "topEntities": [
         {
           "id": "claude",
-          "count": 77,
-          "delta": -194
+          "count": 81,
+          "delta": -174
         },
         {
           "id": "gemini",
           "count": 51,
-          "delta": -37
+          "delta": -7
         },
         {
           "id": "nvidia",
-          "count": 13,
-          "delta": -7
+          "count": 7,
+          "delta": -14
         },
         {
           "id": "gpt",
           "count": 6,
-          "delta": -164
+          "delta": -145
         },
         {
           "id": "perplexity",
@@ -154,70 +160,70 @@
           "delta": 2
         }
       ],
-      "eventCount": 262,
+      "eventCount": 263,
       "previousWindowComplete": true
     },
     "30D": {
       "entityActivity": {
-        "chatgpt": 283,
+        "chatgpt": 281,
         "copilot": 1,
         "perplexity": 38,
-        "gpt": 769,
-        "claude": 807,
-        "gemini": 602,
+        "gpt": 768,
+        "claude": 798,
+        "gemini": 599,
         "grok": 21,
         "llama": 3,
         "deepseek": 2,
         "qwen": 0,
         "mistral": 5,
         "azure": 0,
-        "aws": 15,
+        "aws": 10,
         "gcp": 9,
         "oracle": 5,
         "coreweave": 7,
-        "nvidia": 138,
+        "nvidia": 136,
         "amd": 24,
         "tsmc": 4,
         "broadcom": 0
       },
       "entityDelta": {},
       "categoryCounts": {
-        "general": 2410,
         "market": 123,
-        "policy": 249,
-        "product": 378,
-        "capital": 202,
-        "adoption": 176,
+        "policy": 243,
+        "product": 377,
         "opensource": 43,
-        "analysis": 385,
-        "research": 230,
-        "orggov": 84,
-        "compute": 73
+        "analysis": 386,
+        "general": 2403,
+        "research": 223,
+        "compute": 73,
+        "adoption": 171,
+        "orggov": 79,
+        "capital": 201
       },
       "topEntities": [
         {
           "id": "claude",
-          "count": 807,
+          "count": 798,
           "delta": null
         },
         {
           "id": "gpt",
-          "count": 769,
+          "count": 768,
           "delta": null
         },
         {
           "id": "gemini",
-          "count": 602,
+          "count": 599,
           "delta": null
         },
         {
           "id": "chatgpt",
-          "count": 283,
+          "count": 281,
           "delta": null
         },
         {
           "id": "nvidia",
-          "count": 138,
+          "count": 136,
           "delta": null
         },
         {
@@ -236,7 +242,7 @@
           "delta": null
         }
       ],
-      "eventCount": 4353,
+      "eventCount": 4322,
       "previousWindowComplete": false
     }
   },
@@ -1188,13 +1194,13 @@
     {
       "date": "2027-01-01",
       "counts": {
-        "product": 39,
-        "policy": 8,
-        "analysis": 31,
+        "product": 40,
+        "policy": 9,
+        "analysis": 32,
         "capital": 14,
         "research": 19,
         "adoption": 18,
-        "general": 192,
+        "general": 199,
         "market": 9,
         "compute": 3,
         "opensource": 2,
